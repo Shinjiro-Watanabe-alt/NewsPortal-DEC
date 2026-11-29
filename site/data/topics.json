@@ -23,8 +23,19 @@
   },
   "headlines": [
     {
-      "id": "auto-3da019ae0560",
+      "id": "auto-94e0e0ea1608",
       "rank": 1,
+      "title": "株式会社ECODA（エコダ）、テスラ新型蓄電池「Powerwall 3」×太陽光の受付を開始。太陽光と直接つながるハイブリッド型、東京都の補助金は平均279万円の受給実績",
+      "category": "暮らし",
+      "source": "PR TIMES",
+      "time": "11/29(日) 14:40",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000023.000158456.html"
+    },
+    {
+      "id": "auto-3da019ae0560",
+      "rank": 2,
       "title": "【ネガポジ運用のサービス提供開始】入札量は最大で定格出力の2倍、収益向上が期待できる系統用蓄電池AIアグリゲーション「かせぐり」――価格上限が下がるなか、収益機会を広げる選択肢をグローアップが提供",
       "category": "企業",
       "source": "PR TIMES",
@@ -35,7 +46,7 @@
     },
     {
       "id": "auto-8bef79195cc2",
-      "rank": 2,
+      "rank": 3,
       "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】岐阜系統用蓄電所担保ローンファンドID1213』を募集開始",
       "category": "企業",
       "source": "PR TIMES",
@@ -46,7 +57,7 @@
     },
     {
       "id": "auto-19cdddb819b7",
-      "rank": 3,
+      "rank": 4,
       "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】岐阜系統用蓄電所担保ローンファンドID1212』を募集開始",
       "category": "企業",
       "source": "PR TIMES",
@@ -56,59 +67,48 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000966.000013809.html"
     },
     {
-      "id": "auto-de76979a868c",
-      "rank": 4,
-      "title": "蓄電所（系統用蓄電池）の運用を預ける「アグリゲーター」を数える連載を開始 届出187社のうち需給調整市場の取引会員は115社",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "11/29(日) 13:10",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000004.000195288.html"
-    },
-    {
-      "id": "auto-94e0e0ea1608",
+      "id": "auto-1fa3704729f6",
       "rank": 5,
-      "title": "株式会社ECODA（エコダ）、テスラ新型蓄電池「Powerwall 3」×太陽光の受付を開始。太陽光と直接つながるハイブリッド型、東京都の補助金は平均279万円の受給実績",
+      "title": "系統用蓄電池のデューデリジェンスを解説するウェビナー開催へ",
       "category": "その他",
-      "source": "オリコンニュース",
-      "time": "11/29(日) 5:46",
+      "source": "Dellows News",
+      "time": "11/29(日) 9:00",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KY1VUcEdDZW5RZVUzdnVsOE1QbDJJTktFNzl0am9HQ0xRb1o0MW1JS3EzdGVRU0s5dUpNcEN0TUlqNGhlalNtdmw5Mm8wYTVWUURwY1ZVOVI?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wY2IxWkpsRXVQT1JoTDFuU0MwTFhUUE8zMG1uVXNQMlRTeVJvUWxQYmM2TVVONHhOY1plUlRaTUpoZXZ3dlNr?oc=5"
+    },
+    {
+      "id": "auto-f1391b923cd1",
+      "rank": 6,
+      "title": "非常用照明用バッテリーの世界市場（2026年～2032年）、市場規模（鉛蓄電池、ニッケルカドミウム電池、ニッケル水素電池、リチウムイオン電池）・分析レポートを発表",
+      "category": "技術",
+      "source": "アットプレス",
+      "time": "11/29(日) 8:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SS1R1bkdxeEF3LTQ0LUlJNzY0ZGFucFQ5ak53akFhaXRraW9rcG9jeGhnMmVjTW1pMF9Md2Y3aGc2alRlLVBFZnc5U0loVkU?oc=5"
+    },
+    {
+      "id": "auto-2bba911189ba",
+      "rank": 7,
+      "title": "プレスリリース：株式会社ECODA（エコダ）、テスラ新型蓄電池「Powerwall 3」×太陽光の受付を開始。太陽光と直接つながるハイブリッド型、東京都の補助金は平均279万円の受給実績（PR TIMES）",
+      "category": "その他",
+      "source": "毎日新聞",
+      "time": "11/29(日) 5:52",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52TzRUd1hRZFVtbFNkNDNaaW45RmhuU3ZvZGJJdUdrODBWMUlXb2lDcjJpY0JHTjhZckVQTnBDSktXajJ1Rnh1ck05VjRjeWdJR25aRW5Cb0IwaXJIQVB6QmRYLVdoVTc0?oc=5"
     },
     {
       "id": "auto-7e8ded888a34",
-      "rank": 6,
+      "rank": 8,
       "title": "KNホールディングスによる総額76億6100万ベトナムドンを超える水上太陽光発電プロジェクトの建設がダクラク省で開始された。",
       "category": "その他",
       "source": "Vietnam.vn",
       "time": "11/29(日) 4:56",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM3ZtWXJzbnoyTXVJUllFQjg1RnNEcDNhY3YyX2k3a1BPSFg3czF0QmFhV0s1UnRrSEgybW5OWXB6YXJqM3ZpYUJFNUxjZ19RVzZpYmhmYS1lQ3JROXp2dmhlc3ZGMUVSSjJRWTkySWtQMGZVS0hmanBnTVBhd010RmFyTjBaX3NBOUs5NF8wZHZtUmV1WHZNUVplanZ4WTlVcWhxcG5oZFc?oc=5"
-    },
-    {
-      "id": "auto-6e5a89d055e6",
-      "rank": 7,
-      "title": "KNホールディングスは、総額76億6100万ベトナムドンを超える浮体式太陽光発電プロジェクトの建設を開始した。",
-      "category": "その他",
-      "source": "Vietnam.vn",
-      "time": "11/29(日) 4:54",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVdtTjRiUWVjNDRyN2lfVFpYMnAyV0RMekxRdGhmWDYxQ3BqcG0tUktwTjh3SnNYUjFuZGxwSzRlVzFjSFhnVWR2Yzg3SzV4Y1EtUnczS0NwN3hlcktNaVg1SzYwbW81SGlBREJLOGJEWFUtcDhZSkV2VV9felkzNTh6M1I3VVB1blRqekFVU0Z5cFk?oc=5"
-    },
-    {
-      "id": "auto-d8df96cdc10f",
-      "rank": 8,
-      "title": "GG Power社は、屋上太陽光発電市場を見据え、3種類の蓄電池製品を発表した。",
-      "category": "企業",
-      "source": "Vietnam.vn",
-      "time": "11/29(日) 4:51",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTW1QeTB4dU9zM3p0SkNqZ2ZLYVpldmw0RzNKcWwzUkRLUFRpNTNueFVZbkR1Rmt0UWRIMDZiemZqSmxUUmRfa2VtVXppdUhlSExrcC1uRElEVDE4b1BYMUdZLTZpOWFKLTBsYVZPM2RNRmlDTzhpS1l4YlB1bFY2N3VTaXNrbERUYnhWV0J2dTlYLXNEVVI3SEt2X0xFa3Bfem53N3lzbw?oc=5"
     }
   ]
 }
