@@ -21,13 +21,13 @@
     "slug": "business",
     "icon": "business",
     "label": "企業",
-    "count": 57
+    "count": 60
   },
   {
     "slug": "tech",
     "icon": "science",
     "label": "技術",
-    "count": 197
+    "count": 196
   },
   {
     "slug": "life",
@@ -45,6 +45,6 @@
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 486
+    "count": 484
   }
 ]
