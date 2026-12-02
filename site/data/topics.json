@@ -11,104 +11,104 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-488edc7e3f97",
-    "title": "みずほ銀、「貸し倒れリスク」を投資家に販売 年4000億円の融資余力に - 日本経済新聞",
-    "summary": "みずほ銀行は企業向け融資の貸し倒れリスクを証券化し、他の金融機関や投資家に販売する事業を始める。リスクを外部に移転することで新たに年4000億円程度の貸出余力を生み出す。人工知能（AI）関連や脱炭素分野への投資など企業の旺盛な資金需要に応える狙いがある。みずほは法人融資の外販に「…",
-    "category": "その他",
-    "source": "はてなブックマーク",
-    "time": "12/2(水) 8:04",
+    "id": "auto-ec4666da95e4",
+    "title": "着想から稼働までどれくらいかかるのか――系統用蓄電池プロジェクトのスケジュールを読み解くウェビナーを開催",
+    "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+    "category": "企業",
+    "source": "PR TIMES",
+    "time": "12/2(水) 18:00",
     "comments": 0,
-    "source_url": "https://www.nikkei.com/article/DGXZQOUB294X90Z21C26A0000000/",
-    "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3929954025112026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;h=630&amp;w=1200&amp;s=fb45b67fee5f5f05c497de73c603380a"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000296.000181124.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/181124/296/181124-296-81f97e0e95b726eb047c24dcf85772bb-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-e1b7960ab56a",
+      "id": "auto-52572c0b6209",
       "rank": 1,
+      "title": "【取り扱い開始】『お陽さまテックのえねこ』、テスラ認定販売施工会社として新型家庭用蓄電池 Powerwall 3 の取り扱い・施工サポートを開始",
+      "category": "暮らし",
+      "source": "PR TIMES",
+      "time": "12/2(水) 17:55",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000055.000179001.html"
+    },
+    {
+      "id": "auto-ea7c5431165f",
+      "rank": 2,
+      "title": "テスラ家庭用蓄電池 Powerwall 3、東京都DR補助金の対象に",
+      "category": "暮らし",
+      "source": "PR TIMES",
+      "time": "12/2(水) 15:41",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000027.000043349.html"
+    },
+    {
+      "id": "auto-adbb42add16e",
+      "rank": 3,
+      "title": "ダクラク省が8240億ドン以上の太陽光発電所プロジェクトへの投資を承認",
+      "category": "その他",
+      "source": "Laodong.vn",
+      "time": "12/2(水) 9:10",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzg1S1IzeEhESXMxeGhVdWpNenVGV2w4MkJoVjV6MlZoc2RmQklFTFE2RHcwb2R6MGlZY2lnSmFDMERuV0U5LUs3bzBUQk5BX1U2dGtwbDF3VEdLNGpUX2NLcjZXLUt5ZzBXQ0FDRVQ1YWJ0X2s0M2lNRm5UTTJmQ1hqX0RWTXFFUkNfVmNDZ1NMMTNBWTZCQm56VjNGVk9LT05GSDItUDNlamVMTFpB?oc=5"
+    },
+    {
+      "id": "auto-d99480b60dd0",
+      "rank": 4,
+      "title": "COP31の成果を報告脱炭素・生物多様性で日本の存在感発揮 | お知らせ | ニュース",
+      "category": "国際",
+      "source": "自由民主党",
+      "time": "12/2(水) 8:22",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqTm95Nk1sUGt1WGozTEh3dU9EOHNvVXA2ZzQ0eV9WQlZQMVZPUlpId0VoZzBRNHJOZ0s0TWRnZ2paY2w2OFJmTm0xdGhseVROamFKX2g1MVh4dkNnTFE?oc=5"
+    },
+    {
+      "id": "auto-488edc7e3f97",
+      "rank": 5,
+      "title": "みずほ銀、「貸し倒れリスク」を投資家に販売 年4000億円の融資余力に - 日本経済新聞",
+      "category": "その他",
+      "source": "はてなブックマーク",
+      "time": "12/2(水) 8:04",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://www.nikkei.com/article/DGXZQOUB294X90Z21C26A0000000/"
+    },
+    {
+      "id": "auto-41b83291245f",
+      "rank": 6,
+      "title": "IS東西、韓国・忠清北道の陸上風力を共同開発へ",
+      "category": "国際",
+      "source": "Chosunbiz",
+      "time": "12/2(水) 7:14",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2M0SnFMX0ZPOGlTanV0dF9va3N5R0Mwcl9FWjlPSWdNY1VBR2ROclNHSE1wRWtGY2l6RVBEbFhKVUNDU3BJSHJRWk9GNklYRXlaR3k1YTNCYzczN1VXUVotRDVxUHVRTmlQQ1hvbXhZOS1TUmxoVldzS0twelZheF9UbVrSAZgBQVVfeXFMUGxIOVV0dlVMSlJETVR0Y0cteFVDajVLeGVUbTlRV3NzXzRneXlpMmFJd3c5U3ctTUlZWVhwQVUtMXhiNkE5V29pWVZYM3lEb1pqZG5xTEM2LUM0Qnp0dkd3cXYyNzFKREF1QVBqdFhVQ01vUUUteXBqbmJ3MVZLUlB0czUzN2x5ci1PN0h0aUE2QVAxdHozYUM?oc=5"
+    },
+    {
+      "id": "auto-47f09fd833b9",
+      "rank": 7,
+      "title": "ＷｉｎＧＤ社設計の船舶エンジン完成 三井Ｅ＆Ｓ玉野が脱炭素へ２元燃料",
+      "category": "その他",
+      "source": "山陽新聞",
+      "time": "12/2(水) 6:52",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45TWFHdGZ3RGZoeGNmN0hyelpLS0NySXZ0Um1SM1BwaFIzMXc5VFpCWXAwWEZwUjE3Zk5EcHBReHNlYi1PM0Z4Sm5wNU9wZE1qaWc?oc=5"
+    },
+    {
+      "id": "auto-e1b7960ab56a",
+      "rank": 8,
       "title": "太陽光の余剰電力を水素にして貯蔵 清水建設、利用効率の向上を実証",
       "category": "技術",
       "source": "日本経済新聞",
       "time": "12/2(水) 6:28",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Mb0VhNzRWX3lGdVhENTRvZ3ZTck1TUnh2NW13MXFhakN6QnYwMzZDZ0ZROUR3Wk8tXzlYdnhvekFUMkpLRmZaejM0VDNjdUFzRTQxWG02bWlsSWNQRzJOdjdhOU5ud2xka2RDNQ?oc=5"
-    },
-    {
-      "id": "auto-cf7604599d87",
-      "rank": 2,
-      "title": "北海道環境局の管内の脱炭素先行地域7件を独自調査。若者・学生が担い手の計画は2件。若者と自治体をつなぐ一般社団法人リジェネレーションが調査レポートを11月26日に公開",
-      "category": "自治体",
-      "source": "愛媛新聞",
-      "time": "12/2(水) 6:12",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OZHdDcDBteUJGX1U2bGRHNmNFVGZtUm5MTmt5ZlJ3LTBHTFY2Sk1jZGM1ZXNva09jMkx4MHNGbzhRTlNKMmctenRXUDBCal9CbEh2WTdZaEwyREtW?oc=5"
-    },
-    {
-      "id": "auto-4ad731dda542",
-      "rank": 3,
-      "title": "「カーボンニュートラルフェアinかごしま」を開催しました",
-      "category": "その他",
-      "source": "鹿児島県公式ホームページ",
-      "time": "12/2(水) 6:10",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DTDhUTHA4cnRoM2ktV0EtOFFwU0NZQjFfdWZPbWpSTlU5bGZoTGFsVFJUSGtIQk42bEJORHctLWZIYi1pSzlka3VHVnN3WmdxZE1ZWG1aSDdRamwwZmdzWktDdXpKZw?oc=5"
-    },
-    {
-      "id": "auto-0663a1448e49",
-      "rank": 4,
-      "title": "ダクラク省は、新たな太陽光発電プロジェクトへの投資を承認した。",
-      "category": "その他",
-      "source": "Vietnam.vn",
-      "time": "12/2(水) 5:43",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalpKbjktb2dzNThfYnZQNDhka01RWFhOLVhUSzNma2JETzNVTkx4U2NUNVRUb3BfNVJvWWR4clRpWldYQ0NsWElERXBiRG5meXRfNEZaTmlqQXJyY0E2VDBLUzJlMlJKQmhPcmh6Q0xVM1N4SHg2cXhnYm1rUkpFOTJCYlBwSXNoeE1GV1Fhckd4V2NOa1E?oc=5"
-    },
-    {
-      "id": "auto-132eae86f95b",
-      "rank": 5,
-      "title": "台湾が洋上風力開発を加速、融資保証上限3900億円に引き上げへ",
-      "category": "国際",
-      "source": "亜州ビジネス中国",
-      "time": "12/2(水) 5:37",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wWUpPSm9abmtFZlppYURLZmFrdHE3Q09TNUlyOF9IclNpM2JiLURxY003UTNfdDd3clFDNjQtSlFzWGZVRC1hOTVnTnQ4a0ZrTHVDb3BLZHR2Qjh3SlNKMTYwYjRuUDh5?oc=5"
-    },
-    {
-      "id": "auto-9f6d3c2c1e64",
-      "rank": 6,
-      "title": "原発2基分・2.37GWの済州・楸子海上風力、事業者を再公募",
-      "category": "その他",
-      "source": "조선일보",
-      "time": "12/2(水) 5:02",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUd2UFRzZWR1VEVmZnJvbkxPSkhjMmU5Z253bzFyYnFGU05GT2FvMlpGVGFKQlJxemdaWkZlMGpNa3FzLWZoU1FsWmVJdjhEZFczUHQ3bWRFYlFCTWdjTkZHTjU2a253N3Jwby1fdVNVazZDQjMzRWQ1M3Q3RlY0Q1dVWlJ6QkItYlVpUVpn?oc=5"
-    },
-    {
-      "id": "auto-39616dcca43f",
-      "rank": 7,
-      "title": "日独の年間太陽光発電量が1000億kWh突破！両国の太陽光の現在と課題｜北村和也さんの再エネの達人",
-      "category": "その他",
-      "source": "solarjournal.jp",
-      "time": "12/2(水) 4:52",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UT0hFeXhfSzFJeWwyYVZYSVEyUnNXVGhuNzZSLWhHLXdSblJEY3d1T2liMWpnbUZ1Ym1WWHJVbHZETHB2ZW55YjkxUVVQZw?oc=5"
-    },
-    {
-      "id": "auto-6ef97830bbd3",
-      "rank": 8,
-      "title": "みのる産業、電動農機の開発に力 脱炭素へ芋収穫機や小型耕運機",
-      "category": "その他",
-      "source": "山陽新聞",
-      "time": "12/2(水) 4:36",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54bElfOUk5RzVFdE5xYWMweVdFR0taMmx1TDlONkNFTk9GQ3lnWEV6Vmpab2R6QktOa1dyYlQwVG94a29xeFkzNWFsR0RxSktXUmc?oc=5"
     }
   ]
 }
