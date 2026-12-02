@@ -11,104 +11,104 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-43553b37c7cb",
-    "title": "熊谷組、スペインで浮体式洋上風力発電の実証に参加",
-    "summary": "熊谷組、スペインで浮体式洋上風力発電の実証に参加&nbsp;&nbsp;日本経済新聞",
+    "id": "auto-488edc7e3f97",
+    "title": "みずほ銀、「貸し倒れリスク」を投資家に販売 年4000億円の融資余力に - 日本経済新聞",
+    "summary": "みずほ銀行は企業向け融資の貸し倒れリスクを証券化し、他の金融機関や投資家に販売する事業を始める。リスクを外部に移転することで新たに年4000億円程度の貸出余力を生み出す。人工知能（AI）関連や脱炭素分野への投資など企業の旺盛な資金需要に応える狙いがある。みずほは法人融資の外販に「…",
     "category": "その他",
-    "source": "日本経済新聞",
-    "time": "12/2(水) 3:20",
+    "source": "はてなブックマーク",
+    "time": "12/2(水) 8:04",
     "comments": 0,
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yNmR2akpZOEZfMFlON2RSSGJPZlh5ZTF2NkdSQmhEYWFwRUpuSEtScmZXS05POXVlaE5tMXBFT0Y5aC1GMllON1MxMDNQYVUycGd4RzE1LUhCV1VLZm1wd2xJTjhhVUExa3p3Uw?oc=5",
-    "image": null
+    "source_url": "https://www.nikkei.com/article/DGXZQOUB294X90Z21C26A0000000/",
+    "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3929954025112026000000-1.jpg?auto=compress&amp;bg=FFFF&amp;crop=focalpoint&amp;fit=crop&amp;fm=jpg&amp;h=630&amp;w=1200&amp;s=fb45b67fee5f5f05c497de73c603380a"
   },
   "headlines": [
     {
-      "id": "auto-39616dcca43f",
+      "id": "auto-e1b7960ab56a",
       "rank": 1,
+      "title": "太陽光の余剰電力を水素にして貯蔵 清水建設、利用効率の向上を実証",
+      "category": "技術",
+      "source": "日本経済新聞",
+      "time": "12/2(水) 6:28",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Mb0VhNzRWX3lGdVhENTRvZ3ZTck1TUnh2NW13MXFhakN6QnYwMzZDZ0ZROUR3Wk8tXzlYdnhvekFUMkpLRmZaejM0VDNjdUFzRTQxWG02bWlsSWNQRzJOdjdhOU5ud2xka2RDNQ?oc=5"
+    },
+    {
+      "id": "auto-cf7604599d87",
+      "rank": 2,
+      "title": "北海道環境局の管内の脱炭素先行地域7件を独自調査。若者・学生が担い手の計画は2件。若者と自治体をつなぐ一般社団法人リジェネレーションが調査レポートを11月26日に公開",
+      "category": "自治体",
+      "source": "愛媛新聞",
+      "time": "12/2(水) 6:12",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5OZHdDcDBteUJGX1U2bGRHNmNFVGZtUm5MTmt5ZlJ3LTBHTFY2Sk1jZGM1ZXNva09jMkx4MHNGbzhRTlNKMmctenRXUDBCal9CbEh2WTdZaEwyREtW?oc=5"
+    },
+    {
+      "id": "auto-4ad731dda542",
+      "rank": 3,
+      "title": "「カーボンニュートラルフェアinかごしま」を開催しました",
+      "category": "その他",
+      "source": "鹿児島県公式ホームページ",
+      "time": "12/2(水) 6:10",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DTDhUTHA4cnRoM2ktV0EtOFFwU0NZQjFfdWZPbWpSTlU5bGZoTGFsVFJUSGtIQk42bEJORHctLWZIYi1pSzlka3VHVnN3WmdxZE1ZWG1aSDdRamwwZmdzWktDdXpKZw?oc=5"
+    },
+    {
+      "id": "auto-0663a1448e49",
+      "rank": 4,
+      "title": "ダクラク省は、新たな太陽光発電プロジェクトへの投資を承認した。",
+      "category": "その他",
+      "source": "Vietnam.vn",
+      "time": "12/2(水) 5:43",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalpKbjktb2dzNThfYnZQNDhka01RWFhOLVhUSzNma2JETzNVTkx4U2NUNVRUb3BfNVJvWWR4clRpWldYQ0NsWElERXBiRG5meXRfNEZaTmlqQXJyY0E2VDBLUzJlMlJKQmhPcmh6Q0xVM1N4SHg2cXhnYm1rUkpFOTJCYlBwSXNoeE1GV1Fhckd4V2NOa1E?oc=5"
+    },
+    {
+      "id": "auto-132eae86f95b",
+      "rank": 5,
+      "title": "台湾が洋上風力開発を加速、融資保証上限3900億円に引き上げへ",
+      "category": "国際",
+      "source": "亜州ビジネス中国",
+      "time": "12/2(水) 5:37",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wWUpPSm9abmtFZlppYURLZmFrdHE3Q09TNUlyOF9IclNpM2JiLURxY003UTNfdDd3clFDNjQtSlFzWGZVRC1hOTVnTnQ4a0ZrTHVDb3BLZHR2Qjh3SlNKMTYwYjRuUDh5?oc=5"
+    },
+    {
+      "id": "auto-9f6d3c2c1e64",
+      "rank": 6,
+      "title": "原発2基分・2.37GWの済州・楸子海上風力、事業者を再公募",
+      "category": "その他",
+      "source": "조선일보",
+      "time": "12/2(水) 5:02",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUd2UFRzZWR1VEVmZnJvbkxPSkhjMmU5Z253bzFyYnFGU05GT2FvMlpGVGFKQlJxemdaWkZlMGpNa3FzLWZoU1FsWmVJdjhEZFczUHQ3bWRFYlFCTWdjTkZHTjU2a253N3Jwby1fdVNVazZDQjMzRWQ1M3Q3RlY0Q1dVWlJ6QkItYlVpUVpn?oc=5"
+    },
+    {
+      "id": "auto-39616dcca43f",
+      "rank": 7,
       "title": "日独の年間太陽光発電量が1000億kWh突破！両国の太陽光の現在と課題｜北村和也さんの再エネの達人",
       "category": "その他",
       "source": "solarjournal.jp",
-      "time": "12/2(水) 3:08",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55dVk2WV9GeFRKLXpNaEotN3F1QzNaSXNKUF83UlRaTVFtTUlIb091OHNkNFhaYTQ1ekRyWXBYU3JuTXloX1Jvb0xIYXl4Wnp2ck1XXw?oc=5"
-    },
-    {
-      "id": "auto-148f1c888928",
-      "rank": 2,
-      "title": "「何から始めればいいのか」気候変動対策の視点で\"脱炭素経営”の手法を学ぶ 県内外の企業が太陽光発電や蓄電池の活用など相談 福井",
-      "category": "その他",
-      "source": "福井テレビ",
-      "time": "12/2(水) 3:06",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SRXhkZWYxSmFTRGhYMmJBSVFVZmhwMkprN3V0NHI4bEVyb0lpeXdIRjlQZ19nbmxRZlRaMEpkOWRxejNobC1OX1pvMmV5dnhsYWhIMVIxUzBkOG1QaXZHZ204R21mN1Yx?oc=5"
-    },
-    {
-      "id": "auto-a56900c9646b",
-      "rank": 3,
-      "title": "再生可能エネルギー、新エネルギーへの多くの優遇措置",
-      "category": "技術",
-      "source": "Laodong.vn",
-      "time": "12/2(水) 3:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXNUMnJ3R0J2aGlmbFRRM0Q4b1Q3cFhpOE41SkZOcW9pVklFaHJLWGFIT1hZNURYV1E1cXBMX2J4c3c4c3JJUG8zNFp4TktXUDFraTJwTURDMDlNaTFmMUM2OTVtM0U1M2FCTVlYc2tpbzZDcEs3aTM0bmpsbVZTc0gyM25NWk5uWTJ2ellIcXZzSEI5bVE?oc=5"
-    },
-    {
-      "id": "auto-0225f5e6483b",
-      "rank": 4,
-      "title": "高出力水素燃料電池システムの世界市場（2026年～2032年）、市場規模（500～800 kW、800 kW以上）・分析レポートを発表",
-      "category": "技術",
-      "source": "アットプレス",
-      "time": "12/2(水) 2:30",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mcFRIeHZqWHdOU1pmQUhCUkMxYW10QzdETTZqQklpM0xhdzEzQ0lqbHZjT2Z4OV8zc013a3JBS2ZmeE9ia1U1RVFSd2dVZmc?oc=5"
-    },
-    {
-      "id": "auto-2b38de3e0f4a",
-      "rank": 5,
-      "title": "水素利活用身近に 原町 燃料電池の仕組み理解",
-      "category": "技術",
-      "source": "47NEWS",
-      "time": "12/2(水) 2:11",
+      "time": "12/2(水) 4:52",
       "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iWk1vTHMzZGtMSExHQTQ0NHVKbzR1WEVYeFVadnRMeHlCcUFJUVpWSGU0cnB4Wk83ck9mRVhNeDkyc0J0dERaQjdtZw?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UT0hFeXhfSzFJeWwyYVZYSVEyUnNXVGhuNzZSLWhHLXdSblJEY3d1T2liMWpnbUZ1Ym1WWHJVbHZETHB2ZW55YjkxUVVQZw?oc=5"
     },
     {
-      "id": "auto-9bb2bdd93f93",
-      "rank": 6,
-      "title": "パシフィコ・エナジー、4号となるフルマーチャント型蓄電所が稼働",
-      "category": "その他",
-      "source": "ニコニコニュース",
-      "time": "12/2(水) 2:03",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQVEtLNEs2UmR0ZzgzazNnU1pIVzBEMFZNQWFvUUtNQThoMkJIanlLekNVU2t2S0Fvblh2Rm01Yk94Y3F0OEVrNzg3RmVQMHdjRW9XYmdJcl9MS3JwbjRyR1ZjdWNHWUpIRjlpa04wLWkwSk5rVmdEalpxY3I?oc=5"
-    },
-    {
-      "id": "auto-884816075db0",
-      "rank": 7,
-      "title": "中国の水素自動車市場で現代自が存在感、トヨタなど抑え外国勢トップ＝韓国ネット「技術流出に注意」",
-      "category": "技術",
-      "source": "ライブドアニュース",
-      "time": "12/2(水) 2:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlUFc4blRFZUpfazdsZ0ZKQ2N4SF82dUVCSWpLb3M2Z1M5TGtnOFM1T3E5UVoyd2M2V3NHZ1pEeWVlQklzVUFzMFVTWHVZVVVGR2ExT0Vha01kblA3NEZj?oc=5"
-    },
-    {
-      "id": "auto-ae87a3aea37b",
+      "id": "auto-6ef97830bbd3",
       "rank": 8,
-      "title": "独のエネルギー転換学ぶ 福大水素総研がセミナー",
-      "category": "技術",
-      "source": "47NEWS",
-      "time": "12/2(水) 2:00",
-      "tag": "NEW",
+      "title": "みのる産業、電動農機の開発に力 脱炭素へ芋収穫機や小型耕運機",
+      "category": "その他",
+      "source": "山陽新聞",
+      "time": "12/2(水) 4:36",
+      "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsZFg0YmlzZzFoWU9TWXRuTGt5akRaZ2dNYVE2VjFTWTJZc2ExalV0TC1NS2FURm16WlRNWTVZVXI4YVd6Q3NldGhYcw?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54bElfOUk5RzVFdE5xYWMweVdFR0taMmx1TDlONkNFTk9GQ3lnWEV6Vmpab2R6QktOa1dyYlQwVG94a29xeFkzNWFsR0RxSktXUmc?oc=5"
     }
   ]
 }
