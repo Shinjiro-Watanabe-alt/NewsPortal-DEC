@@ -1,19 +1,39 @@
 [
   {
-    "id": "auto-b08e42b2e8f1",
-    "title": "会場＆WEBセミナー：2月26日(金)「導電性カーボンブラックの特徴とパワーソース分野への応用およびＳＤＧｓ型炭素材料の展望」",
+    "id": "auto-de45574ccc31",
+    "title": "大雪予報の12月3日、蓄電所（系統用蓄電池）や発電所が「待機」を売る北海道の市場で、一次調整力の申し込みが10月1日からで最少になりました",
     "category": "企業",
     "accent": false,
     "source": "PR TIMES",
-    "time": "0:10",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000001940.000080053.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/80053/1940/80053-1940-41ab617ee7fc037595af44500f5208a4-1920x1005.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "time": "2:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000024.000195288.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/195288/24/195288-24-00d37e982f61ce1527500f9baf3cf0a3-2112x974.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-114a6b0ceced",
+    "title": "蓄電所（系統用蓄電池）の市場ノート12月号を公開 11月に管区ごとに値段が違った訳と、12月に見込まれる7つの出来事を、公表データでまとめました",
+    "category": "企業",
+    "accent": true,
+    "source": "PR TIMES",
+    "time": "1:40",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000022.000195288.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/195288/22/195288-22-7aa89c8598ff84ad23948cea16d1c6ee-1700x906.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-452beac85910",
+    "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始",
+    "category": "その他",
+    "accent": false,
+    "source": "ニコニコニュース",
+    "time": "17:00",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53Tmc3T1NBY2hYSTRfbE1uN21raEtFNThvV0t6Z3FIZTFhRUFWcC00U0hvQ0NVNExsLUNuWjREcGRGX3RWdG9jdGZfWnZiNG1ub1BYdWREa3NqbEZpYkQwR0IxQVF5amZ4Tk1lT2JEbEV2V0FRaXc?oc=5",
+    "image": null
   },
   {
     "id": "auto-993ecada779b",
     "title": "家庭用太陽光発電、補助金を７万バーツに増額案",
     "category": "国際",
-    "accent": true,
+    "accent": false,
     "source": "NNAアジア",
     "time": "15:00",
     "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fWmhBaUx2cTZhWFZ4ei1VSFJPc3E1azI0aDd6bnVXeGZwZVEwQnkyOUNPQjFFMXJjVjNlalFYOXY3bDFlN2c?oc=5",
@@ -23,7 +43,7 @@
     "id": "auto-cb3f1a0a6946",
     "title": "海水に二酸化炭素を溶かすと、水素づくりが1000時間止まらなかった - ナゾロジー",
     "category": "技術",
-    "accent": false,
+    "accent": true,
     "source": "はてなブックマーク",
     "time": "14:38",
     "source_url": "https://nazology.kusuguru.co.jp/archives/213556",
@@ -43,7 +63,7 @@
     "id": "auto-184d257e9bdc",
     "title": "【Earth hacks×愛媛県】脱炭素イベント「第3回えひめ愛顔のデカボ商店街」を12月12日に開催！",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "Infoseek",
     "time": "14:15",
     "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ORTJEWWZ2cTRSeFlYX1VQTmJRdVdlRTZGT0xCRmdCRWlvX1EzMVVVRmdkekhjS2Y4SURxX0V3RVNlU2h4VklYYUdmSnJRYmNKOFNrMGQ1SGhQN1ZoYzl5QWE2YzVPWVhSY0tLV2FMWmI5UQ?oc=5",
@@ -53,10 +73,20 @@
     "id": "auto-0534bb8fe555",
     "title": "【日本蓄電池との共同プロジェクト】岐阜県揖斐郡で約2MW系統用蓄電所が受電開始",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "ニコニコニュース",
     "time": "12:21",
     "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwa2NuTm8tVGFxRl80Sm1uTThYNWs3dnRna1ZfcDlmZHYtbzdRdXJsZmhxM3B5dGhxSFAyakEwLTlEd2NDcWRzYlI0dkowcVFCVWs0RzRRb0NDcjhTbHJFN0RhQ2Q0Mmsw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-d5805e4528fd",
+    "title": "中国の洋上風力発電が世界をリード―中国メディア",
+    "category": "国際",
+    "accent": false,
+    "source": "Record China",
+    "time": "12:11",
+    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wc2JXRy1uYVZnWXBjRWFEYWZsZG5lODhlSlJhNzIxcE9mTEVScEVJNDRBcnQyLWw5N2h1RDhvcURTRkFTeEpKRGljQkRMbWZaZVM1alNHdmlMeEZR?oc=5",
     "image": null
   },
   {
@@ -80,6 +110,16 @@
     "image": null
   },
   {
+    "id": "auto-97d1417830e6",
+    "title": "法人向けに再生可能エネルギーと脱炭素経営の普及に向けて、株式会社サニックスエンジニアリングと株式会社大電社がパートナーシップを締結",
+    "category": "その他",
+    "accent": false,
+    "source": "日刊工業新聞",
+    "time": "11:28",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53XzFVbUxKZl91RXc4M0JvVXhFZmZPMHNEdWdMX3JxYlppWVA4ZUJSV05LV2trT1FZRkNnYlRxZDVVdU9KN285bVY5SGt3SHlWTmczWU8xM1U?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-19814f0307e0",
     "title": "GreenAI、COP31速報ウェビナー「『1.5℃超過』時代の脱炭素 ― COP31視察報告×IPCC著者対談」を12月11日（金）にオンライン開催 (2026年12月3日掲載)",
     "category": "国際",
@@ -90,10 +130,40 @@
     "image": "https://prcdn.freetls.fastly.net/release_image/131956/51/131956-51-7ef48f2cc06072f932c799fd119b762c-1920x1080.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
+    "id": "auto-3ddbf6af7f68",
+    "title": "山形・鶴岡の風力発電 事業主体が撤退「資材高騰で採算性低下」",
+    "category": "企業",
+    "accent": true,
+    "source": "au Webポータル",
+    "time": "11:17",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Bd2twX0VCam1JZUpZWjNlZWlENmdKSDR3MjZ5VVNSZ2VkWko5UG9nbjBLMjNyS0Z4Mnl2WnZ5SjAyQzd3eUcyd2dmLUZHeVNhVWNWdFlob0NuVVdrVFdwdW5nNGFOWVNLSmtRWDhn?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-e20d2dc54e93",
+    "title": "VattenfallとCIP、オランダ沖で1GWの市場取引型洋上風力発電所に投資",
+    "category": "その他",
+    "accent": false,
+    "source": "Securities.io",
+    "time": "11:13",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDNVcjR4eE5BYTdWR1pOM2Y0NkVuYi1UaW9OUWE5T3REc1Z6RlJVRTVXQTlkWDc2OE9HNTljMko2VHE4R1E0UzN1SEpSalJab0FBYXpWVXFySklHYTktOWN6bGpOYk0yRVdpY2hKbzEtLUdkcUtWLTBTTGZ0ZDc2TzU4S0N6dVhYWEpPb1pnNXVKNm5ZMlgzNVYzWkNUQQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-7be856bf8be4",
+    "title": "ジャパンブランディング、系統用蓄電池に関するウェビナーを2026年10月開催へ",
+    "category": "その他",
+    "accent": false,
+    "source": "Dellows News",
+    "time": "10:57",
+    "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBDNGVHWlRtREwyd2JLMGs3N2F1Y1p6Yy1QTEdXVXJreFM2Q0VvLXV0U0xiUjg5UVBSVWc4RGxOZUtJYXlHbFE?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-9cde7f85e05b",
     "title": "ハードワイヤード電源ホイップ市場2035年見通し：蓄電導入が需要を加速 - ニュースと統計",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "IndexBox",
     "time": "10:56",
     "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc214TUIxSXlfWTBaNTVSZkFRU3c0S0JiZG5oeWM5N3J4MzdfdDB5cmxoaFRVMU9CRlMtSXFIVUY1cUN2OTY3Q0cxMHliSVJqaENBV1JLNVpnbG5wMUNRMkY5TFRiSkNpS1VINWxsdGlrM3dxYmozeE1YQmV0RnMtQllfXzJfTGpWaG1ZNXhodlVQejBMSVZVMWd4RmdRd0txYkoxWFNmYnZyb2xMU0ZXTlNCLXBlRHl3V2w2NWdsZXR5MHoyTnNsd3JB?oc=5",
@@ -103,20 +173,10 @@
     "id": "auto-0a27cca9dd31",
     "title": "日創グループ、蓄電池併設の太陽光発電所 岩手で建設",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "日本経済新聞",
     "time": "10:51",
     "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12bXQtcGl6QzBCNkl5LWpLU1JEOFRJTWtnS1VTX3hFaExydTJkZ1dqam5HM2JraXpMWEkxM0ZqbnA3d01NLUhhRlFCeXkwS3hmdVhCX19IMl9WTHRpR3VXN0pKREF3YlFxNUhoWQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-ad3a77853adf",
-    "title": "生ビールを瓶ビールに切り替えも 炭酸ガスが2倍に値上がり 脱炭素化の流れで飲食店に新たな悩みの種",
-    "category": "その他",
-    "accent": false,
-    "source": "au Webポータル",
-    "time": "10:10",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uV1pWN3JfalpJMlJRY1l3bEhIeUZObnBpWmVqNHZGM3ZSeXhPc2cteW9MU1lLZElfU3NOclpnVExjTFVzdTN2Z2hhTVFjQ0EybWhFTElyZmN6RnEybVM3RzdDcFloZnFCV0NoSlBn?oc=5",
     "image": null
   },
   {
@@ -140,6 +200,16 @@
     "image": null
   },
   {
+    "id": "auto-ad3a77853adf",
+    "title": "生ビールを瓶ビールに切り替えも 炭酸ガスが2倍に値上がり 脱炭素化の流れで飲食店に新たな悩みの種",
+    "category": "その他",
+    "accent": false,
+    "source": "TBS NEWS DIG",
+    "time": "10:04",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxTXA0bWdmVHd6WDRrcThKVHV4UWR3c1FNVmZ6cVEyY05NTUs3YnZXYVZRS240bUxndGZUQkg4SlcwZ1NwZGY0azE4Z1g5X3BuYXFFckdmVE8zVkxfRk1oc1I5NFJQbFk?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-ecbc2bd97bec",
     "title": "バヌアツ、IMO脱炭素協議の停滞で「石油マフィア」を非難 - ニュースと統計",
     "category": "その他",
@@ -147,6 +217,16 @@
     "source": "IndexBox",
     "time": "10:03",
     "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnBkb0txbUhKVXdYdVplcm52Vjg2WDdqblVtclk2M3JEZE1MaTI5eGx5SlVmdFlLdHJrRkItQzdDOFA3czJDSDkybDJUc2FrUmFaMDY2bnFFTG1oZnRlUkZzS0tPUU83X2sxOVlSQ19iNkZ3VWViRzVFbmNwTVMwSXk0ZXJmdHRQX09TWTFEMmozNzVfd05HcEVlckQxaGZVM0pXQlFkOWVWekVZ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-30edebcc49bf",
+    "title": "「太陽光10年目の壁」に挑む 東急パワーサプライが卒FIT世帯へ蓄電池とパワコンを０ 円提供",
+    "category": "企業",
+    "accent": true,
+    "source": "ELEMINIST",
+    "time": "9:38",
+    "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0yc2M5NnlscW9BcHVzaXh4TzEyLWFEOF9IMzFrQ3NmZmZUWEVGNHhrVWxZWnl0VE5oeHdVcUhRRlppM3JZQkhiWjVn?oc=5",
     "image": null
   },
   {
@@ -163,7 +243,7 @@
     "id": "auto-e9e5701624b6",
     "title": "中小物流の脱炭素化を支えるデータ基盤構築",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "LOGISTICS TODAY",
     "time": "9:32",
     "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE45cmZvOWhaYURvZ3ZVakd2Y05uWmRBTmFSTFFiYWxkZi00NHNlWGp0SWYxZHdqSjFiNl9PaFhrWVF1elJLT1lFTlJn?oc=5",
@@ -173,10 +253,20 @@
     "id": "auto-14232480a790",
     "title": "【「NECエコ・アクションプラン2030」を推進】NECがカーボンニュートラルやサーキュラーエコノミーなど3領域で環境負荷低減へ",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "DXマガジン",
     "time": "9:32",
     "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wRTRoSmE1aDRWTFg2R3gwU1Nxc001VVNGQnFOdWVDT2hjRXZUYlJ0bzlxTUR0U1FsamV5cTN5VTR2OEVTalVPUHVpMmFUdw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-89bfa9875cfb",
+    "title": "系統用蓄電池の「成績表」には何が並ぶのか――事業者が押さえるべきKPIを読み解くウェビナーを開催",
+    "category": "その他",
+    "accent": false,
+    "source": "Infoseek",
+    "time": "9:30",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcFNmSWJhRVd0NkF3UUVNMzBEbGc0ZVZkZy1pN2IzZkJleGJ5Umg4NGVYR3FlY0NMelBRYjdnWW51N2pGNTRQTWZuWWl2djFRbFRkOFk0aVJpWVAzbGd0SDY5TjUwR2Y1MWlfWWdZU0Vhdw?oc=5",
     "image": null
   },
   {
@@ -207,96 +297,6 @@
     "source": "環境新聞オンライン",
     "time": "9:08",
     "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51UUJiSWNEZjNzT1pTQ1Z3Mkx6OVhGVDE2SjlLbGEweXlxTzdHY29zTnY3WXNnTzBaUm10dUs3MDh1Q2dkUmFpaEIwS1BJVmE3VWIydmgxbDY0S05xaXo5SHRBZlZuNzFLOERZRHAyVkJHSGFfaG9fMEpzLVNMQQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-bf78f6533fb0",
-    "title": "台湾電力の洋上風力第2期、系統接続が延期 経済部長「来年第1四半期の達成に全力」",
-    "category": "国際",
-    "accent": false,
-    "source": "BigGo ファイナンス",
-    "time": "9:05",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10WDNjbzdTOVg4X01LbGg1QmNOXzVodWFzaW1JemxZNi02N3hXTklnTDlrSmF2N2RXZ0FZQ3RzOFZvQmlGejN3LUpxM01lS0x3SkJIS28yUmdad2xzTldNdWxTMXhWV0tSczcyV3p4NzBXSkdI?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-bdcf36fef2e4",
-    "title": "洋上風力発電開発のあり方 ~地質・地盤リスク対応と協働の観点から~（12/15）",
-    "category": "その他",
-    "accent": true,
-    "source": "環境新聞オンライン",
-    "time": "9:02",
-    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50Mzh5Sm11T1F3VGxOQmhyRTlpTld5Nm5iQXV3M0lleFktVDUyYXFvVzNHNVFRakhoUlcxZk9Wb1lwSUE2VURFYWNCWlpyYnFNVlExSC1fVEdNN1Jqci1zNGN2TlRxSWotb1lwb3NzZG9aMGFwUkdWS3l5WE9OQQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-5e3df4c8b5ab",
-    "title": "埼玉県川口市とバイウィルが 「カーボンニュートラルの取組に関する連携協定」を締結",
-    "category": "その他",
-    "accent": false,
-    "source": "ニコニコニュース",
-    "time": "8:51",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aOHliR0ZCNkxZa0JGcWZZSzhBaUJNc2ZMNXFNY2xiR1c5QlZFQWV0Nk5id1NjZ3VfNDY2bHhNVlJRdXJkTGdUOXEtODBkZXcwYWpiSWVnQmczMXpMUHVFT3lQVTdOblRm?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-452beac85910",
-    "title": "【日本蓄電池株式会社】岐阜県揖斐郡にて系統用蓄電施設「NC揖斐川町谷汲名札蓄電所」受電開始",
-    "category": "その他",
-    "accent": false,
-    "source": "高崎前橋経済新聞",
-    "time": "8:26",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RTkEyRU5IdXZ3eURvQzBUZkFpX3JMRGt4dmVsSnl3a2l0czlIVFM3ek9wb0I3c3I2ZTZqS25yTWtYYU1BZHlfTTNFZHk2UC0zNW05Und3?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-dad2809cd38e",
-    "title": "プレスリリース：GreenAI、COP31速報ウェビナー「『1.5℃超過』時代の脱炭素 ― COP31視察報告×IPCC著者対談」を12月11日（金）にオンライン開催（PR TIMES）",
-    "category": "国際",
-    "accent": true,
-    "source": "毎日新聞",
-    "time": "8:23",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DSkJxM1d2U2hGUE5jSWJFS0lYMTF5OG9SdlNLLUh6VnZvSFU5WUw5c2R2eXVNNUxVaGFtMGppOFhsNDJTWnRKT3FlcWVDUGtJMUxNcU9TTnJYYzlDSVFwNGZ2dTNXd0dX?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-18cbe9f08b20",
-    "title": "脱炭素燃料活用における事業化促進支援事業（合成燃料）の募集|12月",
-    "category": "その他",
-    "accent": false,
-    "source": "都庁総合ホームページ",
-    "time": "8:08",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EN3pVb0pfdklGa0ZGTlg2Z191dVpINm9iMVhJUHdNSVlQdm1jZTZXRFQxbHFTV19XTGhJZU56Y0RGellBaTdibkNoV283d3BWckFSdTFvd2lmWXpSSFVVbHB4ZU56aUVIYy1qejVnV2FDZzhI?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-3e93bdae923b",
-    "title": "令和8年度第4回東京都グリーン水素トライアル取引（京浜島グリーン水素）を実施|12月",
-    "category": "技術",
-    "accent": false,
-    "source": "都庁総合ホームページ",
-    "time": "8:03",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LSERpZWFlUVAxbUZreTNWb01nUzFYc0lNR05CbkVkUHJSQXpyTzNrSUlETHZTZ0JZVWt4SXAzRm1uWjRYZG55MjlHNEVLR3ZFdWhEOFJKa0gtZUlwb081cHNKbEg1MlB3MFl2ZjVsckJxWWFH?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-009c63d91cbc",
-    "title": "水素燃料電池船の愛称を「すいすい丸」に決定！|12月",
-    "category": "技術",
-    "accent": true,
-    "source": "都庁総合ホームページ",
-    "time": "8:03",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DYjJhNDFZN0lzb0pkbzN1M3drb3ppS0tHVkVjWWVoYlg3cGpuRE1kLTRxWm9OM2VBVTFpNlFCM1hyYXNUOEVJYWJiQW5qRE5JeXhkMndXdUZSWmVfQ3hUMXc1Y3lzampfNGFMdmN5VzdyNUxB?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-ecfd4c0c58d5",
-    "title": "発電所の灰が海藻を育てる? 北海道電力がビジネスEXPOで紹介した、脱炭素と地域共創の取り組み",
-    "category": "自治体",
-    "accent": false,
-    "source": "ｄメニューニュース",
-    "time": "8:00",
-    "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhTDY3TVZ5b3V5TGpFT2ZVWkhiRkxmMnlZQzlzbnFNQktmQmhaZHlDNlZySzJQZlhUZGJuSDVucFExRlk5bnBoS2Q3Y2ZHNlBmdXJoUTlzcUZ5OU0yT3dvZ3dULWx6ZE85SkpkYmJZeWlkMjhkVUtCZVRjNjTSAXxBVV95cUxQYUw2N01WeW91eUxqRU9mVVpIYkZMZjJ5WUM5c25xTUJLZkJoWmR5QzZWcksyUGZYVGRibkg1bnBRMUZZOW5waEtkN2NmRzZQZnVyaFE5c3FGeTlNMk93b2d3VC1semRPOUpKZGJiWXlpZDI4ZFVLQmVUYzY0?oc=5",
     "image": null
   }
 ]
