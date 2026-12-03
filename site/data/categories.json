@@ -3,7 +3,7 @@
     "slug": "national",
     "icon": "account_balance",
     "label": "国",
-    "count": 14
+    "count": 12
   },
   {
     "slug": "preceding_region",
@@ -27,24 +27,24 @@
     "slug": "tech",
     "icon": "science",
     "label": "技術",
-    "count": 196
+    "count": 192
   },
   {
     "slug": "life",
     "icon": "home",
     "label": "暮らし",
-    "count": 20
+    "count": 21
   },
   {
     "slug": "intl",
     "icon": "public",
     "label": "国際",
-    "count": 109
+    "count": 108
   },
   {
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 495
+    "count": 501
   }
 ]
