@@ -11,31 +11,86 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-3dbcc3434ca0",
-    "title": "株式会社dotD、2027年4月開始の自動車LCAサービスへの参画に向け、「LCA Conductor」機能強化版を2027年4月にリリース",
-    "summary": "[dotD] 事業創造ファームの株式会社dotD（本社：東京都港区、代表取締役CEO：小野田 久視、以下「dotD」）は、自動車業界・一般社団法人 自動車・蓄電池トレーサビリティ推進センター（以下「ABtC」）が2027年4月から展...",
-    "category": "企業",
+    "id": "auto-33d08f418a75",
+    "title": "山八商事、豊川信用金庫の「J-クレジットローン」を活用し5,000万円の資金調達を実施。脱炭素社会の実現と地域の森林保全に貢献",
+    "summary": "[山八商事株式会社] 山八商事株式会社（本社：愛知県蒲郡市、代表取締役：鈴木俊介、以下「当社」）は、豊川信用金庫が2026年9月より取り扱いを開始した、カーボンニュートラルの実現に向けた融資商品「J-クレジットローン」を活用し...",
+    "category": "自治体",
     "source": "PR TIMES",
-    "time": "12/5(土) 0:10",
+    "time": "12/5(土) 3:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000101.000060864.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/60864/101/60864-101-a3241ac51c468df7de7428ef63e169d7-1920x1280.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000025.000158999.html",
+    "image": null
   },
   "headlines": [
     {
-      "id": "auto-0f08440f48da",
+      "id": "auto-069ffd72036c",
       "rank": 1,
-      "title": "温室効果ガス削減目標で国際的な「SBTi」の承認を取得",
+      "title": "揚水発電が止まると、蓄電所（系統用蓄電池）が「待機」を売る市場の買う量が増えます 中国地方は12月1日、1種類で12MWが66MWに増えました",
+      "category": "国際",
+      "source": "PR TIMES",
+      "time": "12/5(土) 2:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000023.000195288.html"
+    },
+    {
+      "id": "auto-0053f8cb1bbb",
+      "rank": 2,
+      "title": "1月22日(金) AndTech「次世代バイオ半導体・電子材料開発の最新動向～セルロース・キトサン蓄電体、光トランジスタとバイオナノ材料の展望～」WEBオンラインZoomセミナーを開催予定",
       "category": "企業",
       "source": "PR TIMES",
-      "time": "12/5(土) 0:10",
+      "time": "12/5(土) 2:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000001942.000080053.html"
+    },
+    {
+      "id": "auto-c7b54f5bdb9e",
+      "rank": 3,
+      "title": "静止形同期調相機（STATCOM）市場、2035年までの予測―再生可能エネルギー統合と系統安定化需要が成長を牽引",
+      "category": "その他",
+      "source": "IndexBox",
+      "time": "12/4(金) 15:01",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000132.000041141.html"
+      "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYmtHeUVkOFBINlNhMmNVTEh0ZjhvNDk2TDhlanZqdnFFQmtlSF9tNF93amtEZDQ0T1ZiNkt6bi0zaUFueUhsTkJIRFd2eURSZTlsbmZvTGNncTF4QjBIOHktR0xxZl9KclZxekEzWm8tNlNPakhvbV9mTHhLMTZHTWozRng4a28zejRtQmdOcXh0UUNGSjdDYkNaUEJ3cjJQcFB3bEhGUVhlMnIxMlEwVDVTOEZQY1JQSG1nTTZDanJnOUd2Tm1ULWV2NEJPeXA3QTgxQlFabWxURUp1WUdyZDFMdm1YMzg?oc=5"
+    },
+    {
+      "id": "auto-42285df88d8b",
+      "rank": 4,
+      "title": "系統連系太陽光発電用インバータ市場の2035年予測：系統適合とハイブリッド需要が業界を再形成し成長が加速",
+      "category": "その他",
+      "source": "IndexBox",
+      "time": "12/4(金) 14:46",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZFhlUVQxMEpDVld1VXVoZjNzY0EzOFZkdk9haEd0a0JwYkZDX3drVVhYTUlOaHJXLTR6LWkzRkhIaGZfOGpLOUpBQUN5SlpMdnAwQVY2dFh0RkdwcTktR0p2bTlhZjlVQlpMalAxNUR6cXRJUzQ1SEJiREpTZ0dlM0U2a3BiVmJId3dWWHJXcnhjY1FkaXRkcHBaX3JGYXhZd2s5NExaLUZJMENobml5Sy0tVkwzZk45R19QdkM1N2VEdmpHTXJyeWNTWVBuYU83UDlROTJJcDFIWGhqQWtITVkzemJDVEZf?oc=5"
+    },
+    {
+      "id": "auto-8ffaf963a30c",
+      "rank": 5,
+      "title": "水素生成の日本メーカー2026年版",
+      "category": "技術",
+      "source": "pando.life",
+      "time": "12/4(金) 14:37",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5yeVNuNlFKMFZ6SUNGSlgwMHY0TE5fMmRaU3ZfSjNYSlZ1c0NGSmVKbGlfR2dhLW9kalVmanVlR3NlSFFud2dJSHV3?oc=5"
+    },
+    {
+      "id": "auto-97c50400e150",
+      "rank": 6,
+      "title": "水素圧縮機市場の2026年から2033年にかけての予測：年率6.9%の急速な成長が見込ま",
+      "category": "技術",
+      "source": "pando.life",
+      "time": "12/4(金) 14:37",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HUG5RSllyQWhHV1N6R2RyazhTUHI1ZGo3SXBOQ2picXdTYlJCWmJOV2lnTGZJajcwM2t3S2dSQ3UwOXFFXzFNWDdR?oc=5"
     },
     {
       "id": "auto-3bcb0e284cb1",
-      "rank": 2,
+      "rank": 7,
       "title": "アスエネ、AIサステナビリティ統合プラットフォーム「ASUENE」に「GX-ETS報告対応機能」を追加",
       "category": "その他",
       "source": "Infoseek",
@@ -46,69 +101,14 @@
     },
     {
       "id": "auto-309a0776d4f8",
-      "rank": 3,
+      "rank": 8,
       "title": "フート省は、省レベルの政府庁舎29棟に屋上太陽光発電システムを設置するために、770億ベトナムドン以上を投資している。",
       "category": "その他",
       "source": "Vietnam.vn",
       "time": "12/4(金) 13:02",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcDdTN3FaVDNqUHRtVzNZNGhqSE9NS3FTRDZGU3c3bXktQnJESXFXWldaWGxXbVBEMjNZNWdfQ3F5RVBpZEZoTUlyWWd1Zko1eWt6WktoQWo5NXROQ2pBVTFDSU1zT1RGNFFhZ2szUXc3bDNvdi1oSWd0OUoycGVucXpSdHlVZnJSWUM4TDZnM3NVeEc2U3ZRQ2E0ZXBBUG1nbGtIbW1MV1FCdnp4eFRkUWs5VTRxUTFP?oc=5"
-    },
-    {
-      "id": "auto-56e5a8f037f7",
-      "rank": 4,
-      "title": "タインホア：太陽光発電をさらに効果的にするためには、市場の活性化がもっと必要だ。",
-      "category": "その他",
-      "source": "Vietnam.vn",
-      "time": "12/4(金) 12:07",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXJCUEt4RmR0QkdvS2tkMGtuM25iUld0bVl0MWpqSXhlNGF0b0lITEx4aVd6OG1HeWlJR1IyU21ndE1wa1NsN0FpZGxSZUhVb21VVlo5Vk9pa0dMd3hWMkY3VFViRUpzLV9ZTlVSTDBBUkZmSnloWEIyZlNaM0dKNDJRcDBFalZaRW1GenNLWnJ5NE9tWjNuTmxENzdOdw?oc=5"
-    },
-    {
-      "id": "auto-55273eeaf5bc",
-      "rank": 5,
-      "title": "猛暑増加、背景に地球温暖化 脱炭素企業団体、都内でイベント",
-      "category": "その他",
-      "source": "山陽新聞",
-      "time": "12/4(金) 11:16",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHpqWFRWVkFMSnRyeU9kaW1mM3VMdV91Y0pRYy1vY2dkWEJEclNMSEl6ekpISFhhRHhIMzlMRGRXRGpsY0tqY0RvNk1HNzN5TVE5enBsR0VVOUdTcmVQWjFmMzBJVjhMel9feEtGVTIwZ1JhU0owSkhoNDZocFZhZ00zTzd3M1EwQVJPMTFsWW4?oc=5"
-    },
-    {
-      "id": "auto-f8f38ef04304",
-      "rank": 6,
-      "title": "八十二長野銀、脱炭素の取り組みなどで8社に融資",
-      "category": "その他",
-      "source": "信濃毎日新聞デジタル",
-      "time": "12/4(金) 11:11",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MNVRIRUJMVnB0QUdKVHljR2pCTDRkZGpGNnFGNmFxYW1Ba3VVcUcxZ0NtV3VFWEhhRlJCd0tURnFGcEdMY09jS1ByZ0pXdVJZemJScE5LZTl5LV93ZzVJRTA3MVhhX3RYajVRMWVVRU8?oc=5"
-    },
-    {
-      "id": "auto-b1af871d0b35",
-      "rank": 7,
-      "title": "【暮らしの未来シンポジウム2026】未来につなぐ、カーボンニュートラルで健やかな暮らし",
-      "category": "その他",
-      "source": "ガスエネルギー新聞",
-      "time": "12/4(金) 11:10",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbjdjQVJEcUVDZmpFMEFUWDNmZjI1b0FJdHRPcXR6aFpKUl9YaWM1WXpIeHdneFRsazQ2V19NcTZLakx2NmN1Y3dfVzRhbWFQT1hoQ0tuMA?oc=5"
-    },
-    {
-      "id": "auto-94d44dfb82e9",
-      "rank": 8,
-      "title": "【オピニオン】川崎カーボンニュートラル構想/諸富徹・京都大学大学院公共政策大学院教授",
-      "category": "その他",
-      "source": "ガスエネルギー新聞",
-      "time": "12/4(金) 11:10",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4TWlYanNJQlpjQk44WWE1X0tYa01PSjV2a3VoQVpjcHdyd0lKckg1YjZncXZmeHYtbjQwdHB5UXg2am8yRE1NeTRvanhvemxKRkZfaHlUck9rbkpyb0xzbmVYNmZYZjMwWU5RVQ?oc=5"
     }
   ]
 }
