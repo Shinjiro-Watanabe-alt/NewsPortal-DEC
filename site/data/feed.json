@@ -1,19 +1,39 @@
 [
   {
+    "id": "auto-33d08f418a75",
+    "title": "山八商事、豊川信用金庫の「J-クレジットローン」を活用し5,000万円の資金調達を実施。脱炭素社会の実現と地域の森林保全に貢献",
+    "category": "自治体",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "3:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000025.000158999.html",
+    "image": null
+  },
+  {
     "id": "auto-347239cc61a7",
     "title": "山口県の学生プログラムDAY5、4チームが脱炭素のアイデアを発表",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "13:26",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oclllbVFNWV9TeHk1b2x6OHFPUzNoMkdOZDNCTXY1S21ObXJNTGVKYlU5M1EycGpkRU92SVZjSzVMSFU0Qm4w?oc=5",
     "image": null
   },
   {
+    "id": "auto-bbdbd4727c69",
+    "title": "山口県の次世代環境リーダー育成「やまぐち未来環境アクション学生プログラム」DAY5で、学生4チームが脱炭素のアイデアを地域で続ける仕組みを検討しました！",
+    "category": "自治体",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "13:26",
+    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2WEZIbmpPQ0sxVVBVRmc5T05EemJWM0RHbmdjWXUzbzd3ZVhqRnVhUE9EMnpsN3I4ekYzYU9GTDI1Nm1QWVhUMC02d0h0TjBkWDdUbWUwMTNlZkducXJrNlRBTnVFbE1ZMEE?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-3e48b0fb6d71",
     "title": "再生可能エネルギー株、世界で上昇－米民主勝利で政策支援に期待 フォトギャラリー | TBS CROSS DIG with Bloomberg",
     "category": "国際",
-    "accent": true,
+    "accent": false,
     "source": "TBS NEWS DIG",
     "time": "12:34",
     "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWVpUTVlQjFUc25CajZfWHBrN3FpSkVhWVBqaUFDU0h3MmFtdzRlRUtSVlp6M1ZGc1RMMGU2dHdvU0stdmFRVXNZeGpJcnFTX2xUN1RfOVBoNkNfdTdDS2c1TVhlMnlmVEFkTGpGNjBlUExQZnZwZ0VmbEdGcmwtRTZEYzZVMUU?oc=5",
@@ -23,10 +43,20 @@
     "id": "auto-42dd95b3b3b9",
     "title": "テス・エンジニアリング、鹿児島県のFIP太陽光向け蓄電池設置工事を受注",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "12:20",
     "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VbmhsRFowZmZMd0dCS2w2TmpIemlnelN1ZWtiZy0wYlRSQnlhR1NMM0NHVmszMGJsN3pZc3lGaVZTd25qbWc?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-7acccaffd5c9",
+    "title": "RIA PARTNERSが系統用蓄電池取引プラットフォームBLUEHOURを公開",
+    "category": "その他",
+    "accent": false,
+    "source": "Dellows News",
+    "time": "11:40",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE82ZzlUcXBxdE1ESVEtZDFmRWpCNDRaOXNjcXE0dGFvVk84VWZibWJVTFZsUlhveGF5dnFOWncwVUdzS1o0UXFz?oc=5",
     "image": null
   },
   {
@@ -90,20 +120,10 @@
     "image": null
   },
   {
-    "id": "auto-ebc400f3bdca",
-    "title": "CPower、約8.4kg/㎡の新軽量太陽光パネルをオンサイトPPAに適用",
-    "category": "その他",
-    "accent": false,
-    "source": "Dellows News",
-    "time": "8:52",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FN21kakdRbmdQMHh4ck1EUVROdDhzUGo1ZXp6cmZsUWtHNnYycmJVLVh1SGhxVlZYdzdpR1czdnlKYUM5SFI0?oc=5",
-    "image": null
-  },
-  {
     "id": "auto-d1abc2308073",
     "title": "フート省、29の官公庁に770億ドン以上を投資して太陽光発電を設置",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "Laodong.vn",
     "time": "8:37",
     "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZDRpTkZIcGF4bU5WVmpfalg1bW5xLTg5bF9QMmwzYmw1Z3Z5Vi0ydjJPQnk5STZaYUVFeGVpRS1XZy1HNHk0T1ZTVWtGMzFmX1FNaDRhSFZKQUpPWFYwOHFfVEN0MXNlY1JINUY5UUt5NjFnM2NKd3JWM1M3TzRoemRPdHBWdVBVbU1saWJfTHdoQW1maGhxU1o3NEh0bjFUSlFENWpR?oc=5",
@@ -113,7 +133,7 @@
     "id": "auto-44f46a11600d",
     "title": "Aurora Energy Research、容量90MWの蓄電池2案件の経済性評価を支援",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "7:48",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WcGxZS2hXRzFkWFk5dEY5ZVZJVzAyOGRoODRuT1JrX0Mwa3BkVUpFbU1ha1hfZlR3YnF2QnpldTJ6MUlSaDJR?oc=5",
@@ -133,7 +153,7 @@
     "id": "auto-60841da0002d",
     "title": "英国、長期貯蔵プロジェクト16件を承認：7.6GWの蓄電池・揚水発電計画 - ニュースと統計",
     "category": "国際",
-    "accent": true,
+    "accent": false,
     "source": "IndexBox",
     "time": "4:50",
     "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbmNwa3RtNEUwQXV3eE1ZYUwyQWhuYmtsWEFMZzRiVDF6TEV2ZU8xc3lrUGZSZUhMZjJwUkNnR3hkWkZESUZmRHJuMFRYVGZDVTNpbkU5RDdlZTJoLWRvdnhaM0VlTzdZVV85ZUhFY1J6dVgwVWthMmJpUGxZRWZCTEZfVWN0QmtJbzdkclI1SzBraXdxaWJyM2RseE44SnNhQXVXSlFhN3RodVJOaDJWNDNLTQ?oc=5",
@@ -143,7 +163,7 @@
     "id": "auto-fff5cdae0e73",
     "title": "ドイツ、風力・太陽光発電が急増 化石燃料構成に変化 - ニュースと統計",
     "category": "国際",
-    "accent": false,
+    "accent": true,
     "source": "IndexBox",
     "time": "4:40",
     "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXM5Rk9tVkZrWWllZGFkSEdvREFHY3pVTDBYVkdfb2FKUDVTczRya0pBR1U1OF9wTzZhVUlDRW1EMDBNcUFWZmd3WmZDeHkxcDJEc2FXb2hfSld5SURJOENnNDRESVlVakNJbUpTSkJaVnNxSnk4dWRJVEYtV2FDdFB5Y05UNS1OcS1OMkJyS2RESmRaZk4tblh6Nkc?oc=5",
@@ -163,7 +183,7 @@
     "id": "auto-58a606835fe3",
     "title": "画像4 / 4＞電気事業連合会の新CMに女優・今田美桜が登場！電気の脱炭素化や安定供給確保の必要性をわかりやすく紹介",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "ウォーカープラス",
     "time": "3:07",
     "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdkxsakNwMVZreGNXTlliZkVHZ2R2Y1dNSFByRnVkeUdTVFpNb3AzY0NoekdlQ2dXMFpLTnZHYTBrc0FDb2FKWHdlTUxFSWt0VmlROTFYM20tQk0weXBYSkVvMmlSODYxS2pNeVVR?oc=5",
@@ -173,7 +193,7 @@
     "id": "auto-82fd09d9adce",
     "title": "AI活用や脱炭素に、なぜ「計測」が重要なのか――創業90年のヴァイサラが語る",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "ビジネスジャーナル",
     "time": "3:00",
     "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oMVlZRUV5b1RnRlNwdHJEdFIxTXkzWHVGVVkycVNaSGU4enBvOVo0UnJoOFFGYmtpODF0dy1oY1NPMnltdVAxVEhGMUozZ0VJUTlGUHBucjUtRGs?oc=5",
@@ -187,6 +207,16 @@
     "source": "ｄメニューニュース",
     "time": "3:00",
     "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUo2SG9xcFFNWTZlWVZBLXd6NjlMaVFaTXRYTzg4UG5FOUktcUR4amlqMHNkZkxpZ0tLOWNrXzA5LTVFVV9tY0VJbGFzOTlVV1NrekptV1RhUTYzNTBDOU92UW9DNGtTQ3kxU0F4MVZGdEdqQUw5dXhXXzNHY0Jzb3FOSmsyd3lnVzdqSGtR0gGAAUFVX3lxTE9jYlNMckJXR0xudkZ5UmlEcmZqZWJpcVNjSlB0amxWTXp3UW5rVm15TnBJRmV6ZTlDUV9nYlg4TGlkT3VZZWJOeDR1NVdaQjhnSWdEd3pQaGxORkZGNHRFRGU1SkRSdFBIM0Z1dFdsR0ZHeV95TV9YYUE0dENxM2g2?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-9790fa0b157a",
+    "title": "EVやFCV、福祉車両など8台が勢ぞろい 一宮・瀬部小で愛知トヨタが教室：ニュース",
+    "category": "技術",
+    "accent": false,
+    "source": "中日BIZナビ",
+    "time": "2:47",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwbDVuN0hZTm5NZEhnMGRJVXFKcy1VaVpXSlpodDF0d0RDeXgwOTc5cGpoMHhTZXBqMm1mQUhsY1I1cWxIU1lQLUpCS3hNTTA2ZjFVRlRvbEtGVU5SWGxxOXJ1MA?oc=5",
     "image": null
   },
   {
@@ -216,7 +246,7 @@
     "accent": false,
     "source": "Newscast.jp",
     "time": "2:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCMEdZVVR2VFhJZFRCd2FZc2htbGRBVk9JRXp3dUtqZmdya1JYaXBpbEtjd2E4V01SRDVkTDJvUVpzZFE4WEZIZmNaQVBuZ3M?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05REdVMWJQcVJBYVBHMjFTQ014REczWVJuajhaMW5tczZ5YWcyRlo5akJoMkpQZE1uaFotTng2UkRuMDhIN19J?oc=5",
     "image": null
   },
   {
@@ -250,20 +280,10 @@
     "image": null
   },
   {
-    "id": "auto-b7cb675b4638",
-    "title": "「わずか数分で分析」…テクロス・ウォーター&エナジー、水素プラントの事業性分析AIプラットフォームを開発",
-    "category": "技術",
-    "accent": true,
-    "source": "매일경제",
-    "time": "0:58",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1USkhoelBUcDJHUEJEbzQ2anYyU2I1ZFFoc1FMX2s4N2V3WmliRTNfNm1SZ2tvc3FHR0dRcXZONVRSTXBYTldLWnRIVXB4bjJOUGFz?oc=5",
-    "image": null
-  },
-  {
     "id": "auto-53c6ed5b0231",
     "title": "全国知事会／２６年秋の全国知事会議開く／脱炭素社会への移行など６提言承認",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "日刊建設工業新聞",
     "time": "0:29",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE81SWVKZHdBcTQxMk9KVHBIcS1sYkxweG5fSHRvb1Z5LVNMcEl4SzN4SUxTQWlUTDlFYmpmTm1CRXJicDBDLTNZ?oc=5",
@@ -277,26 +297,6 @@
     "source": "Newscast.jp",
     "time": "0:00",
     "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wOXlCNXliNXJ2a09kUlJuQ3ZaNDNWa0ZiZjIzZVZwQTNKRVUycUU0RnVuU0FrWGUweUJwT25fbUpsaG1GWHBuQlRUOVR4NTA?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-c126b801de97",
-    "title": "太陽光発電施設、岐阜・海津市が独自の要綱策定へ",
-    "category": "その他",
-    "accent": true,
-    "source": "岐阜新聞デジタル",
-    "time": "23:46",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mLVFRcWJ5enM2ZEgtTmYtTU1VZk1KUDBYMTVJemlBbW45QUpyeVhsakcydmtWa2JMYUpJOFN6azRheEl2WGNHVVdhY2JvaEhON1N4TFBB?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-d604e73c0c18",
-    "title": "住宅向け太陽光発電の販売・施工手がける「トラーチ」大ガス傘下に、来春に社名を変更（写真・画像 1/1）",
-    "category": "暮らし",
-    "accent": false,
-    "source": "産経ニュース",
-    "time": "23:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVllSY2JQMTNLMUxQYUR6NWZUeHVpOFlzMko3VU03YTN0enV2LUNSTzVBTmhWSmlxRWJvYkxXX0dqNzFSWk1XcGNqX1ZpWjNGZ2Z3M1doazVQZ1psRUw4ekkwYmJQR3JOcktaMUxlRWZNeEU0amZZZXZUdGQ3TTFRcGtLWlF0ZGpMbE5yTUYyaGtiTU9mLUtmaTNXZUZ5cGE1Rnc?oc=5",
     "image": null
   }
 ]
