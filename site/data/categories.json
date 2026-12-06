@@ -21,7 +21,7 @@
     "slug": "business",
     "icon": "business",
     "label": "企業",
-    "count": 72
+    "count": 71
   },
   {
     "slug": "tech",
@@ -39,12 +39,12 @@
     "slug": "intl",
     "icon": "public",
     "label": "国際",
-    "count": 104
+    "count": 102
   },
   {
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 480
+    "count": 483
   }
 ]
