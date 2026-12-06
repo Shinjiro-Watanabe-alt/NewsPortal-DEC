@@ -21,30 +21,30 @@
     "slug": "business",
     "icon": "business",
     "label": "企業",
-    "count": 71
+    "count": 70
   },
   {
     "slug": "tech",
     "icon": "science",
     "label": "技術",
-    "count": 189
+    "count": 192
   },
   {
     "slug": "life",
     "icon": "home",
     "label": "暮らし",
-    "count": 19
+    "count": 18
   },
   {
     "slug": "intl",
     "icon": "public",
     "label": "国際",
-    "count": 104
+    "count": 106
   },
   {
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 480
+    "count": 477
   }
 ]
