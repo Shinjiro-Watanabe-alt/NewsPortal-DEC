@@ -15,7 +15,7 @@
     "slug": "municipal",
     "icon": "location_city",
     "label": "自治体",
-    "count": 51
+    "count": 49
   },
   {
     "slug": "business",
@@ -33,7 +33,7 @@
     "slug": "life",
     "icon": "home",
     "label": "暮らし",
-    "count": 15
+    "count": 17
   },
   {
     "slug": "intl",
