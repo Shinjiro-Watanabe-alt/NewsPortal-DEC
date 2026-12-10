@@ -15,36 +15,36 @@
     "slug": "municipal",
     "icon": "location_city",
     "label": "自治体",
-    "count": 45
+    "count": 46
   },
   {
     "slug": "business",
     "icon": "business",
     "label": "企業",
-    "count": 65
+    "count": 66
   },
   {
     "slug": "tech",
     "icon": "science",
     "label": "技術",
-    "count": 207
+    "count": 208
   },
   {
     "slug": "life",
     "icon": "home",
     "label": "暮らし",
-    "count": 14
+    "count": 13
   },
   {
     "slug": "intl",
     "icon": "public",
     "label": "国際",
-    "count": 109
+    "count": 111
   },
   {
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 482
+    "count": 478
   }
 ]
