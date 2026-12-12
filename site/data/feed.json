@@ -1,5 +1,25 @@
 [
   {
+    "id": "auto-072691e81f07",
+    "title": "ランクセス、CDP気候変動評価で「Aリスト」に8年連続で選出",
+    "category": "技術",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "5:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000049.000034656.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/34656/49/34656-49-ca5df252a51cae769b0c6d86153d5d68-945x370.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-afb9f6ee0a20",
+    "title": "大型の蓄電所の稼働や着工の発表が続く中、蓄電所（系統用蓄電池）の売り案件は2～10MW未満が141件で最も多く、30MW以上は30件でした",
+    "category": "企業",
+    "accent": true,
+    "source": "PR TIMES",
+    "time": "4:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000028.000195288.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/195288/28/195288-28-7ec9f26774b963a6e007df8c17162957-1632x810.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
     "id": "auto-615892608395",
     "title": "応募率約116％・応募額1億5,925万円 成長市場への先行投資となるEXITファンド『熊本県阿蘇郡南阿蘇村系統用蓄電池用 接続権取得・譲渡ファンド』が年利20.0％の償還および分配を実施",
     "category": "企業",
@@ -13,7 +33,7 @@
     "id": "auto-78360cee40b6",
     "title": "セブン＆アイ・ホールディングのネットゼロ目標、温室効果ガス総排出量のわずか1.5％が対象 マイティー・アースが分析報告書を発表",
     "category": "企業",
-    "accent": true,
+    "accent": false,
     "source": "PR TIMES",
     "time": "2:40",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000006.000174712.html",
@@ -23,7 +43,7 @@
     "id": "auto-3917e7660c1d",
     "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】岐阜系統用蓄電所担保ローンファンドID1227』を募集開始",
     "category": "企業",
-    "accent": false,
+    "accent": true,
     "source": "PR TIMES",
     "time": "2:40",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000981.000013809.html",
@@ -43,7 +63,7 @@
     "id": "auto-7f1eda80f257",
     "title": "【Earth hacks×.Gab】子どもの環境行動を“楽しい体験”に変える「デカボヒーローズ」を共同開発！第1弾として福岡市で「清走中」を実施",
     "category": "暮らし",
-    "accent": true,
+    "accent": false,
     "source": "PR TIMES",
     "time": "1:10",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000175.000122970.html",
@@ -53,41 +73,81 @@
     "id": "auto-f5ff1f19fdd6",
     "title": "CO2固定に関わる遺伝子群を導入した酵母を開発。微生物を活用したCO2資源化技術の実現に向けて",
     "category": "企業",
-    "accent": false,
+    "accent": true,
     "source": "PR TIMES",
     "time": "1:10",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000170694.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/170694/5/170694-5-cbb9132d03f9e636f2649843a9ec04c1-1600x900.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
-    "id": "auto-5c10f29ae80f",
-    "title": "災害への備えと、脱炭素・エネルギー強靱化を推進する専門展示会「第15回 事前防災・減災対策推進展」「第1回 エネルギー技術展」（メンテナンス・レジリエンス2027内）出展募集開始",
-    "category": "企業",
+    "id": "auto-5368b066ee30",
+    "title": "FCV用高圧水素タンク、大林組が地下雨水貯留槽に再利用",
+    "category": "技術",
     "accent": false,
-    "source": "PR TIMES",
-    "time": "0:40",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000322.000016501.html",
+    "source": "ニュースイッチ by 日刊工業新聞社",
+    "time": "21:02",
+    "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9HLWZ3N1kxNDkyclpLcFFtTVV3QmpVcC00eXRNZGZjX2NnSWNZdTBVZDVBMHZGMnlXd1FISUxXTjBNdw?oc=5",
     "image": null
   },
   {
-    "id": "auto-6cfb0952281b",
-    "title": "「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え",
-    "category": "企業",
-    "accent": true,
-    "source": "PR TIMES",
-    "time": "0:40",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000195288.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/195288/36/195288-36-4e7c6b33a123b855e3c9a281389bc2c5-2160x1170.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "id": "auto-8399b5bfe467",
+    "title": "児童が学ぶ港湾の役割や脱炭素化への取り組み 川崎港で環境授業",
+    "category": "自治体",
+    "accent": false,
+    "source": "カナロコ",
+    "time": "20:20",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42UjZWcTJIdVBIa2RuZlZxLTVveXNjck9fc2s4dnlQb0ZEREM1SWtZWjgxc3VuRk1hOUdKLUNXbW9hLW45REpBNjVwek1SazlKa0hDX21HMTFtTHY3VUVycy1nUFhVM0E?oc=5",
+    "image": null
   },
   {
-    "id": "auto-072691e81f07",
-    "title": "ランクセス、CDP気候変動評価で「Aリスト」に8年連続で選出",
-    "category": "技術",
+    "id": "auto-c26ac53804fb",
+    "title": "城北信金、バイク充電設備設置 地域の脱炭素化貢献",
+    "category": "自治体",
+    "accent": true,
+    "source": "ニッキンONLINE",
+    "time": "20:15",
+    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rVXFoc1ZwLThXc0dSX3JiU1lVYzhuMU1oRVprZmo3NFJRc3dMa1M4Rzdabll6U1VxYlBteWJWV0FaQTNfb0NFVnJ3LXBBNXRwTEozNjJR?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-761824c819f0",
+    "title": "アイ・グリッド、屋根上太陽光由来の再エネ可視化サービスを導入",
+    "category": "その他",
     "accent": false,
-    "source": "PR TIMES",
-    "time": "23:10",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000049.000034656.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/34656/49/34656-49-ca5df252a51cae769b0c6d86153d5d68-945x370.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source": "Dellows News",
+    "time": "19:22",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5icWtqXzdXUmkzeWNpU0RDR3pmZDZzWVhQenFpZFlwMUpBWExfeEN5TTk3NFdBTkloNHkzc2hFVmNXRXpxdUlr?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-3a89fdb3df27",
+    "title": "太陽光発電の『マイ・ランタン』を作ろう！(京都府)の情報",
+    "category": "その他",
+    "accent": false,
+    "source": "ウォーカープラス",
+    "time": "17:59",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TTlEYUpoZEEtTjBwRk9uT1lKM250YjZUSUdGcXJvZHdfRUxCOTVTU2R3bVI0WWNNZk9SSDIyS3U2WTdKLURkTm1BX2dhbGszSEVBbWNpWUdMZzQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-58a606835fe3",
+    "title": "画像4 / 4＞電気事業連合会の新CMに女優・今田美桜が登場！電気の脱炭素化や安定供給確保の必要性をわかりやすく紹介",
+    "category": "その他",
+    "accent": true,
+    "source": "ウォーカープラス",
+    "time": "17:26",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdkxsakNwMVZreGNXTlliZkVHZ2R2Y1dNSFByRnVkeUdTVFpNb3AzY0NoekdlQ2dXMFpLTnZHYTBrc0FDb2FKWHdlTUxFSWt0VmlROTFYM20tQk0weXBYSkVvMmlSODYxS2pNeVVR?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-fa23e9a2a0e1",
+    "title": "万代、関西電力と脱炭素社会実現に向けた包括連携協定を締結",
+    "category": "その他",
+    "accent": false,
+    "source": "ダイヤモンド・チェーンストアオンライン",
+    "time": "17:22",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ocVBqcU1PaERqbUdJVmhqYnpYOWY4UW5SeFMzdVZpVEtIdlBoZk1YMzJFZWRKeFV1M0xUVXpLUXZpbW5jbWkyS0gxSmpzdlY0WV9r?oc=5",
+    "image": null
   },
   {
     "id": "auto-48ff2d278389",
@@ -237,66 +297,6 @@
     "source": "Yahoo!ニュース",
     "time": "10:22",
     "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFR1ZE9EQWY2QnJONTJ6NlZaZlNLRUZsRG5INnNWbHk2b1B1RkhvMUZiOElVQk44Q0lHMXN5WHI2U2l1Nmk1OUVVQlV0VHEyTmY4eGRxYkc2UHR1YWkwLWpLay1vMTRNY2h1YmV3anE0OFBTNjllS3BHQ1htclYtTmxrdnVlTm5jUDlGTERn?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-03f342daf4f6",
-    "title": "系統用蓄電池に迫るグリッドコードの新しい技術要件――前倒しで進むフェーズ2’を読み解くウェビナーを開催",
-    "category": "その他",
-    "accent": false,
-    "source": "PR TIMES",
-    "time": "9:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yekZLeV9jVlkxMFFMYmw2M25Pc0tGbEpyajBaeWhqd0F4WmhLNGwzNGVWRm5tNTkzaWROMk5ja2ZmYjJReldNeWJLTHJhNjRCTm1xOXVfY01mZU9xNk5NX2E1TnpEZDByaHc?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-74584013f40b",
-    "title": "ダクラク省、遠隔地の住民への太陽光発電設置支援に490億ドン以上を支出",
-    "category": "その他",
-    "accent": true,
-    "source": "Laodong.vn",
-    "time": "8:59",
-    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTWlZZTBFVl9hMVFKNU50RWk0cm5BQkltRks4MW9Kb0hMSVo3NlBEMUlBRks1S3JtTlZEZXVIYVVoeTZZbHV4aVpROFc2NXpzQ2RvWDlWV05KNWlMdkc0TUd3ajZ2N2FTQWNaOXlzRm5xRmNnT3pJb2N4dzNabzZZOXdOTXM2MUdvSG5yWHNSNG1vWFhlN3BiVVVXRTYzVGV0MG80VTNKbXFzME0?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-39993b475e7d",
-    "title": "太陽光発電プロジェクトに関する新たなニュースがあるにもかかわらず、サザン（SO）の株価は妥当な水準にあるようだ",
-    "category": "その他",
-    "accent": false,
-    "source": "Simply Wall St",
-    "time": "7:09",
-    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzVPSjhLSEw4ZWYtWmwtcEdwSnBkZzZIdU5RUzVTUTl1b3VGTzQ4OE1wTUdDYVBYX2ROMlk1ajFqZXFINkt5WEtwU1hSQlZYcnFETWJXbEU3eGVMQUNGVV9tRUtjM2JneHN2VWpsaTgwTVZmMXlBdTZHTGZENHo2RTFLdGpWdzU0SU1z0gGQAUFVX3lxTE1LRmpsMGFUYmVDZFllNHdQQU1EczhmZ3JWQ0NxeWpDaG9lc3c4LWxobVpfazY4N1JhRkw0eldjdUh1aXBpbVZhT0Q2Y2dUVUdLX0hES0hPa25PNmc5VDhtNmJZZmRMZGxkNkRqSDJyNEVFa2tnWkN4bTFyQVdETHdubU5YX2ZZdGc0LXlFVkxFZg?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-1a26acea25b6",
-    "title": "固体水素貯蔵モジュールの世界市場（2026年～2032年）、市場規模（物理的貯蔵技術、化学的貯蔵技術）・分析レポートを発表",
-    "category": "技術",
-    "accent": false,
-    "source": "アットプレス",
-    "time": "7:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xOFZVdy1OTUMxZlhZdjNPNzltQkZIS0JPR294RndEUkxhWDloV19YUmNhekVycXFrX3Rnd0Vpbnpaek1lMVJaX080TnI1aEU?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-17a29615c8d2",
-    "title": "燃料電池式固定翼ドローンの世界市場（2026年～2032年）、市場規模（小型UAV、中型UAV、大型UAV）・分析レポートを発表",
-    "category": "技術",
-    "accent": true,
-    "source": "Newscast.jp",
-    "time": "7:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TMkQtdkhHSC1aMmZaQmlENkN6aXl5N013bTZZVW9kNldFMEdDQm1PY2ltcTVaZjh1UXhlM0gyOHIyaTJZWGY2OGdoVVRXY00?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-4994f51b4dc8",
-    "title": "【日本】ASBJ、GX-ETSの会計処理案公表。無償割当枠は資産計上せず、不足分は引当金 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
-    "category": "国際",
-    "accent": false,
-    "source": "Sustainable Japan",
-    "time": "6:11",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81MTNoOXhLcG9KelJvQjhsWG5ReXB1ajJtZkhlU0YyUE11TjJ4RVRxeW5LeGRBay02NXZsU1EtcXJnQ1JVOGREdDM3b1lsVERkOGRQUW9URG9qdk9wQUVFSVk4dFFhZ0tW0gFuQVVfeXFMTjJvX0xMRnJJVHVsVjY5MVhKdHpnWjllNkpCZEt0VzBvaGVTNF82TExNcjZHUm9mZjdjcE1KbGUtUjhOcDg1dEIySUJqWmJ1X0VLMGNRVG9GY2R6S3NaMGx0VnpRWVlpR1oyMjJlV1E?oc=5",
     "image": null
   }
 ]
