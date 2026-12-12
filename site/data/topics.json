@@ -11,20 +11,42 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-615892608395",
-    "title": "応募率約116％・応募額1億5,925万円 成長市場への先行投資となるEXITファンド『熊本県阿蘇郡南阿蘇村系統用蓄電池用 接続権取得・譲渡ファンド』が年利20.0％の償還および分配を実施",
-    "summary": "[ミラリタ株式会社] 事業投資型クラウドファンディングプラットフォーム『ミラリタ』を運営する、ミラリタ株式会社（本社：東京都港区／代表取締役社長：重田恭宏）は、「熊本県阿蘇郡南阿蘇村系統用蓄電池用 接続権取得・譲渡ファン...",
-    "category": "企業",
+    "id": "auto-072691e81f07",
+    "title": "ランクセス、CDP気候変動評価で「Aリスト」に8年連続で選出",
+    "summary": "[ランクセス株式会社] - 化学業界で最長となる8年連続の最高評価「A」を獲得- ランクセス、評価対象企業の上位6%にランクイン- グリーン電力と水素の活用により、生産におけるCO2排出量を削減 ドイツの特殊化学品メーカ...",
+    "category": "技術",
     "source": "PR TIMES",
-    "time": "12/12(土) 20:40",
+    "time": "12/12(土) 23:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000085.000170473.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/170473/85/170473-85-0a945d2f16b948f319cc5ecbd96751f7-648x486.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000049.000034656.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/34656/49/34656-49-ca5df252a51cae769b0c6d86153d5d68-945x370.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-78360cee40b6",
+      "id": "auto-afb9f6ee0a20",
       "rank": 1,
+      "title": "大型の蓄電所の稼働や着工の発表が続く中、蓄電所（系統用蓄電池）の売り案件は2～10MW未満が141件で最も多く、30MW以上は30件でした",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/12(土) 22:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000028.000195288.html"
+    },
+    {
+      "id": "auto-615892608395",
+      "rank": 2,
+      "title": "応募率約116％・応募額1億5,925万円 成長市場への先行投資となるEXITファンド『熊本県阿蘇郡南阿蘇村系統用蓄電池用 接続権取得・譲渡ファンド』が年利20.0％の償還および分配を実施",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/12(土) 20:40",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000085.000170473.html"
+    },
+    {
+      "id": "auto-78360cee40b6",
+      "rank": 3,
       "title": "セブン＆アイ・ホールディングのネットゼロ目標、温室効果ガス総排出量のわずか1.5％が対象 マイティー・アースが分析報告書を発表",
       "category": "企業",
       "source": "PR TIMES",
@@ -35,7 +57,7 @@
     },
     {
       "id": "auto-3917e7660c1d",
-      "rank": 2,
+      "rank": 4,
       "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】岐阜系統用蓄電所担保ローンファンドID1227』を募集開始",
       "category": "企業",
       "source": "PR TIMES",
@@ -46,7 +68,7 @@
     },
     {
       "id": "auto-545eb09a9a8a",
-      "rank": 3,
+      "rank": 5,
       "title": "オルタナティブ投資プラットフォーム「オルタナバンク」、『【3ヶ月毎分配】長野系統用蓄電所担保ローンファンドID1222』を募集開始",
       "category": "企業",
       "source": "PR TIMES",
@@ -57,7 +79,7 @@
     },
     {
       "id": "auto-7f1eda80f257",
-      "rank": 4,
+      "rank": 6,
       "title": "【Earth hacks×.Gab】子どもの環境行動を“楽しい体験”に変える「デカボヒーローズ」を共同開発！第1弾として福岡市で「清走中」を実施",
       "category": "暮らし",
       "source": "PR TIMES",
@@ -67,48 +89,26 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000175.000122970.html"
     },
     {
-      "id": "auto-f5ff1f19fdd6",
-      "rank": 5,
-      "title": "CO2固定に関わる遺伝子群を導入した酵母を開発。微生物を活用したCO2資源化技術の実現に向けて",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/12(土) 19:10",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000005.000170694.html"
-    },
-    {
-      "id": "auto-5c10f29ae80f",
-      "rank": 6,
-      "title": "災害への備えと、脱炭素・エネルギー強靱化を推進する専門展示会「第15回 事前防災・減災対策推進展」「第1回 エネルギー技術展」（メンテナンス・レジリエンス2027内）出展募集開始",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/12(土) 18:40",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000322.000016501.html"
-    },
-    {
-      "id": "auto-6cfb0952281b",
+      "id": "auto-3eb85cffead3",
       "rank": 7,
-      "title": "「蓄電所マーケット」に登録した方向けの道具を追加 全件のExcel出力・「相場」の頁・表示の切り替え",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/12(土) 18:40",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000195288.html"
-    },
-    {
-      "id": "auto-c95114d47591",
-      "rank": 8,
-      "title": "ラムドン省は、ブオンクオップ水力発電ダムで太陽光発電の開発を進めている。",
-      "category": "その他",
-      "source": "Vietnam.vn",
-      "time": "12/12(土) 11:05",
+      "title": "トヨタ・豊田章男会長が「FIAイノベーション賞」受賞！WRC・WEC完全制覇＆水素エンジン車での挑戦を高評価「私はクルマが大好きです」（中日スポーツ）",
+      "category": "技術",
+      "source": "Yahoo!ニュース",
+      "time": "12/12(土) 14:22",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWEFwaTRmSkI1b0lDTXl4VTNBdENmdkZRYlBfc0RhV3ZDVklFS09GOEp0c3ZCaThRaVlrWWNWQWgyMlhWUVUzeEJGdlVtOFNXZGxRWDdNV0lZZ3Q0aDBIaFFlLWYwdVA2dTM3Y21ic3hTYlpiVWVhYTZLanJGSW0tYlJPZ3Q3SUcxcFAwV0hUR21aZHM3VnBjemZhUQ?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uOVZBMy16Y1dZb2tWSTFoSUprY25VX2paSThGM3JzX3NWekRLY3dqS0pIUkEtZDlWZ1J1RlpxR0NjTmFBQUZXWlJETnlsalVLdzBXN2xTOFdHOWhjS0lubWRxT0pnYWJkRnNRMm9CdUZ6VFRuT1V2UFFaa0hMQ2s?oc=5"
+    },
+    {
+      "id": "auto-dc89d3ae604a",
+      "rank": 8,
+      "title": "フエ市：各家庭の屋上太陽光発電システムの設置を支援。",
+      "category": "暮らし",
+      "source": "Vietnam.vn",
+      "time": "12/12(土) 14:13",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVDBTdFRLbXdRamY4TG96Q2ZBckFXc3Jqd3VZZmFRM1Noa0Z3TlAzTmVTczZQRFRCeHNqcHU0S21FcnRqaWltNzhfRDhNZGRSVDVla0RwNG9SOXVhdXZCM2hHUFhObDRBS0tSdEs3SDZGQXJpb2pmRmg2Zkt1dlg2Mk5oX1hBMVllZWZRVmtfS3JJdw?oc=5"
     }
   ]
 }
