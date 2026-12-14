@@ -11,64 +11,42 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-43d4b9a436ca",
-    "title": "宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施",
-    "summary": "[NTT西日本] NTT西日本株式会社宮崎支店（支店長：馬場 智史、以下NTT西日本）は、総務省「地域社会DX推進パッケージ事業（先進的通信システム活用タイプ）」の一環として、宮崎県西都市において、IOWN APNおよびWiGigを活...",
-    "category": "自治体",
+    "id": "auto-0074732d3d9d",
+    "title": "エリーパワー、定置用蓄電池で培った技術を活用したモバイルバッテリーを開発 2027年に発売予定",
+    "summary": "[エリーパワー株式会社] 国産蓄電池・蓄電システムの専業メーカーであるエリーパワー株式会社（本社：東京都品川区、代表取締役会長兼CEO：吉田 博一/以下、当社）は、このたび、定置用蓄電池で培った技術を活用したモバイルバッテリー...",
+    "category": "企業",
     "source": "PR TIMES",
-    "time": "12/14(月) 11:41",
+    "time": "12/14(月) 15:15",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000664.000032702.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/32702/664/32702-664-b8082b623d513962904344ee5d90ba11-1009x763.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000021.000058641.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/58641/21/58641-21-54dce45772abccef71967d5292b32712-1920x1280.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-f20cee0bfb05",
-      "rank": 1,
-      "title": "(共同リリース) JAL、本郷植林研究所、エナウム、「地産地消型SAF」の技術開発・製造実証に関する覚書を締結",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/14(月) 10:20",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000001607.000030684.html"
-    },
-    {
-      "id": "auto-b26cb799bcc7",
-      "rank": 2,
-      "title": "フィルム型太陽電池向け施工法「シート工法」の実用化に向けた実証を開始しました",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/14(月) 10:10",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000358.000065135.html"
-    },
-    {
-      "id": "auto-3d23b133d15a",
-      "rank": 3,
-      "title": "Linkhola「ボラクレ養成講座」2027年1月期の募集開始、自社案件でカーボンクレジット創出を学ぶ",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/14(月) 10:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000062.000068026.html"
-    },
-    {
       "id": "auto-e05b9e6986c7",
-      "rank": 4,
+      "rank": 1,
       "title": "bluehour、低圧の系統用蓄電池案件の掲載受付を開始 複数地点の案件を1区画から取得検討可能に",
       "category": "企業",
       "source": "PR TIMES",
-      "time": "12/14(月) 10:00",
-      "tag": "NEW",
+      "time": "12/14(月) 12:15",
+      "tag": "",
       "pr": false,
       "source_url": "https://prtimes.jp/main/html/rd/p/000000011.000193143.html"
     },
     {
+      "id": "auto-43d4b9a436ca",
+      "rank": 2,
+      "title": "宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施",
+      "category": "自治体",
+      "source": "PR TIMES",
+      "time": "12/14(月) 11:41",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000664.000032702.html"
+    },
+    {
       "id": "auto-a73188b6f61d",
-      "rank": 5,
+      "rank": 3,
       "title": "JPEA「2026年度ソーラーウィーク大賞」 共生と地域循環で進化する太陽光13件を表彰",
       "category": "自治体",
       "source": "ITmedia スマートジャパン",
@@ -78,37 +56,59 @@
       "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/14/news018.html"
     },
     {
-      "id": "auto-95037c893809",
-      "rank": 6,
-      "title": "ＮＸ商事など3者、川崎港の脱炭素燃料供給実証事業に関連する環境授業を初実施",
-      "category": "その他",
-      "source": "Excite エキサイト",
-      "time": "12/14(月) 3:15",
+      "id": "auto-35b569b8bfbb",
+      "rank": 4,
+      "title": "NX商事、川崎市などと港湾脱炭素の環境授業",
+      "category": "自治体",
+      "source": "LOGISTICS TODAY",
+      "time": "12/14(月) 6:07",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92OVdEb3g4Nnd0bnlNR2tCdTRmaWQwSjEzZFI3RjFRVDFVdHJpX0pxR3lMT0xYQ2JOS2J0QWl2NURfLUhWbnVEaE85bmNyOGRJbTllb09HZ0VZYWlDMXRwNXlJVlYyRzdndnJPRlhNcThucndV?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RLUhkUjZhOE9yc1JITm5mODZUaXVvQ1BDTFpBNWtoQ1RtYWE4VDhhRmgxbzRESnk3aUVBRm1GdDlVNzhFYWlwX3Jn?oc=5"
     },
     {
-      "id": "auto-4f7131a83d0c",
+      "id": "auto-bfc43f5480a1",
+      "rank": 5,
+      "title": "【プレスリリース】北海道広尾町、北海道銀行、バイウィルが 「カーボンニュートラル及びサーキュラーエコノミーの実現に向けた連携協定」を締結",
+      "category": "自治体",
+      "source": "株式会社バイウィル",
+      "time": "12/14(月) 6:04",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sRmlJTk85UVc5aGtzT01BQXlwaDYtd1pyUW95b0owdV9XUkZJazQ1QXdoTm0zeDhWSW9WZk9Cazd1ZHpyMFdGYzJpSGdEbTNORVRDSG5B?oc=5"
+    },
+    {
+      "id": "auto-d4baf7e69708",
+      "rank": 6,
+      "title": "分散型エネルギーリソースの活用でコスト抑制 経産省WG、再エネ主力電源化へ",
+      "category": "その他",
+      "source": "環境ビジネスオンライン",
+      "time": "12/14(月) 5:56",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1welNpS08xa29rOGM2SWxGV3NJVHV2QW5IX1pSZjhsTkJxNnlwbUt5Z0tNalBBUmRhZGFZcXItMXltX2VMXzhhOTRWR0c2Ti1WbDVuMnNibURSb0hWLVJHME1TOC00azVnWU03d3VRVWpjaDhDM2FPakZWaGIteWs?oc=5"
+    },
+    {
+      "id": "auto-3d23b133d15a",
       "rank": 7,
-      "title": "カーボンニュートラル社会の実現へ！「産総研ゼロエミッション国際共同研究センター成果報告会」開催",
+      "title": "Linkhola「ボラクレ養成講座」2027年1月期の募集開始、自社案件でカーボンクレジット創出を学ぶ",
       "category": "その他",
       "source": "ニコニコニュース",
-      "time": "12/14(月) 3:00",
-      "tag": "NEW",
+      "time": "12/14(月) 5:51",
+      "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GUzhtV0FlcnBxM29oQi0zc0h0SEtxM0dQd3FySlNjNFFMTzhIRDBkNGZlckRnQWZMQWJNaHBzc0ZfYXI5S05qUnVhODk2YjlUUUFUVUJINW1EVGNBbGl0aGpDbzdiUGthWWJBa1A4MkdTUGt6OXRFbGZIWQ?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EcWxtemRydGdwZUVkMkNXMjU1bXN4OU5KT2pFMHhnMHJrbzR5RGEwbzVGZjdkOU5tVDNDbkJfSVRwUkM0ZEVGMHh3dzNaZEhQRjdSbkZuX2RVTEUwN0t3SWVnLWJZMEU4X3p1Y25SRndJZmpVYkg3Tw?oc=5"
     },
     {
-      "id": "auto-2da9ddfb0def",
+      "id": "auto-934a77bae654",
       "rank": 8,
-      "title": "気候リスク分析市場、2035年に140億米ドルへ拡大予測：AI・異常気象・企業の脱炭素戦略が年平均18.8％の成長を後押し",
+      "title": "SKイノベーションE&S、新安に798MW洋上風力団地…金融機関とMOU締結",
       "category": "その他",
-      "source": "Newscast.jp",
-      "time": "12/14(月) 3:00",
+      "source": "조선일보",
+      "time": "12/14(月) 5:09",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoTVJDVEFuMnBrT1VQOE1qZURXLVdoN2pfSnBqZWVZLWtZR05vems3aWFlVlBQOF8xZjA0RmNfWmdZLU9MSV9Oa0pIMWVlYXc?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFBlV0tEbXNNWWpicEZiVks3Q09RNXc0WFl5WHdHUjVldkFyaWdVVzVDUTB1RlZERlpmek1RTnE0ci02VFBvQV9lYlVDeTllRG0tUTdXMGtVaEhxYUstREo0dW1zeEJFdDI1dTUwbV92WlZiWjA4N2xrWEtOa2pMVA?oc=5"
     }
   ]
 }
