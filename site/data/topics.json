@@ -23,19 +23,8 @@
   },
   "headlines": [
     {
-      "id": "auto-e05b9e6986c7",
-      "rank": 1,
-      "title": "bluehour、低圧の系統用蓄電池案件の掲載受付を開始 複数地点の案件を1区画から取得検討可能に",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/14(月) 12:15",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000011.000193143.html"
-    },
-    {
       "id": "auto-43d4b9a436ca",
-      "rank": 2,
+      "rank": 1,
       "title": "宮崎県西都市で先進通信技術を活用した自動運転EVバスの遠隔監視・遠隔介入実証を実施",
       "category": "自治体",
       "source": "PR TIMES",
@@ -45,8 +34,52 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000664.000032702.html"
     },
     {
-      "id": "auto-a73188b6f61d",
+      "id": "auto-0702e4dafca5",
+      "rank": 2,
+      "title": "充電を我慢すれば早く繋がる新しい接続ルール――系統用蓄電池の早期連系追加対策を読み解くウェビナーを開催",
+      "category": "その他",
+      "source": "Infoseek",
+      "time": "12/14(月) 9:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pMVJRUnlmYVBfVGYtU1pXanJDS1NuME81bnRtdGFhWG41S1FUMUVNNEQ2c0tQcDNEZ2VBSnpxSFpJeWZHQ2ViZ2NCODVLWF9EYmpwTEE3VjBaSzd3dURxSnpZR2Y1MllKRVRnVFRkMWFLdw?oc=5"
+    },
+    {
+      "id": "auto-0f4d352df42e",
       "rank": 3,
+      "title": "石炭火力の半分だった再生可能エネルギーが25年で逆転。鍵を握った中国の事情",
+      "category": "国際",
+      "source": "Gizmodo",
+      "time": "12/14(月) 8:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyODZseTRSWHZqSjJvS0dJNjQ0TE1UTDBkcnE1eXFGUHl5SWVsN0ZtX1NLR25zWjVnamRGT1JtWHdOSDhNVDFHS0tTNHpXYng2SU91UEUtaW9qRUFJUnp4SFVsSjg4QTFnamZCWjlFSTg?oc=5"
+    },
+    {
+      "id": "auto-3a3cce11700a",
+      "rank": 4,
+      "title": "羅州市「太陽光収入村の初期資金負担、15%から3%に引き下げるべき」",
+      "category": "その他",
+      "source": "매일경제",
+      "time": "12/14(月) 7:33",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YZ1ZKTnVHT2lJaEllLVY4ZGk3ZGZNRmNVRVUwbGlFT1FKbEJWRzRRNVlsNENpdi1RWXJlcEFXOTRNRFM1dEYwNEpkdGZad2FFWlUw?oc=5"
+    },
+    {
+      "id": "auto-213e41224bec",
+      "rank": 5,
+      "title": "ルーマニアにおけるグリーンエネルギーの大規模プロジェクトの年 / ルーマニアが欧州の大規模投資国の仲間入り：1ギガワットを超える太陽光発電所、風力発電所、数億ユーロ規模の蓄電池",
+      "category": "国際",
+      "source": "Informat.ro",
+      "time": "12/14(月) 7:17",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3djOE5nd0VlbnBnN2FVcjBzeERCaWRKa19QdkdYTm1tM0JYNnkyaHRMRWJ4SnZreUhLWVMxei1WZzdtQkI0ajBDYmlXQVQ5aE9RX1dBUVpiT3hKUWdodHhoLUtWZkhqeERkU3QtcWQtX2lPdlVxbC1hNXhYZjFVNk9QakpZY3FtQ3ljdzVUVjhsQzdQWVA5YmxvOTBxNUZWZUJnZ05FSFF2QkFRT2xsQ0Jn?oc=5"
+    },
+    {
+      "id": "auto-a73188b6f61d",
+      "rank": 6,
       "title": "JPEA「2026年度ソーラーウィーク大賞」 共生と地域循環で進化する太陽光13件を表彰",
       "category": "自治体",
       "source": "ITmedia スマートジャパン",
@@ -56,59 +89,26 @@
       "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/14/news018.html"
     },
     {
-      "id": "auto-35b569b8bfbb",
-      "rank": 4,
-      "title": "NX商事、川崎市などと港湾脱炭素の環境授業",
-      "category": "自治体",
-      "source": "LOGISTICS TODAY",
-      "time": "12/14(月) 6:07",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RLUhkUjZhOE9yc1JITm5mODZUaXVvQ1BDTFpBNWtoQ1RtYWE4VDhhRmgxbzRESnk3aUVBRm1GdDlVNzhFYWlwX3Jn?oc=5"
-    },
-    {
-      "id": "auto-bfc43f5480a1",
-      "rank": 5,
-      "title": "【プレスリリース】北海道広尾町、北海道銀行、バイウィルが 「カーボンニュートラル及びサーキュラーエコノミーの実現に向けた連携協定」を締結",
-      "category": "自治体",
-      "source": "株式会社バイウィル",
-      "time": "12/14(月) 6:04",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sRmlJTk85UVc5aGtzT01BQXlwaDYtd1pyUW95b0owdV9XUkZJazQ1QXdoTm0zeDhWSW9WZk9Cazd1ZHpyMFdGYzJpSGdEbTNORVRDSG5B?oc=5"
-    },
-    {
-      "id": "auto-d4baf7e69708",
-      "rank": 6,
-      "title": "分散型エネルギーリソースの活用でコスト抑制 経産省WG、再エネ主力電源化へ",
-      "category": "その他",
-      "source": "環境ビジネスオンライン",
-      "time": "12/14(月) 5:56",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1welNpS08xa29rOGM2SWxGV3NJVHV2QW5IX1pSZjhsTkJxNnlwbUt5Z0tNalBBUmRhZGFZcXItMXltX2VMXzhhOTRWR0c2Ti1WbDVuMnNibURSb0hWLVJHME1TOC00azVnWU03d3VRVWpjaDhDM2FPakZWaGIteWs?oc=5"
-    },
-    {
-      "id": "auto-3d23b133d15a",
+      "id": "auto-f0b4a1a4c835",
       "rank": 7,
-      "title": "Linkhola「ボラクレ養成講座」2027年1月期の募集開始、自社案件でカーボンクレジット創出を学ぶ",
-      "category": "その他",
-      "source": "ニコニコニュース",
-      "time": "12/14(月) 5:51",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EcWxtemRydGdwZUVkMkNXMjU1bXN4OU5KT2pFMHhnMHJrbzR5RGEwbzVGZjdkOU5tVDNDbkJfSVRwUkM0ZEVGMHh3dzNaZEhQRjdSbkZuX2RVTEUwN0t3SWVnLWJZMEU4X3p1Y25SRndJZmpVYkg3Tw?oc=5"
-    },
-    {
-      "id": "auto-934a77bae654",
-      "rank": 8,
-      "title": "SKイノベーションE&S、新安に798MW洋上風力団地…金融機関とMOU締結",
-      "category": "その他",
-      "source": "조선일보",
-      "time": "12/14(月) 5:09",
+      "title": "世界シェアは5割超！中国の洋上風力発電設備容量が5000万kWを突破",
+      "category": "国際",
+      "source": "人民網日本語版",
+      "time": "12/14(月) 6:59",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcFBlV0tEbXNNWWpicEZiVks3Q09RNXc0WFl5WHdHUjVldkFyaWdVVzVDUTB1RlZERlpmek1RTnE0ci02VFBvQV9lYlVDeTllRG0tUTdXMGtVaEhxYUstREo0dW1zeEJFdDI1dTUwbV92WlZiWjA4N2xrWEtOa2pMVA?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44MVhIS0w4YjF0Ri1vdVQwVFFxRWRkaGgzWHJ1ZFFMdjBOcl9uR0RkcG1KZXUycFhBeFNud3JCd0EzOEMzbVZEYXhuczBQMVNkZjNmemhsaFY5N0NfNmpDdmhqcEktN2s?oc=5"
+    },
+    {
+      "id": "auto-ce684cd61c8e",
+      "rank": 8,
+      "title": "屋上太陽光パネルの設置：容量が大きいほど効率が良いとは限らない。",
+      "category": "その他",
+      "source": "Vietnam.vn",
+      "time": "12/14(月) 6:46",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc1ZOVlNCdlgxODRiTkpCQzZvSno5eDhIaHM5UDA1WmZGQ0tJTUc4R1lOV0ZCY1d6U3pUZElXMktLcnpqbFN4RFdjZzdCWjRPb3VSSkVORy0zRV9TekhzcE02b05xVG1MYnA5MnRSODdCb3F1bENlUzN2OHZtRXpSRW4yNzAwZUxyOGR4WlZlNHFQSnVhanc?oc=5"
     }
   ]
 }
