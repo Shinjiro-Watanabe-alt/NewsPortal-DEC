@@ -11,104 +11,104 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-d85780020f5a",
-    "title": "自分の蓄電池を持たなくても風力は繋がる――北海道電力ネットワークの系統側蓄電池を読み解くウェビナーを開催",
-    "summary": "[ジャパンブランディング株式会社] 蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：前田雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、再生...",
+    "id": "auto-1d3d8b07a50a",
+    "title": "日経BP調査レポート「カーボンネガティブ市場参入戦略」発刊、CO2除去5技術の成熟度と日本企業の活路を示す",
+    "summary": "[株式会社 日経BP] 株式会社日経BP（本社：東京都港区、代表取締役社長CEO：井口哲也）は2026年12月15日、ディープテック投資動向レポート「カーボンネガティブ市場参入戦略 CO2を除去する5つの先端技術と日本企業の活路」を発刊...",
     "category": "企業",
     "source": "PR TIMES",
-    "time": "12/16(水) 18:00",
+    "time": "12/16(水) 21:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000311.000181124.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/181124/311/181124-311-c6e29d470ed9721f15143ba3e0899988-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000387.000041279.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/41279/387/41279-387-cc656ba275385e4b8f984c511ecb3ba6-1600x900.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-5860544fa2dc",
+      "id": "auto-3baf6921e57c",
       "rank": 1,
-      "title": "昨年の生ごみが、今年の音楽フェスの灯りに！UPDATER、京都音楽博覧会2026で「コンポスト発電」を実施",
+      "title": "太陽光・蓄電池の見積もりに、売り込みなしの本音で答える。Craft energyが公式YouTubeチャンネルを開設",
       "category": "企業",
       "source": "PR TIMES",
-      "time": "12/16(水) 17:45",
+      "time": "12/16(水) 21:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000001.000196629.html"
+    },
+    {
+      "id": "auto-377f28343982",
+      "rank": 2,
+      "title": "レノバ、Oracle NetSuiteを導入し、GX事業の成長を加速",
+      "category": "その他",
+      "source": "ニコニコニュース",
+      "time": "12/16(水) 12:15",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2a0dZZU5ZR29uRWswakRDVlRxNlF4a01na2tUMWRTbUQ1NnMxWVRpMG5oak9FNlRYcURlanNOXzl4VG1Hclp1dlBNUEdaMWRlN29mUVVCcUNCbEF1b2xJSW9KeExYUWtENUtnR1RZdkxoZGE2T0lEcEhvNA?oc=5"
+    },
+    {
+      "id": "auto-29de4b3c804e",
+      "rank": 3,
+      "title": "自動車メーカーはなぜ今も水素燃料車の開発を続けているのか？",
+      "category": "技術",
+      "source": "Vietnam.vn",
+      "time": "12/16(水) 10:23",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000414.000050516.html"
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVOFhKU1dCcWhQczlnS0F2TzVGdDdybW9ITm15U0ZicmRqVHZwY2NBSUhIZ0lIRDlqc2hBVmdTblZ2Z0ZSZ25SRlNwcXE3M1NXS2FSWDVyRVJ3RnZ2NjlxOHE0ZWN6MHVEamxSMFgwOXhOSEw4ejlCTjZxZ1lWWmc?oc=5"
+    },
+    {
+      "id": "auto-02e5a6750d3c",
+      "rank": 4,
+      "title": "官民連携で進める公共施設の脱炭素と施設マネジメント～省エネ・再生可能エネルギー・維持管理を一体で考える",
+      "category": "その他",
+      "source": "ジチタイワークスWEB",
+      "time": "12/16(水) 10:21",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3Wi1LbmhvWnZPN3J2TGtmWkZLOXBLZTZ6QkZRSEV3QkZUYjZsM1pNYXNvRDl6MlhCcU9yN2d3alVsLW5CUVpDMEtJYk4?oc=5"
+    },
+    {
+      "id": "auto-648ca8d147fc",
+      "rank": 5,
+      "title": "オウル市の水素エコシステム形成と事業展開 フィンランドの水素動向（3）",
+      "category": "技術",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "time": "12/16(水) 9:39",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcUV1ZzJfLWVsRzFoOUdXZE5Nb3IxTzhRUzh3Um1zeHdqSHR2NkVNX3BEOE1YRjhPcWhtTzFIcHhVZ29VUXp4eU1Yb0pUQ2Z3WHBRckxTNVJ2T0hVM3dGbWFCdWxhM2dtXzlGS1A1bEJjV1NjUXZaT0EyQ2xjTk9MNG5ncmpGZw?oc=5"
     },
     {
       "id": "auto-fc0e35596835",
-      "rank": 2,
+      "rank": 6,
       "title": "世界の水素コンプレッサー市場動向、年平均成長率5.5%で拡大継続2026-2032",
       "category": "技術",
-      "source": "Newscast.jp",
+      "source": "アットプレス",
       "time": "12/16(水) 9:13",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MUWY1WW51WHJzMzd1X0NtMzVBVDE4Q0hMenRNbEZtWTVmWFJTMGE0bDE5QnpNZU9yTTRTdWktUWpueVAxWjBnbHJEVDVEczg?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSm1qWTd6N0Y0ZktYYUVfNHJJMjhTeGJUYTA3ZGpJbFI2WGxoUkc2TGNvTmw0LWJDdnNZaUlJdVdxNGJOMVFid3Y0bXVlUVk?oc=5"
     },
     {
       "id": "auto-7baab7996b8c",
-      "rank": 3,
+      "rank": 7,
       "title": "ハティン省：屋上太陽光発電の推進と蓄電池技術の拡大。",
       "category": "その他",
       "source": "Vietnam.vn",
       "time": "12/16(水) 9:12",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWI5Y21JNTRFM0JBUFVwWkVJREpUS3hFNW9CVGQ2UVVwTTNDRGVkaVFLRTZVbVVhQ19zMnJjM0d0OTVtZEtKTmlxbXFSTU9yT0M0N2ZZenU5enh0bDlkV0hoVW1leUdBak9NVlpmOERWQmZ2QUUybm9Td3N5dTAwQkdmckxSejYweWcyRHQxTlNqbEN3bTJlblkwMA?oc=5"
     },
     {
-      "id": "auto-97412f77b2a8",
-      "rank": 4,
-      "title": "法面を、太陽光発電の場に。パシコン、太陽光発電ブロック・キャンバスの実証実験を開始",
-      "category": "その他",
-      "source": "デジコン",
-      "time": "12/16(水) 7:18",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWVldHWW5HSFJubmptWmw3RFFmZnhjSThYVzRkRkRFUzJYTmlRaDY2WVNnYzlRb2h6QkU0RmRqT1BTVjk1OVFDbFRvc1c0YV9wejdR?oc=5"
-    },
-    {
-      "id": "auto-f5792e24ac01",
-      "rank": 5,
-      "title": "電気代も節約。ベランダでの気軽な太陽光発電が話題⇨コンセントにさすだけ、欧米で広がる「プラグインソーラー」とは",
-      "category": "その他",
-      "source": "ｄメニューニュース",
-      "time": "12/16(水) 7:14",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFBmTmZ4c1VhekE0QTd0VGFiR3RUdFF3NnlFR21DUURVQmlQY3Z5c0Etd0N5YW1NWlZEN2VqelpMNmFoUWFVR2JzRE96SklfeEdtQ3cteW82SzRsVlR4ZkF2NEtfMlNicUgxZm9NS2NRbmxJZVVOUVF3VmNCajl2Y01QOURRSkhWWU44WW9HOWhmOGNKdmZGbUh6SlJzZk9FNFpyRGRvdzdoQTgz0gGoAUFVX3lxTE1Zbk5JSFUxYkphV3YyRDVDY2FWcUtya2xVM3R2dEpGUDhkRmV3RlB0UkFyNEdMSDlwR3QzZUIzcE9POG9zek1tMmgxUjB0Q1dZOVdLRUQ3MWN0U2dFZHU0YmVVeXdXempuMXE0WmdFMkwxRTlxRWhhR3lsWFZ5WmdaenVZMWlrVmpuRjFsdlh1T3dCeHBNMFA0b01pNVNmcGJ2NU4zemJZdw?oc=5"
-    },
-    {
-      "id": "auto-639db9e0b09a",
-      "rank": 6,
-      "title": "汚染地再生と太陽光発電所開発を組み合わせた事業モデルを検討",
-      "category": "その他",
-      "source": "Dellows News",
-      "time": "12/16(水) 7:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2NW51T3JFVjQ5dlFoMktGbHR3d0ZfUHJTQW9HaHZVWkw4bDk5Y19NU3FINU1Mc1hlNVc0cmU5Z295bkhRRURv?oc=5"
-    },
-    {
-      "id": "auto-cc4e02f5650f",
-      "rank": 7,
-      "title": "汚染地を活用した太陽光発電所の開発モデル構築に向けた検討を開始 (2026年12月16日掲載)",
-      "category": "その他",
-      "source": "ライブドアニュース",
-      "time": "12/16(水) 7:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11VUlqRXRoeXFuYXZfYVM4NHdzNWZSY3ZTWWlDZXZHUk84QWpQNXdCVThlTWhMcUUtM3RQbTJoNmsxbWtZOVdRaTdTWkJlcnk2bVc2TFZOUGVXdjR4dW5YYTd3?oc=5"
-    },
-    {
-      "id": "auto-6ab0b47fdaa1",
+      "id": "auto-aa51f89f4749",
       "rank": 8,
-      "title": "水素発生器市場、2033年に14億7,509万米ドルへ拡大 ― 脱炭素化とオンサイト水素製造が切り開く次世代産業の成長機会",
-      "category": "技術",
-      "source": "ニコニコニュース",
-      "time": "12/16(水) 6:36",
+      "title": "アンザンおよびアンクー太陽光発電所プロジェクトの改訂および更新された接続計画の承認。",
+      "category": "その他",
+      "source": "Vietnam.vn",
+      "time": "12/16(水) 9:00",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBQ2YzWkFkaG0yNU54VDg0OXlxcVk4aHFzd1Y1RWFuRGs4eTZieDhJUlNXMllWeGJZN1o2NENKc016bldmbEl2WTZVWk5lVkpvdWpFY3IwVXZmMFpGcy10dEZDaF9NTzBfWTdVTzA3RUNHY0tKNlFQLU5MTQ?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdGRpeC0yeU9EUWtxZENvTjBsYndHRTlRMXozOGlDSlVIMVhBdHg1anFzeTg3THRlZ2o2bnd5cXpFSUJrc0FtbXUtMkZDbUc2Ui00UXM2S2NfaVM1dm5RX3VvbVNnWkdEdGdyZnNhMGQxdlJNOElJUW1tenRrRi1hWms3Wk1uSHBiRnF4ajRCcXRkc19kVWtLY1NRNWp0b1JQaVdLamt4M0NVbEZLMWNrUUJqNUFWUWJtdEc0?oc=5"
     }
   ]
 }
