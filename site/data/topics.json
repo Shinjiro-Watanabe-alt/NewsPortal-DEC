@@ -11,20 +11,75 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-1d3d8b07a50a",
-    "title": "日経BP調査レポート「カーボンネガティブ市場参入戦略」発刊、CO2除去5技術の成熟度と日本企業の活路を示す",
-    "summary": "[株式会社 日経BP] 株式会社日経BP（本社：東京都港区、代表取締役社長CEO：井口哲也）は2026年12月15日、ディープテック投資動向レポート「カーボンネガティブ市場参入戦略 CO2を除去する5つの先端技術と日本企業の活路」を発刊...",
+    "id": "auto-effeebefc118",
+    "title": "系統用蓄電池を活用した需給調整市場における複合商品の約定について",
+    "summary": "[株式会社FPS] 株式会社FPS（以下、FPS）はこのたび、系統用蓄電池を活用した需給調整市場において、複数の調整力商品を組み合わせた複合商品の約定が成立したことをお知らせいたします。 FPSは、電力小売事業で培ったノウハウ...",
     "category": "企業",
     "source": "PR TIMES",
-    "time": "12/18(金) 0:10",
+    "time": "12/18(金) 3:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000387.000041279.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/41279/387/41279-387-cc656ba275385e4b8f984c511ecb3ba6-1600x900.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000010.000140000.html",
+    "image": "https://prtimes.jp/common/pc_v4/og.png"
   },
   "headlines": [
     {
-      "id": "auto-fd2aad94d292",
+      "id": "auto-5860544fa2dc",
       "rank": 1,
+      "title": "昨年の生ごみが、今年の音楽フェスの灯りに！UPDATER、京都音楽博覧会2026で「コンポスト発電」を実施",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/18(金) 2:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000414.000050516.html"
+    },
+    {
+      "id": "auto-f561db1222e2",
+      "rank": 2,
+      "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした",
+      "category": "自治体",
+      "source": "PR TIMES",
+      "time": "12/18(金) 1:10",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000039.000195288.html"
+    },
+    {
+      "id": "auto-7afb34e19de4",
+      "rank": 3,
+      "title": "JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/18(金) 0:40",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000026.000080655.html"
+    },
+    {
+      "id": "auto-e9b6dfd5745b",
+      "rank": 4,
+      "title": "鹿児島の海で洋上風力発電は実現するか？「いちき串木野市沖」が有望区域に格上げ",
+      "category": "その他",
+      "source": "TVer",
+      "time": "12/17(木) 16:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DemN1eDd3N0M1dm1DVVNjU0lOcVQyajBERWFnVlU3VUJWc0JpcTg2SlFkNHZOUnZFRVh0RHBTV0laQ0JNaFhRY2I4VQ?oc=5"
+    },
+    {
+      "id": "auto-c907d51be8e1",
+      "rank": 5,
+      "title": "ザライ省では、灌漑湖に建設される1兆ベトナムドンを超える規模の浮体式太陽光発電プロジェクトの所有者が新たに決定した。",
+      "category": "その他",
+      "source": "Vietnam.vn",
+      "time": "12/17(木) 15:36",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDFnekdjb2lLeVVPNlljR0F1MGpXaXlJVkF0SW1BYnBqZG9STnV2WXN0bmNDT1hYNDEzRVFLYWJkSmV1Y2VLWTdNRU1nUUpoOUNucmdCRlg3SEJ1a1ZtNWxDYzNKZmlpTHQxWEpaNmVmbkJUeTZkMm84QTJHWE53S1paUHYzSVMtTFI3aThDQkFrNnRwRTZiR0F1LUZMTVMy?oc=5"
+    },
+    {
+      "id": "auto-fd2aad94d292",
+      "rank": 6,
       "title": "NXHD FCV大型トラック量産モデル国内第1号車導入 | ロジスティクス | ニュース",
       "category": "技術",
       "source": "Daily Cargo電子版",
@@ -35,7 +90,7 @@
     },
     {
       "id": "auto-ce97ddaa7e22",
-      "rank": 2,
+      "rank": 7,
       "title": "中小事業者向け 「事業所のCO2排出量可視化支援サービス」無料実施中",
       "category": "その他",
       "source": "ニコニコニュース",
@@ -46,69 +101,14 @@
     },
     {
       "id": "auto-e6bd467c1dc7",
-      "rank": 3,
+      "rank": 8,
       "title": "エネ省、移動式の太陽光発電設備34基を導入",
       "category": "国際",
       "source": "NNAアジア",
       "time": "12/17(木) 15:00",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIcjNUT3RUWG1JWGVtM3FjOE5UQU5zOTdYLWlpdDBSXzk4cUZTU1lNOFgwVkRLRTQzRW4zdTkwN0RBMTMzSGc?oc=5"
-    },
-    {
-      "id": "auto-bb93e37a4a1a",
-      "rank": 4,
-      "title": "大阪ガスマーケティング(大阪市)が住宅用太陽光発電のトラーチ(奈良市)を完全子会社化 来年4月太陽光・蓄電池の領域へ事業拡大",
-      "category": "暮らし",
-      "source": "奈良新聞",
-      "time": "12/17(木) 12:35",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vTllWaDA2cXNaU0lQQzNNSWk1YXQ3WWNJcTdyWGNJcWJKblRqcHVpdnVYQ1RscmZKRkd3Yndoa0RCS2lSaTRHY29vVjBGQktFcS1OWFVOanE5ejRyMElJ?oc=5"
-    },
-    {
-      "id": "auto-61ce13417fbc",
-      "rank": 5,
-      "title": "東急不動産と、LED光質制御による工場産レタスの増産と脱炭素化に向けた共同研究を開始しました",
-      "category": "その他",
-      "source": "京都大学",
-      "time": "12/17(木) 12:00",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qR2UwMUI5UjlEcGh3QWlOR2QzNlRhcVJfQlV2WG5pd2t4MG9qTHNkcjEtTkFzc1R2OG4taUhWYmtJNjN2bmJOQ0c4bWdCRUhHVE1DUWR3eXJLdw?oc=5"
-    },
-    {
-      "id": "auto-025ff4998abc",
-      "rank": 6,
-      "title": "二輪車のカーボンニュートラル塗装ライン、ヤマハ発動機が公開 オール電化で熱量65％削減、高彩度に",
-      "category": "その他",
-      "source": "静岡新聞DIGITAL",
-      "time": "12/17(木) 11:53",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jWlF5aFpqbFdVTVBDVlZMX19EYW56SUE4bU4wZUVSeG9ad3Q0cjRISHlPYWRRSXA4ZXhaT2ZCYXFRdFlUNkxFV1JSa2xFUQ?oc=5"
-    },
-    {
-      "id": "auto-834ed3896ca8",
-      "rank": 7,
-      "title": "【再生可能エネルギーの導入拡大】NEDO、5件の新テーマを採択し中小・スタートアップ企業などの研究開発支援",
-      "category": "その他",
-      "source": "www.ctiweb.co.jp",
-      "time": "12/17(木) 11:41",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNaG1JY1Blc1hZYWV2Q2NwWWY1eXBJUUkxcXh1ZkdWeVlFVXM2dF9VOG91anVSbUEtOHk3Rm5jNXFuWUR3cHB1YUV4aG5RTnBWdkhVOFNHYl9wVGw0RFhQMzNlTWlfMDdlM25ZYnpXemZJcXZST2JHazRFUlRjOXBmV2FNZXBURHNFd1dMVmIyMGQtdy1yeVJKakZTSXN5OHdLalVkTGh4Y1FMdmlWQmJwTWJvam5OeGh0TzFna0EzbG55RWE1bDZfMFVmaG14Xy04QU5LQ2xoNmUzLV9vcWE3VjliNHVvN21iTi1TZGJHNjZEZk5VeVhTYUNMbkhqVHlwemtHa0FLMUNPN2JhSkNYTWZVRV9lV3B6UkN5blM0ZDhzRGlOVFRpMUd1cE15LVRCVW5DbkpsbGpxWUhINzdwblVaMFpLQmZzd3haNUZuOTE?oc=5"
-    },
-    {
-      "id": "auto-95e871cb6d48",
-      "rank": 8,
-      "title": "EniのPlenitude、イタリアで56.4MWの太陽光発電所買収を完了",
-      "category": "その他",
-      "source": "Moomoo",
-      "time": "12/17(木) 11:31",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaUVtN0pxaFRPWTZrTTlzZTcteVJqSTdmYXNBWkVxZjdXbkVyM2JpOFdtaVdscFR0alRrVkpNakdtNzc3RUF5MVY5V2l5Smp2RXkwNl8yM09fOHR0TTJrVWowNkxTVzh3LXhvUjQ5WlN3MFJqLWFpeWtaZmg2aWI0OUVGY2w3U2JPNG1HOUUyOUd5WDdWc2xDYTJhQQ?oc=5"
     }
   ]
 }
