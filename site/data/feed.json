@@ -1,23 +1,173 @@
 [
   {
-    "id": "auto-d0b4508653a3",
-    "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催",
+    "id": "auto-5860544fa2dc",
+    "title": "昨年の生ごみが、今年の音楽フェスの灯りに！UPDATER、京都音楽博覧会2026で「コンポスト発電」を実施",
     "category": "企業",
     "accent": false,
     "source": "PR TIMES",
-    "time": "18:00",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000312.000181124.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/181124/312/181124-312-5975482ef449c95f178c18645afee1bd-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "time": "20:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000414.000050516.html",
+    "image": null
+  },
+  {
+    "id": "auto-b96c0f6f9f45",
+    "title": "三菱重工サーマルシステムズ、帯水層蓄熱システムで2026年度「新エネ大賞」の新エネルギー財団会長賞を受賞",
+    "category": "企業",
+    "accent": true,
+    "source": "PR TIMES",
+    "time": "16:15",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000846.000025611.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/25611/846/25611-846-7a3cfae1e4f7df13c51e92331d18ba40-1500x1000.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
     "id": "auto-76ed0067f1d0",
     "title": "【上質な空間統一に】プライム・スター、ドイツの老舗スイッチメーカーJUNG社のLS 990新カラー「ブラッシュドブロンズ」をリリース",
     "category": "国際",
-    "accent": true,
+    "accent": false,
     "source": "PR TIMES",
     "time": "15:41",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000050.000037124.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/37124/50/37124-50-21239c861d1a1954dae689ffe24040e3-2200x943.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-025ff4998abc",
+    "title": "二輪車のカーボンニュートラル塗装ライン、ヤマハ発動機が公開 オール電化で熱量65％削減、高彩度に",
+    "category": "その他",
+    "accent": false,
+    "source": "静岡新聞DIGITAL",
+    "time": "11:53",
+    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jWlF5aFpqbFdVTVBDVlZMX19EYW56SUE4bU4wZUVSeG9ad3Q0cjRISHlPYWRRSXA4ZXhaT2ZCYXFRdFlUNkxFV1JSa2xFUQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-d1a207ef8af3",
+    "title": "いちき串木野沖の洋上風力発電が「有望区域」に 鹿児島",
+    "category": "その他",
+    "accent": true,
+    "source": "NHKニュース",
+    "time": "10:39",
+    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00YUlOTDh2Z0tMbzBSVG1MU3lvdFA3OGZvc0tsRlNsQ1Y4T3Y3Znc1YUViMUxsR3FiUlhjV2ZTbElpLW1VRnJhTGJiQkwxOURKbG8tVlk4X2xMTy05NlFz?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-1b3e955f23a3",
+    "title": "いちき串木野市沖 洋上風力「有望区域」に 国が事業化に向け検討へ 鹿児島 (2026年12月17日掲載)",
+    "category": "その他",
+    "accent": false,
+    "source": "ライブドアニュース",
+    "time": "10:26",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lLVhxRDZVWGhHNERRbnhnQXNlazUwMUdfQXlSNURsYnoyN2J3emxfSUUyb1JocVUwY1ZQYTF1eVRXcWhtSi1KSHdDQm1ORzN4WFlyRjF0OHJZdlpnbUE?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-6a627c69f167",
+    "title": "いちき串木野沖 洋上風力の有望区域に指定（KKB鹿児島放送）",
+    "category": "その他",
+    "accent": false,
+    "source": "Yahoo!ニュース",
+    "time": "10:23",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Jdk42S2M3QU1qTHVjYlhtTGpKZmpteGN4ckhkdjJGTmtGSXdCUGpTOWlwRXNYQW9KelkzdDZqb2NvdXVBM0R2UUlBZlUzd1RDcTc3NGNTZmpQNmRvVlltZlJyOFc5T3JLQVJhb05oYmdHZUl3U1ZzQWFZV1NHdHM?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-c8f8797a8f88",
+    "title": "法面を活用した太陽光発電システムの実証実験に参画",
+    "category": "その他",
+    "accent": true,
+    "source": "ニコニコニュース",
+    "time": "10:15",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZnpSVEdFbjZyRU04MXVxVWdrbnk0TjREVFpKQ01zd09qU0Eya1U3MHVvS0dqYjI1SmUxZ3ZsMG42QlFYeHNvOVNsdUdjWHRSb1A0SmZqZHc1UUpNMTRyRmpXNGZ0WWpDV3JLR0VkX2dBWUZXSHJ5bVNmbw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-56504ab904c8",
+    "title": "「ものづくりの北九州」×「造船・人材の長崎」 洋上風力発電で200キロ離れた2都市がタッグ 巨大市場見据え連携協定締結【長崎NEXTスタイル】 | 長崎のニュース | 天気 | NBC長崎放送 (7ページ)",
+    "category": "自治体",
+    "accent": false,
+    "source": "TBS NEWS DIG",
+    "time": "10:13",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKaWl6MmpycVZxOTFlUjZTSUhuNFdFYWdxVFRUMHdNcktUSFJ3VmN2dnVUV1Q4LW1pajBpWDdqRWdUTmFzWE9MY2diWmxxZmEwQi1sR0ZBeE1NNHJOdlBucXdvaw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-2f5a34892a3d",
+    "title": "協議ワークショップ「水素 ― 将来、石油とガスに代わる新たなエネルギー源」",
+    "category": "技術",
+    "accent": false,
+    "source": "Vietnam.vn",
+    "time": "10:11",
+    "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDY0dENmVmdxUFg5STZ6RzNFRjg1SzRVdnh2dWM3Q091ZnZqU2N3aXo2bFlNT1BHeGNtbVVOZ0s0d3dvZVd3SXM4bUMwYkw4XzM3eVF6ejduUTgzWkxTTWpBbDAxaVV5ZV9VRk9UVXBVY3JYLUhnYVV3SHB0NFdMRTE3Q2ZmX21ic2JRdFVHcVR4bUhrSEFBTUFpMGEzYk5sRW5J?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-18985c75a643",
+    "title": "鹿児島・いちき串木野市沖が洋上風力の「有望区域」に 「準備区域」から一歩進み、建設に向けた議論へ",
+    "category": "その他",
+    "accent": true,
+    "source": "Excite エキサイト",
+    "time": "9:58",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OZkJYSUh3VXh3bkJ0RUhwbF9OSkxWYjk2NEd4dWtNekZ6c0xVT29vNkk4bnYtbzVUTm9INmVRbHpvNGJiLTNSam14VHltWTE5aDNOaDNwdnBrSFp3TnhlcURrTUJoY3dfZkFCMzh3?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-7c3583ea81c4",
+    "title": "キナンの太陽光発電所2箇所向けに併設型蓄電システムを受注",
+    "category": "その他",
+    "accent": false,
+    "source": "ニコニコニュース",
+    "time": "9:45",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93Vk9NTlpnX0Q3U21NRGJNREwxQkEyYXJ0RmR1aElSTzI2VndjMDQ0dG04WDI2SUxYdDNZVHpCTWRQOHRDSXV4bU1uU3F4SF8wX0lvMjJIcmQ1Nkd3Y1FXUlBPMjdualNZN0VTYTVKaWpFY1V1RjlLVmhLZw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-e9b6dfd5745b",
+    "title": "鹿児島の海で洋上風力発電は実現するか？「いちき串木野市沖」が有望区域に格上げ",
+    "category": "その他",
+    "accent": false,
+    "source": "日テレNEWS NNN",
+    "time": "9:36",
+    "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ2lUMjl2clRNbGs5LVBFQzNZcWhjQ0I3RmFiOVczeEV4X0xZc1NVSGt6Ym4yM0R1WldBZjdVeGxmb21sVEh3T0NZbzRnaW5OdzhfSWFiOFVZdkl3NDRKT1NJWUgtb0s1R0g3d21OS2JmS2ZoZjd3blVuUzdXd0MtenZwa1VnWnc?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-0194fbb1533b",
+    "title": "福島市が再エネ発電事業者への規制を強化 条例改正案を満場一致で可決 福島（2026年12月17日掲載）",
+    "category": "その他",
+    "accent": true,
+    "source": "日テレNEWS NNN",
+    "time": "9:34",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeUVTWC1SOEJQQktDRkU1T0VnVXVDOUQ2TWhib2hfUnhTYlRNMG1MWmhzcWZxSlVKQzVFd01zOW1CTVNjS0I2Ul9ZdklXVFdEZHJVSTllMGZkenNkMWVjXzdHM0ZlLTVtdmFacmwwaWRNcG5vZEdzNlBwYUhLWW54ZUdsLUxmWFlw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-8b233d32a370",
+    "title": "檜山沖が浮体式洋上風力の準備区域に指定／北海道内で3カ所目 - e-kensin.net",
+    "category": "その他",
+    "accent": false,
+    "source": "検索: 洋上風力・太陽光",
+    "time": "9:33",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAtTWg3WmtrSkhfQjlmOVFwRE5nbHM3aVdEczZoQklzX05JVllvZy11dEt5RkJnYlBUSktOaVBweU8wWW9mdlBMTzRaV2w?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-159d8eef0964",
+    "title": "鹿児島・いちき串木野市沖が洋上風力発電「有望区域」に…準備区域からの格上げで協議会設置へ",
+    "category": "その他",
+    "accent": false,
+    "source": "南日本新聞",
+    "time": "9:30",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE83NUdNaGl2RldkaHJPM2FrZHlBd0ktQjdjSjA4MjNaeUtOVERUX19pUldTa19CRWtyRlVvUlhxcElkbGo0R2N2OG03a2x3amltdUI2X2czSQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-d3856d486bd2",
+    "title": "トヨタ、箱根駅伝に3列シートレクサスTZ提供 EV車でCO2半減へ",
+    "category": "企業",
+    "accent": true,
+    "source": "サンスポ",
+    "time": "9:21",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GVWVOVmVPVGFybmZOVXhuU3BwcUZ2Y3JScHdxQmVSWnlmZURRYmtURENhaG91am5Hb0dpSXJwZFJnam80N0NhWGVtcmt0R05SbjN5OHNkLV9aSGZIUVlxNmk5M1dkajlHM3ZnTllMS1pwdzFnT3c?oc=5",
+    "image": null
   },
   {
     "id": "auto-5ad7ec418a27",
@@ -30,10 +180,20 @@
     "image": null
   },
   {
+    "id": "auto-dbd78ff2df65",
+    "title": "省人民評議会常任副議長のルー・タイン・ハイ同志は、バクアイ7ソンカイ貯水池太陽光発電プロジェクトの予定地を視察した。",
+    "category": "その他",
+    "accent": false,
+    "source": "Vietnam.vn",
+    "time": "9:05",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMnRMWm1MS3BHYVk1TU9FdTd0c3ZleEp1SHB5cTd5OHd5UlhTV0E3aVBxTzIzeUVZSHFwTUV5dDdMOU1nTWpmSkhJY2hUb19DeU5UV0NBUk9qemJtZlg5S2V3VTlnc2RIZXE2eEtUVm1hQXhNLU5ieHAwZmp5VThoN0FVNEttalJnQnBNZi0zcWNTdGY4QXE5WEU5b3BnOXNXMEhuNHJXNERxQXM5cHJnbFpEZEJJSk9aWVItX29NUFVyUXZWZFV2cWZCR0pwdFVHWHhMLWx0SE02bTN0aUFEbnhFN1h6ZGlmdDJMdEpLRQ?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-fd2aad94d292",
     "title": "NXHD FCV大型トラック量産モデル国内第1号車導入 | ロジスティクス | ニュース",
     "category": "技術",
-    "accent": false,
+    "accent": true,
     "source": "Daily Cargo電子版",
     "time": "9:02",
     "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14ZGMtZ1B5R09Rb0JuZEhyUnBya0FjTVNHZG5yNGFGWElQWWxQVlVqTGROTWdDTVl2OEhia1F4SHJXS1c4YVpXbUh3dVRlRWRrS0xPaGU2bERGajRaNkNldDYyd2xRQzVhT3c?oc=5",
@@ -43,10 +203,30 @@
     "id": "auto-0c3379b6b5d6",
     "title": "兵庫県、太陽光発電施設の廃止後に森林回復を求める新基準。2027年4月から運用へ",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "いいものタウン",
     "time": "9:00",
     "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05dVJvV1M3WVdVc1l5RG1GUDZYRm1uQW5MdjBJWGJFNFVmcU1jUUNTX0VkQXI5REpDRDJrSTd1UzRHakFnUUlReVNWbk94UmlHbmtwdFR5YW81TnBa?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-d0b4508653a3",
+    "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催",
+    "category": "その他",
+    "accent": false,
+    "source": "Infoseek",
+    "time": "9:00",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82dVN2TU56ZVNGQTZBbnh0M0RrRGVhenN0bk9yRms1ZXZzY1haSDkzemI2SklBOGN5NkNKMVNfRDJaWk5INGVOSWFwRzI1QXR0TFEtaWt2Uy10aE13dkk4Q1hQdUFDT0J2dmdKWGU5OXZpQQ?oc=5",
+    "image": "https://prcdn.freetls.fastly.net/release_image/181124/312/181124-312-5975482ef449c95f178c18645afee1bd-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-2db30a0cb9f5",
+    "title": "カインホア省は、総額2兆8000億ベトナムドンを超える太陽光発電所の投資計画を承認した。",
+    "category": "その他",
+    "accent": true,
+    "source": "Vietnam.vn",
+    "time": "8:59",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGlNSFdDczFkdGFtSHRQc2dIRnd0T1pZd0N5UXZCX2dxVlZkaDhZVlZiYWdFaVJjUVVrakFlQURHVHN2V1A1NGo5R2FiUThHRnlXZHQwQ19vNW5ObExpVkJJNXR1SjlPOUxjTWdaRUlrNzFrMkk3ckJGV1I2X2hLQkZVWVM3Vk15azFXZEw1a05lRkU3M3M2WXdLdW4zeGpEclFkVVpCcw?oc=5",
     "image": null
   },
   {
@@ -64,9 +244,9 @@
     "title": "中国・南珠高速鉄道広西区間、駅舎屋根への太陽光発電設備設置進む",
     "category": "国際",
     "accent": false,
-    "source": "UQライフ",
+    "source": "ｄメニューニュース",
     "time": "8:46",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMkJBQk1ZMFVjNWlESkFlR2pYSTJ1Y1lXN3JaTXRBNktad2hTMVBXVHBsRG1EZkZvc01iaHlBbjFvdlBQQXBaUzdrc29iU3VoRDdCbFBFXzJhdEx4UUtiRU85TDk5ckdEWEFPRTlYSDJIVWk0Z2V2MG04N3E5RHpveA?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdlpqc3R5V0dDakpzbDdXNlZhcy0zcWYwc3JIMVVYTzFJcTdpX1JPWFlwV0E4MXBqZi1ZTk1qU0w1aloxRy1FVlFoX1B0NGRVd20wQ3M5VThraEhYb0VrUm9NRm9sQ1JNeURvYS0yMHlRaUtyeS1BYUpXbFFablpBMENjNXVZWGxfbGg00gGQAUFVX3lxTE9Kam41UzhrMVpjMXZUTWdJbkJjSTBPUU1VMUMybGpFeFJEaTEtS1BIcnpPTEdWV0FSdkdzYzBXSGVpcVlMLXFucm9tbWxSOGYtUXNzTkJnc0FKZDRybW5JRXhoRW5fdGx5SG9zTzliQzVXV1RGYjBSZExCbkU1aUMzTVNBb2ZmVjhtLVpWaUhnWA?oc=5",
     "image": null
   },
   {
@@ -77,6 +257,16 @@
     "source": "Vietnam.vn",
     "time": "8:43",
     "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaGQyMC10SEhSSmxCZHZiYXp0Y2NobXdyczZBbEtHQjd4QkZ6YUxOcnBlWUNuZjJDOHp1WEZ0dTFwemwtYlpiR0YxQTJKR2JWOElfZFJqUVpPWm1jR25PVGZyQkJqZVI1bGZHUXZ2RzdfZS0xNHpuQk1lNXJoYWw2Vmp4V3Z6b2JvZGdyZUdWQ2c?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-98c15fd2db6a",
+    "title": "「原発は電力供給・温室効果ガス削減に必要」…国民も認めた",
+    "category": "その他",
+    "accent": false,
+    "source": "매일경제",
+    "time": "8:32",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VMU9KWFVqa3FwM0tmcDFHZHFRYk5GNjVLUU93dC1ycXBEWERtQ1hiTXoxYUc3MHBMdlBvajc3dXpWX3Vkdk5FbnJINXhZZ2kwc2c?oc=5",
     "image": null
   },
   {
@@ -93,7 +283,7 @@
     "id": "auto-61ce13417fbc",
     "title": "東急不動産と、LED光質制御による工場産レタスの増産と脱炭素化に向けた共同研究を開始しました",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "京都大学",
     "time": "8:05",
     "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qR2UwMUI5UjlEcGh3QWlOR2QzNlRhcVJfQlV2WG5pd2t4MG9qTHNkcjEtTkFzc1R2OG4taUhWYmtJNjN2bmJOQ0c4bWdCRUhHVE1DUWR3eXJLdw?oc=5",
@@ -103,200 +293,10 @@
     "id": "auto-69f66d965348",
     "title": "水素の社会実装に向けて都と民間企業等が共同で行う取組を決定しました|12月",
     "category": "技術",
-    "accent": true,
+    "accent": false,
     "source": "都庁総合ホームページ",
     "time": "8:02",
     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mMmRJcFhWbTBvLUhmc3NPb2tPOXpoeXFYLTNoWTFIMDNieHdSMklpZmVBdG5iTlFFdC1fY3Fabi1jcVctd21VekEwSmdCbGVoZWtGM3UtdkFZTHROZ0pmUmk2dWVST216Z1hIMGtLNGQtZkI1?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-1bdce60d3e79",
-    "title": "横浜市立市民病院にて「ガラス型ペロブスカイト太陽電池」を用いた建材一体型太陽光発電（BIPV）内窓で「断熱と発電」の実装検証開始",
-    "category": "その他",
-    "accent": false,
-    "source": "ヨコハマ経済新聞",
-    "time": "8:01",
-    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BX1YwVWU5Tm0yY0ZPVEdIU1Ixbkh1ZmpyY2hnRnhaUGN1dld5WVhhSThVelByZV9Jd0NFc29XLUpCdFdGbEx2cFMwbWNCX05u?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-bd3d76e41adc",
-    "title": "アイ・グリッド・ソリューションズ[603A]：稼働済太陽光発電設備の譲渡を通じた事業展開方針に関するお知らせ 2026年12月17日(適時開示) ：日経会社情報DIGITAL",
-    "category": "その他",
-    "accent": false,
-    "source": "日本経済新聞",
-    "time": "8:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxRS0yNXA0ajVEMFVkZDFCQW5BYXNIdDctWTVldi1iUmlScjlqeVhONnBsbFR5Tnl0XzZPd1UtUlRpeS1SalBJQ3g0WVdsSnVZeVIzZWtqWTU4Q1N5VmxBTXljU2JtTGd1R0E?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-85be805f4114",
-    "title": "浮体式洋上風力の実証実験、北海道・上ノ国に 過酷条件で技術開発",
-    "category": "その他",
-    "accent": true,
-    "source": "日本経済新聞",
-    "time": "7:40",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfRXp2aS1hbm5TN3pVZVdhdEVKZ1ZaaEEzbGFBdEkyOVFzdk1lOXF4WW1hWTAweW05UnJHbmRFWFBXUlhuTFh1YTd6R04tTk04UmNUWElvWnJjVmpGZy1KZEVjeVJIMGRLWkZISw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-c098fd0987de",
-    "title": "アンモニア混焼、核心的な道とは言えぬ 韓国、再エネ推進に転換 気候エネルギー環境相が語る",
-    "category": "技術",
-    "accent": false,
-    "source": "朝日新聞",
-    "time": "7:30",
-    "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43bHoybmFNMmZlYjU5bGlXa2UtdW5hNFBXNFkwRmk5U0NQQXJmM3gzS19OdEFGV1ItR3pzX1JGbng0Q2RyTDZMQXRWdmRaZUJKVnV3dXFZWXhReE1B?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-d4e5be06b40b",
-    "title": "再生可能エネルギーのレノバ、NetSuite導入--グローバルの財務・業務情報を統合",
-    "category": "その他",
-    "accent": false,
-    "source": "Yahoo!ニュース",
-    "time": "7:27",
-    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSHVrSUVXNTEtcHhmN3piVnN1X3JkSFlpdDRBYVdwZzd6MDdCT2locHk1anpBN2FxaW9NSWVBR3BoZDhqLVVrNWpFbklVU21GUDdVVllWMkRLLWExYnBObkIzMWJMQVFRTEJGamU5Wm5yQlFucXZzQkJPcEI1Q1hXTV90Z25sSVlDckhnVkVR?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-fd9a627c0f10",
-    "title": "日本通運、燃料電池大型トラック量産モデルの国内第1号車を導入―航続距離約650km",
-    "category": "技術",
-    "accent": true,
-    "source": "Infoseek",
-    "time": "7:25",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqYnV6dUNSYUs0UDMxclNQdF9ieHVDM2VFazZQZkdvRkh0MzdxbHFtQUlRUUZTa1pZX19Ld0k3dXlFSWN1XzlWVVdUZmthYW85UjdiaWM0dDd4aGlOMDNR0gFkQVVfeXFMUDd4V0x3TkM1U2pPc2xSMHBiaTF4WTBfSkx1SEhleklXaEw1bENhRnhzaDdEZEo2dlFMdXdPYjVhYXFvYXlhQkZTNEJ0UDJZQzc3NnYyZHg1OXQ5VDN6MExKRUdkMA?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-15d15a9e5842",
-    "title": "TAOKE ENERGY、三重県四日市市の2MW系統用蓄電所の系統連系を完了",
-    "category": "その他",
-    "accent": false,
-    "source": "AGARA 紀伊民報",
-    "time": "7:20",
-    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvUWV1VkRENTBjRGpyanc4LVB6bU9CVEUzTFJ6WGt4TmlJZDc0T0thc2tEZzIzS0FtQk9SWTNQa3ctSGlRcmJfSmNwOHlic1E?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-6c48ce6037c6",
-    "title": "徳島での地域共生型営農太陽光発電の取り組みが令和8年度新エネ大賞「新エネルギー財団会長賞」を受賞",
-    "category": "自治体",
-    "accent": false,
-    "source": "時事ドットコム",
-    "time": "7:16",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVFhRM3BKaGNkbko2N3dDd0NCYm9OQ2V3Wmg3NnlGWjl1WlFBUkMtWTQzM2FpZVVSLVc5S2NoSlJFSDVreV9QcHhWM3NlZmdBRmJyQXQ4QXE2Q1ZleVREQ3FRcHFDMmFpMVc0?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-09885b9ad9c1",
-    "title": "地熱資源のポテンシャルを段階別に評価 「地熱開発加速化パッケージ2.0」を策定へ",
-    "category": "技術",
-    "accent": true,
-    "source": "ITmedia スマートジャパン",
-    "time": "7:00",
-    "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/17/news023.html",
-    "image": "https://image.itmedia.co.jp/smartjapan/articles/2612/17/cover_news023.jpg"
-  },
-  {
-    "id": "auto-b9c2b9271693",
-    "title": "那須塩原の太陽光発電所で火災",
-    "category": "その他",
-    "accent": false,
-    "source": "47NEWS",
-    "time": "6:44",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CeW1iejczd2hHLWtIOHFBcGhLakNfUjVyRVR5SkxzUzlLSFpTUjZMT292aFJaSHVGR3pHWFl2dzlyVWQ3VkVfTFdYVQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-a75a7efbe767",
-    "title": "日通、燃料電池大型トラック量産モデルの国内1号車を導入 - LOGI-BIZ online",
-    "category": "技術",
-    "accent": false,
-    "source": "検索: 水素・燃料電池",
-    "time": "6:37",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tVENFS0ljcWtzbGp3cjloanVRZFJ5WVZ1RDlzNkRWdUJlUkdaeFNuOFpvT2NTUHhDelVqTVdjcVM2eVJjaldIRjRJaw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-c413b9ec1c10",
-    "title": "e-dash、大阪府内の中小事業者向け「CO2排出量可視化支援」を推進",
-    "category": "その他",
-    "accent": true,
-    "source": "時事ドットコム",
-    "time": "6:16",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmYVFIQ29xRl9KZFMwTHZ1dGI4ZW9iT0xwSWdHSGFoMFFMVEdYcGRHYUVhVHp5cDI1M0Y0ckdSM1lXNWdzVVR2TDZDaGViMVJqazZTaUlsb1Mtcy1BLXVIVGtqVjFHMHdkRTZV?oc=5",
-    "image": "https://prcdn.freetls.fastly.net/release_image/95916/367/95916-367-9b9a7505eb3d1bf2105caa2b6345b67b-1200x630.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
-  },
-  {
-    "id": "auto-db5034ad4865",
-    "title": "摂氏零度付近で超伝導への転移を観測、3つの研究チームが相次いで報告 Natureに論文掲載",
-    "category": "技術",
-    "accent": false,
-    "source": "はてなブックマーク",
-    "time": "6:07",
-    "source_url": "https://xenospectrum.com/lanthanum-scandium-hydride-superconductivity-onset/",
-    "image": "https://media.xenospectrum.com/high_pressure_hydride_superconductivity_6bc4590890.webp"
-  },
-  {
-    "id": "auto-29f2fcd31e0f",
-    "title": "出光興産とCEJ、出光徳島営農型太陽光発電所で新エネ大賞を受賞",
-    "category": "その他",
-    "accent": false,
-    "source": "Dellows News",
-    "time": "6:07",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50b3FJN0lwdk5oMXpkV2lXU2pMbjdxMmhqV3drUEw0T0JPTzREbWdMV2VPQmJiaU8tdk9RcHJsemYzS3VsQXF3?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-19802a7f8baa",
-    "title": "太陽工業、法面を活用した太陽光発電システムの実証実験に参画",
-    "category": "その他",
-    "accent": true,
-    "source": "日本経済新聞",
-    "time": "6:07",
-    "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rUDYyTG14d205cmh1VlZTQkNLeW9faVlKVjVaZW81LXFCTHdRa3Nhai04cGJ6SmNUb2xQQVZCUXl3M0IxelhYejBBVWRyZzE5MENwRzNKS3dXeFF1dFR4UGpja3hId2RnT243UQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-faa913e9eddb",
-    "title": "再エネの導入拡大に向け、5件の新たなテーマを採択しました",
-    "category": "技術",
-    "accent": false,
-    "source": "ニコニコニュース",
-    "time": "6:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wZ3A4ZGk4RVB0aENGcHdKQVo2R1pTbV9Hb0RzNlU1MlR3azk4czEwdFhTZHpRRGdvX3Y3UHZhRmFId0hWb21MMXNmNU9HX2lFb0xRY05wWHh2bVM4bC1zT0pHcERsTElt?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-d3067571186c",
-    "title": "極寒地対応の水素ドローン工場が操業開始 中国黒竜江省牡丹江市 (2026年12月17日掲載)",
-    "category": "技術",
-    "accent": false,
-    "source": "ライブドアニュース",
-    "time": "5:59",
-    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsNnRlZ0RVaVV2SFJ1UncwQU96Z2wtS2N6Z3dRX19fUldKMXFCVDlxRlRDc0p1RksyZkwwbU1tek9GcTlvbTdqNERDaVJzcTUxMDJoUi1uUVk4dlJzWFE?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-76ea4dfeed59",
-    "title": "EVトラックは買って終わりじゃない？ 同じ200kWhでも電気料金に差がつく理由――ヤマトG「2万3500台計画」が示す充電管理の重要性",
-    "category": "暮らし",
-    "accent": true,
-    "source": "ｄメニューニュース",
-    "time": "5:50",
-    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaGg0d3JvUWliVVpLMXdORzNvMV9EbXNhSXFFWERiQmFMTVZpaHhjRUU5STBXcEI1ZTVrNC0wYWR1dWRTRHA3X3FJanB4bmF3T1hwcnM5R2ZMblFuQ0tHbURkUVZHS0pwNjI4Z1h2c0FjVjVrVkF4Z2pVTDdYLVhUWGpTZFhBMEdWbldyZNIBiAFBVV95cUxQUUtfdkd5cEJfSEQ3M1lGeEJYbmVJY05Oa1hhU25sbVJVRnNHaExUd0Q0anZWeE1FdUQ4WW03T19lVmtTbDJYaGx6VTlMYkN5SzlWTEdjZWVuQkNhdGxDMmJ6Q0V6TUE2NkRlM1Z2OGJTTWJUdEIteFFLMWd4S2xHclJJYkxnOWNn?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-5daebd85e21b",
-    "title": "台湾の洋上風力2案件を選定、大肚1号は最大126万kWに拡張可能 - ashu-chinastatistics.com",
-    "category": "国際",
-    "accent": false,
-    "source": "検索: 洋上風力・太陽光",
-    "time": "5:37",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94eHB5ODRBQUh6S1lCSkZUc096WnhkT3pFS0xYM3hkTi1taU1NVmtoXzhEOTJaSXFUeHNienExV005UFg3U2ZjelNPdHREVzN6U1FxNnRxcUJJT0Vqb2ZFR01tTVh0ZkU5?oc=5",
     "image": null
   }
 ]
