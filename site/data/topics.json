@@ -11,53 +11,97 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-1d3d8b07a50a",
-    "title": "日経BP調査レポート「カーボンネガティブ市場参入戦略」発刊、CO2除去5技術の成熟度と日本企業の活路を示す",
-    "summary": "[株式会社 日経BP] 株式会社日経BP（本社：東京都港区、代表取締役社長CEO：井口哲也）は2026年12月15日、ディープテック投資動向レポート「カーボンネガティブ市場参入戦略 CO2を除去する5つの先端技術と日本企業の活路」を発刊...",
+    "id": "auto-5860544fa2dc",
+    "title": "昨年の生ごみが、今年の音楽フェスの灯りに！UPDATER、京都音楽博覧会2026で「コンポスト発電」を実施",
+    "summary": "[株式会社UPDATER] ライフスタイルから社会のアップデートを目指す株式会社UPDATER（本社：東京都世田谷区、代表取締役：大石英司、以下「UPDATER」）は、脱炭素事業「みんな電力」を通じて、2026年10月10日（土）・11日（日）に京...",
     "category": "企業",
     "source": "PR TIMES",
-    "time": "12/18(金) 6:10",
+    "time": "12/18(金) 8:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000387.000041279.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/41279/387/41279-387-cc656ba275385e4b8f984c511ecb3ba6-1600x900.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000414.000050516.html",
+    "image": null
   },
   "headlines": [
     {
-      "id": "auto-1fbb4b02cf57",
+      "id": "auto-a260e9e59518",
       "rank": 1,
-      "title": "脱炭素は「可視化」から「需要創出」へ Earth hacks、COP31で生活者起点の脱炭素モデルを発信",
-      "category": "国際",
-      "source": "PR TIMES",
-      "time": "12/18(金) 5:40",
-      "tag": "",
+      "title": "「発電と断熱」を両立するペロブスカイト太陽電池採用の内窓 YKK APが実証",
+      "category": "技術",
+      "source": "ITmedia スマートジャパン",
+      "time": "12/18(金) 7:30",
+      "tag": "NEW",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000176.000122970.html"
+      "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/18/news058.html"
     },
     {
-      "id": "auto-3baf6921e57c",
+      "id": "auto-c5049b63892e",
       "rank": 2,
-      "title": "太陽光・蓄電池の見積もりに、売り込みなしの本音で答える。Craft energyが公式YouTubeチャンネルを開設",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/18(金) 5:40",
-      "tag": "",
+      "title": "再エネ100％達成が過去最多の110団体に 再エネ100宣言 RE Actionが年次報告",
+      "category": "技術",
+      "source": "ITmedia スマートジャパン",
+      "time": "12/18(金) 7:00",
+      "tag": "NEW",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000001.000196629.html"
+      "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/18/news016.html"
     },
     {
-      "id": "auto-6df8c8ebf9a5",
+      "id": "auto-f561db1222e2",
       "rank": 3,
-      "title": "【想定年利30％・運用期間 約7ヶ月】系統連系の承諾を受けた接続権を引き継ぎ蓄電所を開発『鹿児島県湧水町 系統用蓄電所開発ファンド』12/16(水)募集開始",
-      "category": "企業",
+      "title": "電気の値段が日々動く中、蓄電所（系統用蓄電池）の「待機」の値段は電気が安い日に安いか 中国は41日のうち37日で当てはまり、東北は逆でした",
+      "category": "自治体",
       "source": "PR TIMES",
-      "time": "12/18(金) 5:40",
+      "time": "12/18(金) 6:40",
       "tag": "",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000091.000170473.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000039.000195288.html"
+    },
+    {
+      "id": "auto-7afb34e19de4",
+      "rank": 4,
+      "title": "JOAホールディング、系統用低圧蓄電池の用地確保で約500件を達成",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/18(金) 6:40",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000026.000080655.html"
+    },
+    {
+      "id": "auto-697de44465d9",
+      "rank": 5,
+      "title": "国交省、モビリティ新技術の分野横断会合を初開催 EV給電や防曇技術の転用探る",
+      "category": "その他",
+      "source": "BigGo ファイナンス",
+      "time": "12/17(木) 23:55",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pdzRiRGFsRTRSRzlQeW14dEVwLXJwZjZhVXVLUWdvZXJwN09wXy1VRmFVM2lRMF9jOUdFXzQwZzRPcV9tQnpWaDhGWUNkVEVKaGFhN0dhWm5HdVhST05Za0R1bWVTV1plemJrZE9uUW1YOTZC?oc=5"
+    },
+    {
+      "id": "auto-243ea7b80138",
+      "rank": 6,
+      "title": "唐津市沖の洋上風力、国が「有望区域」への格上げを3年連続で留保 | 行政・社会 | 佐賀県のニュース",
+      "category": "その他",
+      "source": "佐賀新聞",
+      "time": "12/17(木) 23:45",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5reGJ2d2NWeTI1M3BuZDVVQnZXblhnQXBKVWJjOWkzWmtwQkdVS1VPUTB0WnFlOUczbjZXQWk4UFp5SG9EZFQyWUdvR2txTFNLdG5wV0J3?oc=5"
+    },
+    {
+      "id": "auto-f41f0f0d3d96",
+      "rank": 7,
+      "title": "日通、燃料電池大型トラックの量産1号車導入",
+      "category": "技術",
+      "source": "LOGISTICS TODAY",
+      "time": "12/17(木) 22:13",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jYzF1YVU1ckdEaEVZQl94ZXlGZG9GdE5HcWVWWUFFcHlWajN0eDEzYXhzV2phcjNOTVJrZkhsTWFzNlZPUUwyVWJn?oc=5"
     },
     {
       "id": "auto-fd2aad94d292",
-      "rank": 4,
+      "rank": 8,
       "title": "NXHD FCV大型トラック量産モデル国内第1号車導入 | ロジスティクス | ニュース",
       "category": "技術",
       "source": "Daily Cargo電子版",
@@ -65,50 +109,6 @@
       "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14ZGMtZ1B5R09Rb0JuZEhyUnBya0FjTVNHZG5yNGFGWElQWWxQVlVqTGROTWdDTVl2OEhia1F4SHJXS1c4YVpXbUh3dVRlRWRrS0xPaGU2bERGajRaNkNldDYyd2xRQzVhT3c?oc=5"
-    },
-    {
-      "id": "auto-46c24f1b6272",
-      "rank": 5,
-      "title": "クリーンプラネット、開発拠点を３．３倍に拡張／量子水素エネ量産へ –",
-      "category": "技術",
-      "source": "電気新聞ウェブサイト",
-      "time": "12/17(木) 21:02",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3SUdCVVdycy1XdU5DTzhXRmg3dlo0WmVsSXNBdzdWbmoza3o2c2N3TVRUR19ScUUtVmZfY3p6NWdITDgtRUVhcFFPMDNCMGc4NjZBMnBsTQ?oc=5"
-    },
-    {
-      "id": "auto-cbdb8a80b200",
-      "rank": 6,
-      "title": "市場失速でも浮体式洋上風力に突き進む戸田建設､建設好況の先に見据える｢売り上げ約1000億円｣の新たな収益柱",
-      "category": "その他",
-      "source": "東洋経済オンライン",
-      "time": "12/17(木) 21:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwN2pZeG5YRjFMbGNULXByOHA0MkdGaW5nOU9wcTBudlJ0OHotRTBqU2REdGt5OXZBME1Rc1oxTnQ1TVRSa0dJT2VWNFM2aUdBdnlZWldNRVgwX0xmV0dB?oc=5"
-    },
-    {
-      "id": "auto-52d76be385de",
-      "rank": 7,
-      "title": "脱炭素 食べて応援 トヨタ東日本岩手工場・金ケ崎 園児らに環境配慮米提供",
-      "category": "企業",
-      "source": "au Webポータル",
-      "time": "12/17(木) 20:45",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rU1pFVGlWNkhhcW5uTFlZcjdiOTVheHZ4STRCMEFRM01JbFFveGJEQVhETUQzMHZmMnl4U1VLZGNKcHRNTk92LWx3cTh3TFV3SzRVaUllYy1pSmFraDhrRHphV1lVQm1JZElHeEdR?oc=5"
-    },
-    {
-      "id": "auto-d0b4508653a3",
-      "rank": 8,
-      "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催",
-      "category": "その他",
-      "source": "ニコニコニュース",
-      "time": "12/17(木) 20:00",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrTnMwTGNsZzBBWnBHekE3Ylo3ZnphLTU1TG0zTDF5OERoWmJ1SFh0MXltS3pFUHk1NWlpcVd1X1NOV2VWQjl3blE4em9pZXZRWGRiYTdDSjVORFJCOFNLOEZsLUVxcm9BYmVNOTk1SmhlUVpPc0E?oc=5"
     }
   ]
 }
