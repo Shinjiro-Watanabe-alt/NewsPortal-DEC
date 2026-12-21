@@ -1,23 +1,33 @@
 [
   {
-    "id": "auto-daeced286935",
-    "title": "国産の系統用蓄電池メーカーは何で戦うのか――パワーエックスの上場を読み解くウェビナーを開催",
+    "id": "auto-d0b4508653a3",
+    "title": "系統用蓄電池の恒久接続ルールはどうなるのか――計画値制御とリアルタイム制御の二つの候補を読み解くウェビナーを開催",
     "category": "企業",
     "accent": false,
     "source": "PR TIMES",
-    "time": "18:00",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000316.000181124.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/181124/316/181124-316-2b96db5184f86120b41c5fff55d53bc2-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "time": "21:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000312.000181124.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/181124/312/181124-312-5975482ef449c95f178c18645afee1bd-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
-    "id": "auto-921d9334de75",
-    "title": "カゴメ、Juice Products New Zealand、住商フーズがニュージーランド産にんじんの温室効果ガス(GHG)排出量削減に向けた基本合意を締結",
+    "id": "auto-0278b6ea10fb",
+    "title": "系統用高圧蓄電所「fantasista nagahama PSS（長浜蓄電所）」への蓄電池搬入を実施",
     "category": "企業",
     "accent": true,
     "source": "PR TIMES",
+    "time": "17:40",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000072.000093934.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/93934/72/93934-72-eb16cf2dee7c42740994884cc7eb92ee-1310x796.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-9ac2c654e326",
+    "title": "ヤマト モビリティ&Mfg.（株）と フォーアールエナジー（株）「日産リーフ」の再生バッテリーを使ったEVコンバージョンの共同開発に合意",
+    "category": "企業",
+    "accent": false,
+    "source": "PR TIMES",
     "time": "17:15",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000481.000099065.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/99065/481/99065-481-b7df7c363d04803283a81482ffa3d2a0-752x280.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000032.000130581.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/130581/32/130581-32-e9b9d93690a12d4192f6f12aaac18ae0-800x530.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
     "id": "auto-acfd0107e877",
@@ -33,31 +43,71 @@
     "id": "auto-3c71ddb073f7",
     "title": "【Raptor】系統用蓄電池の製品仕様書を追記、施工手順書とあわせて共有",
     "category": "企業",
-    "accent": false,
+    "accent": true,
     "source": "PR TIMES",
     "time": "16:40",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000350.000096742.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/96742/350/96742-350-a68c3e3c5edc416a374509b3c7c0a757-1672x941.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
+    "id": "auto-6fbe96ae427f",
+    "title": "【系統用蓄電池の接続試験】制御システムとの接続を工場・現地で検証",
+    "category": "企業",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "16:40",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000348.000096742.html",
+    "image": null
+  },
+  {
     "id": "auto-7fb748517e9d",
     "title": "マイクロ波で太陽光パネルをリサイクル MWCCとタケエイが実証",
     "category": "技術",
-    "accent": true,
+    "accent": false,
     "source": "ITmedia スマートジャパン",
     "time": "14:00",
     "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/21/news066.html",
     "image": "https://image.itmedia.co.jp/smartjapan/articles/2612/21/cover_news066.jpg"
   },
   {
-    "id": "auto-e33bf966e5b1",
-    "title": "洋上風力導入へ重点地域 政府、パワーGX戦略",
+    "id": "auto-acfd5faf8047",
+    "title": "秋田県とフェイガー（東京）が協定締結 農業分野での脱炭素推進へ",
+    "category": "その他",
+    "accent": true,
+    "source": "秋田魁新報電子版",
+    "time": "12:05",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01ZWJEYmxhb2x4dWp0cEVUMHZCZ1VYS045SXZQMVVZdFFHTF8zX1JaamhqV1RZZDZ3VWlmMzhMNkxHYTE4UzI2R3hKUVdoUlZJRkR6RkFpY2FZOW1FN1RQTnZn?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-ce984ce14430",
+    "title": "秋田県とフェイガー、脱炭素農業の推進に向けた連携協定を締結",
+    "category": "その他",
+    "accent": false,
+    "source": "ニコニコニュース",
+    "time": "11:15",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qempneXZHRlRPNkVKa3hZcGRhRkhYZGloRTREOHN1NWZJUU9ON0s2T0djS2RjSEhkYnpqeVdFT2JkTG5DMS1FMTcyZ3htQnpHZkJ1OE5qU1lpWWE4ODZVd0dvdGp6WnlO?oc=5",
+    "image": "https://prcdn.freetls.fastly.net/release_image/114514/110/114514-110-54bb12a9d91919a77896cd817120f6ba-1385x1039.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-9b9d2ccc43ae",
+    "title": "次世代太陽電池を5年集中導入へ、政府がパワーGX戦略 洋上風力に重点地域",
     "category": "自治体",
     "accent": false,
-    "source": "北海道新聞デジタル",
-    "time": "9:01",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnemcxNnM1a3Y5WDR5TVpOcEhNTkJDZlo1NVJYRnAtUzVtNVhoMkNRX2lSZGw5X3prTEJGS0N4emlzV2VmZEpsazZJbDl3NUEwYTl3Z09BSnQ4UQ?oc=5",
+    "source": "BigGo ファイナンス",
+    "time": "11:05",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZcjRkYjFCR2IyRkFPeWxFX190ZnhGNmxwczk4aS1pT1FwVEZieEJPYjM1eUh1WDE0dUZQQnRfNnM5ZXNwY3NiMFJlZHlhenRySlB5Nk5QZmdCQzdFTnNVM3ExTG5yYzJWclF2UE9zcVd1c2s1?oc=5",
     "image": null
+  },
+  {
+    "id": "auto-daeced286935",
+    "title": "国産の系統用蓄電池メーカーは何で戦うのか――パワーエックスの上場を読み解くウェビナーを開催",
+    "category": "その他",
+    "accent": true,
+    "source": "Infoseek",
+    "time": "9:00",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yNFFxSkd4T0RvYkJNZGNCcGhtY1dzS1RfeUs5WW1DR3FEUzZyUmFDOWpmVGx0SFYwWm05WUZiZkdnczA1bE9xVkdYNTB5eE5fTUhyREh0UU1VMjE1QTRnZFhGeUtmaEJpbFpBVjdSdWgtQQ?oc=5",
+    "image": "https://prcdn.freetls.fastly.net/release_image/181124/316/181124-316-2b96db5184f86120b41c5fff55d53bc2-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
     "id": "auto-b76b1af92a0f",
@@ -70,20 +120,20 @@
     "image": null
   },
   {
-    "id": "auto-8731076bb879",
-    "title": "洋上風力導入へ重点地域",
+    "id": "auto-28211bcdcdc1",
+    "title": "『脱炭素現実主義』 （有馬純著・電気書院） 地中海に臨むトルコの観光都市・アンタルヤで開催されたCOP31の会場前 （ロイター）",
     "category": "自治体",
-    "accent": true,
-    "source": "中国新聞デジタル",
-    "time": "8:52",
-    "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QZmFjamkxMWk0UkNFLURZSkdOVXVHNzJJUWFNQk9hcDk2STNvZUV5QWFvWXcwVF90UW9kX1FzU0kwM3J5dGd1a2dkeDZQX1JaWXc0N0prc3UyZw?oc=5",
+    "accent": false,
+    "source": "産経ニュース",
+    "time": "9:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeUhVSG1WY1dIcExhcVo4ZnQzN25venlLSTZvRC05QkQ0UklIWFhHVzJxenJKbENSVFJCZTlON3NDSnQ4dXZqUmJyOWZqdnlvb3VVNi11YnlqSFlENTk0ZjNyVEQ3UlZkR2NDaGlHbFR5TWJia012ODFDUEQ5VmVsVmszOEQ3YmVOM0JCWlhablpPcHZfUFdXMVVxODVNTjdyRkE?oc=5",
     "image": null
   },
   {
     "id": "auto-093f7ffc742a",
     "title": "No.20 洋上風力発電のこれから 市場の変化と愛媛県の戦略",
     "category": "企業",
-    "accent": false,
+    "accent": true,
     "source": "選挙ドットコム",
     "time": "8:40",
     "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xZkJuTWZDSDM0cjFLd3h4aWxCSUsxSHRKOG9GTDNlZkhIaDJYZFIzdWs5UGxacDE5ZDVDRnZVZzVYXzd6VGpweUlQZl9fcm1pUm5YbkYtM1l1UlJEajVn?oc=5",
@@ -103,30 +153,10 @@
     "id": "auto-bd3ef77e5050",
     "title": "Earth hacks、富士見高校で脱炭素の探究授業を全3回実施",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "Dellows News",
     "time": "8:24",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0SWFUeXhmZFdUNm1qaXJueDh0SVhiQ0hydkdtcGpaN1BuN3E4UkhmVzc3c0lWeTZkendYaXpOaWNSZkxtWXkw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-67861a98cb96",
-    "title": "KCA、本社の太陽光発電設備容量を338.6kWに増強",
-    "category": "その他",
-    "accent": false,
-    "source": "디지털투데이",
-    "time": "8:21",
-    "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZWdWYnBzeXNFZF9RU1NWNi1wcm9PWXp3TWRmcG1ISzZOZGw0VVpLVHVuTkRsQTBQZFJaUVZWUkN0VGEyYXlOeHhyYU9TVFVCVHpGV2JuMW1hTlRzZlpzcHlxUDdMbVpibmlFMmk5T2otRVl6dDFHVlJtUGxUNUU3RVVBQ1NObXFyQVl3b2dxWEMtMlBLV0xjalF5MUhEM01rX045dlpMWnA3aWtuQXJVU3pGbjNzYVgzX1k1dU1Ocw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-00f1b8870d21",
-    "title": "MIRAI Ｘ holdings、中部電力管内の太陽光発電案件で準備段階の進捗を発表",
-    "category": "その他",
-    "accent": false,
-    "source": "Dellows News",
-    "time": "8:21",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE14MVFzOUFGYjhvbnEzLVBHUzBTbHNOUkdPbUQ5dHhJQkVkTWR6VnNoRGEyUklsemdrbm5aR3JDVUxCaE5MY1lF?oc=5",
     "image": null
   },
   {
@@ -137,16 +167,6 @@
     "source": "Dellows News",
     "time": "8:20",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56aFN5V2VXb1loVVFQbEpsSWxzbFJIZnJ2elh4bkRrSWkxV0xtekEzS3Nab1ZmeTJrQnQ4UGtleGNNWXVRNUxF?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-e4d29b126753",
-    "title": "Earth hacks、富士見高校と「人の行動を変える仕組み」をテーマにした探究学習を実施！生徒の約6割が脱炭素を「自分ごと化」、日常生活での実践にも変化",
-    "category": "その他",
-    "accent": false,
-    "source": "オリコンニュース",
-    "time": "8:16",
-    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUcjFwenpvUkNheWpFajZBeFRCaUhKRHJSdW9ZWHNPdVBpcXFtZ1I4YUFzX0c0Ql9uWndKUGpuWkxqdnp1Q1A1SWJVcWNkTktYRk1ZSXRwaTY?oc=5",
     "image": null
   },
   {
@@ -163,7 +183,7 @@
     "id": "auto-d1df2bfd3cb1",
     "title": "大阪ガス、脱炭素移行ローンで250億円調達 りそな銀や第一生命から",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "日本経済新聞",
     "time": "8:04",
     "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWDFOMU5NUHRXSjVmdG1DUExJU3BfNmI3Z3BycnNqSERpcndBWGZwX08tMEtNdVlLOHRLS05MelBWaWRfelFES2l1OTdMaGZLR2RsRDZlQTJDeXd1dy1QcjczeWJWZmVkOXZJNw?oc=5",
@@ -173,60 +193,10 @@
     "id": "auto-8314943cd2b3",
     "title": "Shizen Connect、BIPROGYの系統用蓄電池領域のシステム基盤に採用され、共同で運用支援サービスを提供",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Infoseek",
     "time": "7:45",
     "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfcXZNUHdZZks2QzZmaVl0TmRBdXNKSFpodnAyZmx4dnFxVXFiVGlyZVQ3bktIdGVMYjdkSl9JWjgxeE9vS1hwUEVGS1IteVZRa0dKUFRnbkNydHVLeHZnQ1NIdTNDU0lESkFSaFN6a1BqQQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-86149bf6391d",
-    "title": "enechainとShizen Connect、系統用蓄電池領域で共同の運用支援ソリューションを提供",
-    "category": "その他",
-    "accent": false,
-    "source": "Infoseek",
-    "time": "7:45",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lN2JhSjBNREFXRVZmbXFnbHh2V1hUc09IQzdKMGk3eVZabjZTOGxTbFJnWFkwdlMxaXdsMnJSYkkxU1FJVGVndUpEMll1SXVwZl8zbloyWE9ISkI2TnJnZjk0YklGMDB0OUNLMW93czVVQQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-4aab1505746d",
-    "title": "エンバイオ・ホールディングス[6092]：ロジスクエア厚木南の屋根上太陽光発電所設備完成に関するお知らせ 2026年12月21日(適時開示) ：日経会社情報DIGITAL",
-    "category": "その他",
-    "accent": true,
-    "source": "日本経済新聞",
-    "time": "7:30",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wWjcyS09PTkYzYjhiRnVTVDRDYW02RWUzS3ByMkpMM0hrU2ltdmRMbGhRbUhiSTUwV0NVN2xpN3NYci1ubHh3bGhtZWY4cUgxdzBLVjVkSl9iRTJhYmpKblpFWUQyRmNpbXc?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-15bf66b3d1ff",
-    "title": "【速報】パワーGX戦略、洋上風力発電の導入加速",
-    "category": "その他",
-    "accent": false,
-    "source": "47NEWS",
-    "time": "7:29",
-    "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSQ2NyNVgyZEdDeHRDOVJmbGpGclE3Z2FaWEpkRFNrdHVvY3l2bm9fc0JFcU8zNl9jVVZQcVpJQjkyYkktR3QtQ2Qwaw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-d77e5f4ba14c",
-    "title": "パワーＧＸ戦略、洋上風力発電の導入加速",
-    "category": "その他",
-    "accent": false,
-    "source": "徳島新聞デジタル",
-    "time": "7:29",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIamNWNlFFNEEtN0RzOWhkXzBqZ0U2Tm9zSmhGME9rbXdBSW5RQ2dNZHBiMDM4bFp3dE03YktZWFpUdFBQeldWQWJQWVlndUdCbkdSMDVB?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-a695d506c4de",
-    "title": "パワーGX戦略、洋上風力発電の導入加速",
-    "category": "その他",
-    "accent": true,
-    "source": "UQライフ",
-    "time": "7:29",
-    "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZW9SRVhDd3V3TEZtS2s2QXdjT1RLdHU5bXVLaEp0RWI4RUhXZkFqYkhkSVdfM2VvRWM4bXdlN2JKRUdyZjAyX1l2M2lfQjFTNDBIWWJ0S0dYMFNsZEpzMGhhM0dhOFNRTUFUUTVpUjZxSzhQaVFzQVlHRGMwY1ZnTQ?oc=5",
     "image": null
   },
   {
@@ -270,33 +240,63 @@
     "image": null
   },
   {
-    "id": "auto-926f4d76d1ea",
-    "title": "経産省、国交省／洋上風力発電の有望、準備区域を新たに指定／千葉県旭市沖など",
-    "category": "その他",
+    "id": "auto-0f64623de57b",
+    "title": "水素エネルギー用撹拌機市場分析レポート：2026年81百万米ドル規模、成長率6.3%推移｜QYResearch",
+    "category": "技術",
     "accent": false,
-    "source": "日刊建設工業新聞",
-    "time": "6:47",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QcnVvRXpvMmxZRW54M0w4MXdKR0x6emc3ajdjdnFFLTBEZ3VkMFN3RTlnT0VfQ3RjdG45dnN6ZEYwcXhxRzA0?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-2abe72be4c7d",
-    "title": "戸田建設／英スコットランド浮体式洋上風力に出資／開発・運営の知見深化へ",
-    "category": "その他",
-    "accent": true,
-    "source": "日刊建設工業新聞",
-    "time": "6:47",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1Z21nT0lZZFRsd1VwZ3JrazdXbjl1ZlJXZFRwWldDT3UyWjJNNldHZzd3am9WVGpCUHMtZWlPaXZEWHl2VFRv?oc=5",
+    "source": "note",
+    "time": "6:50",
+    "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwdk5ybUtkVEFXdzhyczd2TTZCb2ZqS3pTcUlDMWhwOVdMZGNGV2lVU2VKZlJINHRTdTZMS0F5eEdVdkhaX2ZjRm03ZndGTHZ2a1djUzQ2Yw?oc=5",
     "image": null
   },
   {
     "id": "auto-fd63f9784190",
     "title": "ミライト・ワン／夜間工事をクリーンで静かに／水素燃料電池の導入効果を実証",
     "category": "技術",
-    "accent": false,
+    "accent": true,
     "source": "日刊建設工業新聞",
     "time": "6:47",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QeTlpaWFmSU1BYWxMbVlaM25zRkRyel9tRlZPYUJWTjZHUzZsOW5ZTnZPWktrdUtzMDhGcEZQMXhOWktUS0g0?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-a43811df250d",
+    "title": "Shizen Connectと系統用蓄電池の収益最大化を支援するサービス提供に向けた協業を推進",
+    "category": "その他",
+    "accent": false,
+    "source": "ライブドアニュース",
+    "time": "6:45",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XTFppdlFTT1h6MjdkYVBDSmFPTUF6azFtWTFGNHI5Y0YzWHQxUlZPdVExb1NQdTZxUGZjd0lfZ19sbnJZNTRHV2RNNTV6ZlJ3LV84Z2hmSHJ0b0UxY3FxWTI3bw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-fd01c7b65be5",
+    "title": "グリーン水素市場―2026年～2032年の世界市場予測",
+    "category": "技術",
+    "accent": false,
+    "source": "アットプレス",
+    "time": "6:43",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sVFdjUkw1YWV4VTh3N1hWdHdNcmtLeVh0aGNpbEpuYUpscHR3aU5la0RmaTFXcUhwQUJTc0ktOVVSdDRPNE1BbzNfQy1VRzQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-a6d0b5b46ddf",
+    "title": "ひかり味噌「太陽光発電設備」の竣工式を開催、物流拠点の屋根にパネル約1,050枚",
+    "category": "その他",
+    "accent": true,
+    "source": "ニコニコニュース",
+    "time": "6:33",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DWC1JQmU0RjJWNnNmdklJZC1KQWprUjFSTDBXSXhuVVRQQUFobFd5OHVxaUtMd2hvN3BQOVVnRjh1b0NvQ1Bwd2pXc0h1ek1lZVFSZA?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-86149bf6391d",
+    "title": "enechainとShizen Connect、系統用蓄電池領域で共同の運用支援ソリューションを提供",
+    "category": "その他",
+    "accent": false,
+    "source": "Infoseek",
+    "time": "6:10",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yZlJ4STJMZ3UtRklPamZPaXpHMWk1Mk1USU9fRk5NVm03ekhQbV9TODlSeHE0Z09TTlhIZ1RzVVFNX1pwMGhWaTdtZjI5RWg2N05nTDZCQ015bnhvTGNabkJOaHdqbEFJaGtkODdEV1QyQQ?oc=5",
     "image": null
   }
 ]
