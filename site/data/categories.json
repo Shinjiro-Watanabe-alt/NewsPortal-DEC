@@ -3,7 +3,7 @@
     "slug": "national",
     "icon": "account_balance",
     "label": "国",
-    "count": 18
+    "count": 16
   },
   {
     "slug": "preceding_region",
@@ -15,36 +15,36 @@
     "slug": "municipal",
     "icon": "location_city",
     "label": "自治体",
-    "count": 67
+    "count": 65
   },
   {
     "slug": "business",
     "icon": "business",
     "label": "企業",
-    "count": 50
+    "count": 49
   },
   {
     "slug": "tech",
     "icon": "science",
     "label": "技術",
-    "count": 216
+    "count": 211
   },
   {
     "slug": "life",
     "icon": "home",
     "label": "暮らし",
-    "count": 20
+    "count": 22
   },
   {
     "slug": "intl",
     "icon": "public",
     "label": "国際",
-    "count": 108
+    "count": 114
   },
   {
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 457
+    "count": 459
   }
 ]
