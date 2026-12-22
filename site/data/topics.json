@@ -11,31 +11,42 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-6cbd8d105af0",
-    "title": "『地熱発電』関連企業データベースを正式提供開始 地熱井の掘削から発電設備の納入・保守まで国内企業の実績を調査 - 株式会社Lister",
-    "summary": "[株式会社Lister] 製造業領域に特化した産業データベースの開発・提供を行う株式会社Lister(https://lister.jp/)（本社：東京都港区、代表取締役：永良慶太）は「地熱発電 関連企業データベース(https://lister.jp/geothermal-de…",
-    "category": "企業",
+    "id": "auto-a8ac7819cff6",
+    "title": "大型商業施設での実装は国内初 次世代太陽電池「ペロブスカイト」の運用を開始",
+    "summary": "[イオン株式会社] イオンは、脱炭素社会の実現と持続可能な地域社会の形成に向け、薄型・軽量で柔軟性のある次世代太陽電池「ペロブスカイト太陽電池」を、「香椎いーなテラス」（福岡県福岡市東区、イオンモール香椎浜敷地内）に...",
+    "category": "自治体",
     "source": "PR TIMES",
-    "time": "12/22(火) 10:40",
+    "time": "12/22(火) 14:45",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000087.000085091.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/85091/87/85091-87-35d4566dadda332fb09a7364664a62d0-1200x630.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000006260.000007505.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/7505/6260/7505-6260-00a70af6ce817a0d63226e253627db17-3900x2925.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-3af4a6c11bd5",
+      "id": "auto-f466dd8ae0ea",
       "rank": 1,
-      "title": "需給調整市場の8か月、一次調整力（オフライン枠）の全国約定単価が77%低下―系統用蓄電池のファイナンスを巡る課題を提起",
-      "category": "企業",
+      "title": "Earth hacks、京都・北野天満宮の脱炭素学習プログラムにデカボスコアを提供",
+      "category": "自治体",
       "source": "PR TIMES",
-      "time": "12/22(火) 10:30",
+      "time": "12/22(火) 13:00",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000012.000193143.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000178.000122970.html"
+    },
+    {
+      "id": "auto-32a692fcdc40",
+      "rank": 2,
+      "title": "【2027年以降の開示に間に合う？】算定専用ツール導入後も、約6割が業務の「2割以上」を準備作業に費やす――現場のリアルとは",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/22(火) 13:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000361.000004500.html"
     },
     {
       "id": "auto-dfa3183bbeae",
-      "rank": 2,
+      "rank": 3,
       "title": "太陽光パネルを法面ブロックと一体化 パシフィックコンサルタンツが実証実験",
       "category": "技術",
       "source": "ITmedia スマートジャパン",
@@ -45,70 +56,59 @@
       "source_url": "https://www.itmedia.co.jp/smartjapan/articles/2612/22/news048.html"
     },
     {
+      "id": "auto-d2aed6b1be4f",
+      "rank": 4,
+      "title": "SEG Solar、テキサス州にAIを活用した完全自動化型の4GW太陽光発電モジュール工場を建設へ",
+      "category": "その他",
+      "source": "ACROFAN Japan",
+      "time": "12/22(火) 6:02",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yLWZ0c3ZUTWVnMEJjQ0FaZVFnNVJRdjVFcHpLRy1lckhCWENBTWJPU3lBYmtYWVVOR1pIWjlOMzRLZko2ZjFtbXl3WDBuM3Fuc1FNMjdYSUtfRkU?oc=5"
+    },
+    {
+      "id": "auto-7c5c100267de",
+      "rank": 5,
+      "title": "洋上風力の競争力強化/国内供給網を強靱化/国交、経産省",
+      "category": "その他",
+      "source": "ニッキンONLINE",
+      "time": "12/22(火) 6:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCU19jQkNyaFZiUlo1UnMxWEtPZ1ozMnpLWEdLN0dMZVU2Mk9UX2tMOVE1bERaQWtTek9GeWlsNUZ5M0Y5bE51eUkwQldYMmotM1JINlBB?oc=5"
+    },
+    {
+      "id": "auto-c2ef4bda6034",
+      "rank": 6,
+      "title": "3年連続で黒字だった我が家の電力収支が赤字転落へ、記録的な長雨で考えた太陽光発電の「見えないコスト」 【小さなレンズ、大きな世界】年間の発電量が消費量を上回った年も、使う電気の4割以上は買っていた(1/6)",
+      "category": "国際",
+      "source": "JBpress",
+      "time": "12/22(火) 6:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvSnc3TWZmWjM3N2hnR0sydjNQX1FlaFRnc3dsTXpRR1dsTm85TFlVR2ZFVXN5TTZtalZRRzcyeEo0ZV9ySVBrTWFJRjVGZ3g1di0yY1Bn?oc=5"
+    },
+    {
       "id": "auto-6bcf2bc45264",
-      "rank": 3,
+      "rank": 7,
       "title": "意匠・構造・設備の「三位一体」で挑む、脱炭素と五感の心地よさ『環境親和建築ガイドブック』を発刊",
       "category": "その他",
-      "source": "Excite エキサイト",
-      "time": "12/22(火) 2:45",
-      "tag": "NEW",
+      "source": "ニコニコニュース",
+      "time": "12/22(火) 5:45",
+      "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iYm5sQ25uSkhaX2VDbUtfUWpsS2dvNVhKS3A2WDhyel82ZGVVajhIcmJJT0lYcXhGTnZHVTkzNUlZUTZlVUljaWZYQ09VWG9UdjFua1l0dnltbUUzTE9sTHBNeG5seDFVeTE5eFBDSXByVk05?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1TV9Rc3ZwSU9adGxYejROdGZSSEFwVV9sb0hma1VNTVdOYmIydlhDamVEejlVUERTckNwVjNVbzk4LXg3dDlyOUhWNWoxOGZtZW5nLXZlbThHWlpIS1AzcjhsNzlweWpO?oc=5"
     },
     {
-      "id": "auto-9efdb9c462be",
-      "rank": 4,
-      "title": "ＹＫＫＡＰ／建材一体型太陽光発電を実証／千葉県庁と那覇空港で",
-      "category": "その他",
-      "source": "日刊建設工業新聞",
-      "time": "12/22(火) 2:39",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3emhTWGg1c3pnS3BTUUFfZVk1Mmk4ZDNpYkhhbUZUZVMtNWRwVUxEU0xLb0Q1dDhwRFFGMi1TYjJuUDAwbl84?oc=5"
-    },
-    {
-      "id": "auto-b3eec7e935a7",
-      "rank": 5,
-      "title": "経産省、国交省／基地港湾、Ｏ＆Ｍ港の整備促進／洋上風力課題対応",
-      "category": "自治体",
-      "source": "日刊建設工業新聞",
-      "time": "12/22(火) 2:39",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ab1FCTEpWQjRwclJLODF2Z0VQd2xrOXgtWERCamM2b2o1d00xS2FWSGFhSVRQVm9WUWpMZkp4b21WckF4bG0w?oc=5"
-    },
-    {
-      "id": "auto-1331785a465a",
-      "rank": 6,
-      "title": "大林組／グリーン水素の供給網を実証／ＮＺで製造しシンガポールで活用へ",
-      "category": "技術",
-      "source": "日刊建設工業新聞",
-      "time": "12/22(火) 2:39",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ZcGdVRXhCSExvZnU1YlRITzZya3dSbkpYYTk3akZ0eUlXOWJ2TWR4MlFZLWRsR2dtczlwa3JFR2hBcEFmOFln?oc=5"
-    },
-    {
-      "id": "auto-7e578d154e4d",
-      "rank": 7,
-      "title": "【シンガポール】大林組、ＮＺ製グリーン水素を建設現場で利用（NNA）",
-      "category": "技術",
-      "source": "Yahoo!ニュース",
-      "time": "12/22(火) 2:30",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE55YnE2NHE2QjRUa3JfdE1KcVdTU3pPcS1xNlo1anUwN3JVSkRYOEljUEZoU1lDcm5JN2gtWlBGY3dYSkx5T25qZTBvbFR3OXpScVVXcnNzZndoS0xlbmVSYWZNbGJUNWdtdTJWYS1MV2htR19oTVpHV3FYbzFvQWs?oc=5"
-    },
-    {
-      "id": "auto-452ae5691392",
+      "id": "auto-0394358e3695",
       "rank": 8,
-      "title": "洋上風力導入加速へ「重点地域」秋田県も想定 政府のパワーＧＸ戦略",
-      "category": "自治体",
-      "source": "47NEWS",
-      "time": "12/22(火) 2:16",
+      "title": "令和8年度第4回東京都グリーン水素トライアル取引（京浜島グリーン水素）の結果について",
+      "category": "技術",
+      "source": "日本取引所グループ",
+      "time": "12/22(火) 5:40",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0UFBoSG1CaGYwVVl6bWVUa2NBaHpnVkg5ZXVhcFBPeUtDVW1CcEM3QUFSRlgtSHhHLV9YT1FEa2dldVY2aUtaVlEzWQ?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wQzFjSFBjdVVEQ1Izb0ZJSzRzSWlxMDRWNzdCN0NPcVZoZzFrdkdzMlZ2MW5NbFZDeUR5T2xUa1NDWS1TRzcwcHdxRnU3TUt3cElZaHY3TWRTNXQ5?oc=5"
     }
   ]
 }
