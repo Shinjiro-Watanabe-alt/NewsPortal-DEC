@@ -15,13 +15,13 @@
     "slug": "municipal",
     "icon": "location_city",
     "label": "自治体",
-    "count": 83
+    "count": 84
   },
   {
     "slug": "business",
     "icon": "business",
     "label": "企業",
-    "count": 58
+    "count": 59
   },
   {
     "slug": "tech",
@@ -39,7 +39,7 @@
     "slug": "intl",
     "icon": "public",
     "label": "国際",
-    "count": 97
+    "count": 95
   },
   {
     "slug": "other",
