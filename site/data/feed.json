@@ -1,33 +1,63 @@
 [
   {
+    "id": "auto-a8ac7819cff6",
+    "title": "大型商業施設での実装は国内初 次世代太陽電池「ペロブスカイト」の運用を開始",
+    "category": "自治体",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "9:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000006260.000007505.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/7505/6260/7505-6260-00a70af6ce817a0d63226e253627db17-3900x2925.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
     "id": "auto-e4d29b126753",
     "title": "Earth hacks、富士見高校と「人の行動を変える仕組み」をテーマにした探究学習を実施！生徒の約6割が脱炭素を「自分ごと化」、日常生活での実践にも変化",
     "category": "暮らし",
-    "accent": false,
+    "accent": true,
     "source": "PR TIMES",
     "time": "5:40",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000177.000122970.html",
     "image": null
   },
   {
-    "id": "auto-ed7904d27696",
-    "title": "水島クラスターにおけるCO2液化・一時貯蔵設備設計業務の受注について",
-    "category": "企業",
-    "accent": true,
-    "source": "PR TIMES",
-    "time": "4:40",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000029.000175920.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/175920/29/175920-29-a54265731231cbca88811aeb4443de0d-851x401.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "id": "auto-8426d3892421",
+    "title": "日本のグリーンデータセンター市場 ― 再生可能エネルギー、AI対応液冷システム、脱炭素型デジタルインフラが生み出す成長機会",
+    "category": "その他",
+    "accent": false,
+    "source": "ZDNET Japan",
+    "time": "0:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OdnRZdDdIOFpYdUdpT2pEU0Ntd25rbnEzYnF4SXlFVHY0SjFQYmFsQ3dsTm1nSlczeXo2YkpFRnBKV2VNZjJ1Zi1uemJfMUdzTkpN?oc=5",
+    "image": null
   },
   {
-    "id": "auto-db8643bf73eb",
-    "title": "アスエネ、空調・衛生設備工事を手がける東証プライム上場の朝日工業社に製品のCO2排出量を算定する「ASUENE LCA」を導入",
-    "category": "企業",
+    "id": "auto-65f4b2bbbff9",
+    "title": "【日本】政府、パワーGX戦略決定。洋上風力に重点地域、LNG火力は最大55GW募集。電気料金に言及なし",
+    "category": "自治体",
     "accent": false,
-    "source": "PR TIMES",
-    "time": "4:10",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000803.000058538.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/58538/803/58538-803-60ca9fdb1675f4d470df3bd8da7cd266-2500x1333.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source": "Sustainable Japan",
+    "time": "22:51",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KbnNCWjdGRURsSEkwMVdkWThBRmJBaDVzem1CemZCNGluMEpzbzYyR0xhYmZEXzhvMDFOX0VUazktb1dsVlRBRmlxYUpYZFpjTDY5aDZFSzRHT2lvQVdIdHkxMkhYdm5xS0hoWVViWQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-88d1bd8c4d4d",
+    "title": "脱炭素の20兆円、来年度の最大項目はAIだった 断熱窓の5倍、パワーGX戦略の中身",
+    "category": "その他",
+    "accent": true,
+    "source": "coki",
+    "time": "22:48",
+    "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92X3puSzlMZjRyQWp6NGViMFV0YWhjeVRzOUtyNU1KRnBXZDBDVjBKNjlDNGNfVEM0N3BzbTF4ZzRtekhVZkloWlRnYV9hUU0?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-399f50bffe9f",
+    "title": "電極触媒の研究開発動向：燃料電池と構成材料の基礎知識（7）（1/4 ページ）",
+    "category": "技術",
+    "accent": false,
+    "source": "MONOist",
+    "time": "22:00",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OaENuWWZSc1h2eXBzUUNXWUFvNTdMNUZOV2lWWkZJZWNwTHRGR2o3RGJ6RlQ0Y2xibEJYbnhCbkxvQkV6QVlHdDQ3aC1uVlQ3SkJ0bWQ2N3kwOXU0cmtpb09wamRMRDhBSUlEbDU4RQ?oc=5",
+    "image": null
   },
   {
     "id": "auto-5b6ff9c87947",
@@ -36,14 +66,24 @@
     "accent": false,
     "source": "ニコニコニュース",
     "time": "20:45",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TbnFLUEI1RTV1a3NQUmIyMllPaUJJcFlDdWJxLXVRTHFacEFLOGt0ckU3UmhWcUJseHFVRm1sUlJqNUk5WG5vUDV2VmJ1QW9TNmdMeW9XS1lxTG5kNndkck5LUzdyQThUNkRKaUYzQXNUMVVPRUxQRFNVdw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PX3loV0dGX2VqQV9jQ0xJUHBCcHJsWW5fV3FrQzktRmRTaGtSZVgxXzZiekpJbGZZbHo0WlNOcVZSUWdfay1xZzF5R2N3RkpobXJfNElwdmZib2hqTGJOYmY0OS0xY2Zh?oc=5",
     "image": "https://prcdn.freetls.fastly.net/release_image/181124/317/181124-317-968f3316c123838129cb149f0c116228-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-95b3eecd18ce",
+    "title": "洋上風力関連企業150社以上が集積するスペイン・バスク州、GOWS2026に出展。バスク企業４社が日本企業との協業機会を探る",
+    "category": "その他",
+    "accent": true,
+    "source": "朝日新聞",
+    "time": "20:33",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xamttVlc1aDlMNnlvQ2VxT1REOFhJUnFDTXZ4OUxtMFV6Y0lqVno3UVZZUzZBUVNlQmpwMUlJZ2FhUnk3enphRUlsVUdJVzRnWGVLOXB0M2hSTTg?oc=5",
+    "image": null
   },
   {
     "id": "auto-b5703aaa147d",
     "title": "JCLP脱炭素ソリューションピッチ／東京製鉄の「ほぼゼロ」、「脱炭素ソリューション賞」受賞／津田取締役がプレゼンテーション／エキストラ、引き下げ努力継続／販売量、右肩上がりで増加",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "ニッキンONLINE",
     "time": "20:10",
     "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IWmlza0RLR25pYnh0SU1oOWNrdnFqaGUtLVFVbng3Y1lMWDQzNWdiUE44OTVvczhlbkpzeUotTE1tWjJ2YWdOZzBnaDY1U2I0M2xFZG9n?oc=5",
@@ -63,17 +103,47 @@
     "id": "auto-ed9d67ac4bac",
     "title": "挑戦する企業／神戸製鋼所（12）直接還元鉄で脱炭素支える",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "日刊工業新聞",
     "time": "20:00",
     "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jSWlmR3RNSm9rRDNDbDF5TVBoYWxtRDdTRFN3WFhKMmFMMktTRkg5T25FNVkzVkpLZE5mWUJ1TGJYQmZXSFJmNThCUFl4b05YOTV3M2VPdXI?oc=5",
     "image": null
   },
   {
+    "id": "auto-01d04412b4df",
+    "title": "脱炭素へ連携確認 横浜・推進協２０周年の集い 「気候危機」認識共有 共に未来へ ２０３０ＳＤＧs",
+    "category": "その他",
+    "accent": false,
+    "source": "カナロコ",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZERjMGtRLXAyLXhyNm5keFJrblF0RnVWbnFxS0tjTnN2UWphaFNNcUpxZTROa0xCQi1pWXRKWXExVV9objk0ZlpVVll5Y0RnRDkwSHFyYVBVVFU?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-9f384cd9f94a",
+    "title": "国際航業が設備設計事務所2社買収、内製化で提案力向上 脱炭素事業に照準",
+    "category": "その他",
+    "accent": false,
+    "source": "日経クロステック",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93WnBBc2NSb08zMzIwU3lmZXRNdFJVWjB1eDBBTnRYLUtmVFMxbVpqWHA1SEc3TUVEdm9DWnN4NTF2WWd6cWU2S3JJbDJRdVI0X2R0TV9aMHU3VjRrdWxnMWUxWjl2cTg?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-556e23232b51",
+    "title": "北海道：釧路市への太陽光発電設置申請、４件に減少…規制条例適用から１年、一定の抑止効果：地域ニュース",
+    "category": "自治体",
+    "accent": true,
+    "source": "読売新聞",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GVWpnaHpDTkk3N2QxRFRWTl8tbWZxdDl6YU1CelRNRlBwcHF0ajZvZVVQM2w3MWZhX01nOHJmcUVBTWpJeGQtN1FYbF9hS0ZVbmVEOHN4WUZ6clN0QXZfTGVJTGp4MXk1ak5CblBZQzNLM0lU?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-66d291a122f3",
     "title": "みどりをつなぐヒト～輝く未来へ～ 未利用地の太陽光発電でエネルギーを地産地消",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "テレビ東京",
     "time": "19:03",
     "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0Zwd1VCSHRkUGRNdDFSS0FVTkJzTXdXY2Z2djBCWUlSUG5Xd1o4bTlwT1BOWWhFNmZscXhNeWFRek80Q1FWTkdmQnl3T2c2TE10VG1LdjB1RWk4OVZmdFM0VHBCa3kxQ2N6Q1JPMmUtdzFkbExsQXg4emx3NkpvNnlEZFM5OWtjVHNLV1l2NA?oc=5",
@@ -93,27 +163,37 @@
     "id": "auto-edc6e3abea2d",
     "title": "北野天満宮で高校生約60人が体験。タブレットで学ぶ文化財と脱炭素",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "ニコニコニュース",
     "time": "17:48",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fbmkyRnQ1UjJyWkJYRlFDLV9sUHZBMkVwb0wwUXhEU08yRllPbXgxNERSTWNFVmV0eXpCdXh5Z3N3RXVXUXdBMXlwRW1yT05WNUptQzE5LTg3QkszWTZKVWNSUDNsejVIVlgtQ21VSFlaWHZ2R01zRkhTMA?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vbUtQeWZXODJud0tfOXRKT3BKR1BYV2NWVk5WT0xzU3hqWXhwdzNZdTV6QXVMNTBnZjgxWVRsejYwWHZaeEpfWXcyMGZPNEl1N2ZnLUljNHdlSVdQOGRuZEUwWUljd2g2ZGU0RXJpSFZVUGszdTdoRWZCNA?oc=5",
     "image": null
   },
   {
     "id": "auto-eb009a8a8cdc",
     "title": "【JPIセミナー】「蓄電池ビジネスの法務・ファイナンスと事業化における実務上の留意点",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "ニコニコニュース",
     "time": "17:00",
     "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92N0Vlc3JCZ2pLUkR1di1NRnpEY2dGOWY0RzZUUTJweUtCS2pqU01DREdlamlfN29WOUcwRVoxTHl5cUxNMjd2dkxXRy12NGdLeHVXNnVaMm9PS2doMTU0V29STDFIWmpqbHlVY0VuZzNZak5CSjJEY19Qbw?oc=5",
     "image": null
   },
   {
+    "id": "auto-58a606835fe3",
+    "title": "画像4 / 4＞電気事業連合会の新CMに女優・今田美桜が登場！電気の脱炭素化や安定供給確保の必要性をわかりやすく紹介",
+    "category": "その他",
+    "accent": false,
+    "source": "ウォーカープラス",
+    "time": "15:26",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdkxsakNwMVZreGNXTlliZkVHZ2R2Y1dNSFByRnVkeUdTVFpNb3AzY0NoekdlQ2dXMFpLTnZHYTBrc0FDb2FKWHdlTUxFSWt0VmlROTFYM20tQk0weXBYSkVvMmlSODYxS2pNeVVR?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-8449a58ec142",
     "title": "台中ＭＲＴ、デポの太陽光発電４期が完成へ",
     "category": "国際",
-    "accent": false,
+    "accent": true,
     "source": "NNAアジア",
     "time": "15:00",
     "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0ckNGZTJFZW9iZl9BZDM3OXA4WXhONG1CZFo2d1hqTXdWUUROVWRTM1ZDd3N5RVM3c3BvelRPdXhvaEhxdnc?oc=5",
@@ -133,7 +213,7 @@
     "id": "auto-886a34bb8d87",
     "title": "Simtelは、トゥルチャ県における合計158.5MWpの2つの太陽光発電所について、4,240万ユーロ相当の契約を締結した。",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "Informat.ro",
     "time": "13:47",
     "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1VDTUVYaVVIOWc3WEdYNmMzTE04RW9lemduUG1TOTBfZ1l1Q0JocmRGaDU3T3lGcW5CTmR3WHhqc29CX3lMeVlzMDVpcnhzUFFVVkRhVE9BNjNjRE91RHE4WXV3MkdsRFZGWEMxZ0dpZzVld0IyYjBmYTJDdDBYWEd1ZW5OZnZ6T2FLRUNvZXpyeVVJdzFXY05FLWpkZw?oc=5",
@@ -143,10 +223,20 @@
     "id": "auto-ac4fc68e1499",
     "title": "神戸製鋼とコベルコ建機が「GX建機」の開発を本格化、水素ショベルや9トン電動機を実用化へ",
     "category": "技術",
-    "accent": false,
+    "accent": true,
     "source": "ITmedia",
     "time": "13:15",
     "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1COGctU1MyamRGQkY1aWt6T3lUcTFoazBZM29ocnM2UFAxZWVtRzdISGFFOUhCQmUxeldhZDRSQnlMZXBRWktPRFFNX2R2Z0xjT3dIZ2Y5aF91MmFlQmxvQ3NCZlpYdlZIQ2lQSA?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-24be2bcbcd4a",
+    "title": "シェル、太陽光発電開発企業のSilicon Ranch Corporationにおける持分売却に関する契約に調印",
+    "category": "その他",
+    "accent": false,
+    "source": "Moomoo",
+    "time": "13:00",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYVFoZERNcm5NM204dTJiLXFMcjl6UkhoTlEtNTJTQmRuMmNjYVN5VzFjd1JtVnRKQ3AzSlA4RS1nUlJ1eElsanNhN0pEZ1RGMGF4M2piaFM2clpROUVKRnNUbjhWa2xTb1RzMUxZNlgzM3BWWk5ScmxkSmp2N0lrR1o3anM1N2Q0dndtbkJuejlMSW53R2RSWkZzOU9YUDh4c3NDZ0dpcG9ENXZyTXRVTjlyN09GVWM?oc=5",
     "image": null
   },
   {
@@ -207,96 +297,6 @@
     "source": "Vietnam.vn",
     "time": "10:17",
     "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVNlRDdyUHM0UXZzajFxRlhfTzVzQUFmZkhQSVU3NllWeURiRlMtWjBpXzgtLXRuZDBZcEdBc1RSbllmSWQyTVdfRTlxbmxjN0RPRXlrWWJTazlvQVdwclh0Vmgzb2ZxUjM3dWZwWWlMTXhrTHIxWFNlRFFoT0VrMzQzLTZ4Y3ZxZ1JiQ2hmZjl4MTI2NU1ycXpibDZONlVoODItYktxaEVVNVBrSHo4?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-d4f2859915e8",
-    "title": "農作物を育てながら発電 仙台市の農業法人が営農型太陽光発電を稼働 障がい者の賃金向上へつなげる",
-    "category": "その他",
-    "accent": false,
-    "source": "Excite エキサイト",
-    "time": "10:16",
-    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBybXRGMGtsRF9ZN0FrT0VsV2ltNlNXa2Z3RElMMm85ZzEzandPbDlVT0tGclBDWERTZm1fa2lONGkyT0lUejR4U0FvT2VpbXZzeWlkNGdXenZnbVdJVEpZcGNlbjVPd2Q4Qnh3N3R4Sm9LZw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-1c96ee5bfbea",
-    "title": "太陽光発電施設の設置に関する条例案、市議会が否決…「規制緩すぎる」住民説明会の義務化求めるも・他市は設置を許可制に",
-    "category": "その他",
-    "accent": true,
-    "source": "Yahoo!ニュース",
-    "time": "10:14",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NbGVwVXR1cHp2cGp2bFBrREFfckFUNW1talIxUTRUdFYzcW54WXFGUXdDd2pZUEpoNUJaUE1DaXJvcnp6UTN6UFAzNkowdkVQczh2bUlEdkpJUEExeWtYT2Y5dk91NDBuUjRTVDZ4M2otTHl6VGx0N3Rxakp2SkE?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-d5ade94ceafa",
-    "title": "脱炭素を進める英国、なぜ今も北海の石油・ガスを掘るのか（小林恭子） - エキスパート",
-    "category": "国際",
-    "accent": false,
-    "source": "Yahoo!ニュース",
-    "time": "10:09",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzlJdU5oLV91NWlHc2RVMWpWWFo0a0pCMFNsd2NJeDI4V0V1eTBPTjZLTFdfVEFNcUtYMU5wUnNkWXhkc2dtVnAtZ2NVUFR1bUpkWWx5UTRsd015Y1ZCbTY5T3d3d0ozOXZCeUlLbTJHYXNIRXVHS2ZlLUxVMGNXVzJLemkwUnRx?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-a0597ddc582f",
-    "title": "【環境省採択】モルゲンロット、AIデータセンターのCO2排出量削減に向けた最適化プラットフォームの開発・実証を開始",
-    "category": "企業",
-    "accent": false,
-    "source": "ニコニコニュース",
-    "time": "10:00",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uLTFfS3g1X3hOYUhCbFM1U0VjUkNCRUZIalpMbFdHNTVrZWJFMlFfWVJFc3JZQjRNNlNYS0Nxenp2QUlFZjVIeWE4U1RZR2N4Um5YTWVXcDN6VjZheEV3elBSb1JISk9sZDJuTUNIamt6MlROZExmd3VjOA?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-c83f26dcb89f",
-    "title": "「H2 & FC EXPO【春】第27回国際水素・燃料電池展」東京都パビリオンへの出展企業が決定|12月",
-    "category": "技術",
-    "accent": true,
-    "source": "東京都産業労働局",
-    "time": "9:45",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYWVMQ3ZuLWphUjJfdTQ2bF9LTnpyUnNDb3k0ZEFncGczOHo3cm5BU3VIeFF5RFJ0NWlkTlVsY1BpbHVoVmhnUmVvdkpDTVlxamdPcUpNdjdKVV9hdGlGYjBSSzdCVHNoWGd4N2Zfams1d3lYOXJmUURzdmxsd3BldkZJNm4?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-34c45f672299",
-    "title": "JCLP主催の「脱炭素ソリューションピッチ」で審査員特別賞を受賞",
-    "category": "その他",
-    "accent": false,
-    "source": "ニコニコニュース",
-    "time": "9:30",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLeGF5RzlrTndRVHotLXdZNy1IblAybVZPVDZYTVpkcTFELU44MERoZTU3TXE0WUhSRDJ0bWdfQXpLSHVuWmRHeERiWDBkXzN1Y0l4aGVEcmN1R2E3a2ZqTHVZdjNXU3JDeFE4a1V3TmxpR0RaSGVlVG1ybw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-b29a863c1a0f",
-    "title": "【現地取材】ホンダ初のカーボンニュートラル工場、寄居で見た「電化」と「まだ残る課題」",
-    "category": "その他",
-    "accent": false,
-    "source": "carview!",
-    "time": "9:12",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWWdiOTVlYUN5a0RhaldmVGh0b085Y05jUlo4QTBNTHd3QW5BR0l4enNvbUJFa3R5RThheE1PM09KdkQzOGxpY3VxUC1uNXNMc2FmZ2hfT1czNHh5VmtIVEJYc0tzMndxbmZqVjl0MENqeXFCT3B6WnBBVVI4V2tCZnhJc29zbzJi?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-67b229ce5f08",
-    "title": "九州環境局、地域の脱炭素テーマで商談会 企業側が商材を提案",
-    "category": "自治体",
-    "accent": true,
-    "source": "ニッキンONLINE",
-    "time": "9:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jUjcwSU01dEhvZENHNjY2dnkwcUZBV2pHT1RaMWZYWXZKbkpLRjNjd0Jxd24zUG51NHh4c2NXajdlNDF4a0tQQmd2azNZQXZreHRUZml3?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-b1acae5e8c55",
-    "title": "【新エネルギー政策】静岡･御前崎市が“水素活用”へ国に支援要望…中電データ不正で浜岡原発再稼働見通したたず",
-    "category": "技術",
-    "accent": false,
-    "source": "Yahoo!ニュース",
-    "time": "8:40",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2ZE5kbkoyWGVXZTdUODdFTmlmVWdYdEg1V3pwcS04cXRkdl9GcnhiYlV1aEkyWmNFNXVrYVJqY3cwc2YwTTdBOVN3WENocmlZbkJxQXVoUV9adjhwcExZSlc1eXpEQjFjTXpBNnVCaUhXc2Uwa29CUFNuR3VIaEk?oc=5",
     "image": null
   }
 ]

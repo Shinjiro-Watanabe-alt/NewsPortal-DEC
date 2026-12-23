@@ -11,104 +11,104 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-e4d29b126753",
-    "title": "Earth hacks、富士見高校と「人の行動を変える仕組み」をテーマにした探究学習を実施！生徒の約6割が脱炭素を「自分ごと化」、日常生活での実践にも変化",
-    "summary": "[Earth hacks株式会社] 生活者の声をもとに、脱炭素関連商品・サービスや事業の開発を目指す生活者共創型プラットフォームを展開するEarth hacks株式会社（本社：東京都渋谷区、代表取締役社長CEO：関根澄人、以下「Earth hacks」）は...",
-    "category": "暮らし",
+    "id": "auto-a8ac7819cff6",
+    "title": "大型商業施設での実装は国内初 次世代太陽電池「ペロブスカイト」の運用を開始",
+    "summary": "[イオン株式会社] イオンは、脱炭素社会の実現と持続可能な地域社会の形成に向け、薄型・軽量で柔軟性のある次世代太陽電池「ペロブスカイト太陽電池」を、「香椎いーなテラス」（福岡県福岡市東区、イオンモール香椎浜敷地内）に...",
+    "category": "自治体",
     "source": "PR TIMES",
-    "time": "12/23(水) 5:40",
+    "time": "12/23(水) 9:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000177.000122970.html",
-    "image": null
+    "source_url": "https://prtimes.jp/main/html/rd/p/000006260.000007505.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/7505/6260/7505-6260-00a70af6ce817a0d63226e253627db17-3900x2925.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-ed7904d27696",
+      "id": "auto-e4d29b126753",
       "rank": 1,
-      "title": "水島クラスターにおけるCO2液化・一時貯蔵設備設計業務の受注について",
-      "category": "企業",
+      "title": "Earth hacks、富士見高校と「人の行動を変える仕組み」をテーマにした探究学習を実施！生徒の約6割が脱炭素を「自分ごと化」、日常生活での実践にも変化",
+      "category": "暮らし",
       "source": "PR TIMES",
-      "time": "12/23(水) 4:40",
-      "tag": "NEW",
+      "time": "12/23(水) 5:40",
+      "tag": "",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000029.000175920.html"
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000177.000122970.html"
     },
     {
-      "id": "auto-db8643bf73eb",
+      "id": "auto-8426d3892421",
       "rank": 2,
-      "title": "アスエネ、空調・衛生設備工事を手がける東証プライム上場の朝日工業社に製品のCO2排出量を算定する「ASUENE LCA」を導入",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/23(水) 4:10",
+      "title": "日本のグリーンデータセンター市場 ― 再生可能エネルギー、AI対応液冷システム、脱炭素型デジタルインフラが生み出す成長機会",
+      "category": "その他",
+      "source": "ZDNET Japan",
+      "time": "12/23(水) 0:00",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000803.000058538.html"
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OdnRZdDdIOFpYdUdpT2pEU0Ntd25rbnEzYnF4SXlFVHY0SjFQYmFsQ3dsTm1nSlczeXo2YkpFRnBKV2VNZjJ1Zi1uemJfMUdzTkpN?oc=5"
+    },
+    {
+      "id": "auto-65f4b2bbbff9",
+      "rank": 3,
+      "title": "【日本】政府、パワーGX戦略決定。洋上風力に重点地域、LNG火力は最大55GW募集。電気料金に言及なし",
+      "category": "自治体",
+      "source": "Sustainable Japan",
+      "time": "12/22(火) 22:51",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KbnNCWjdGRURsSEkwMVdkWThBRmJBaDVzem1CemZCNGluMEpzbzYyR0xhYmZEXzhvMDFOX0VUazktb1dsVlRBRmlxYUpYZFpjTDY5aDZFSzRHT2lvQVdIdHkxMkhYdm5xS0hoWVViWQ?oc=5"
+    },
+    {
+      "id": "auto-88d1bd8c4d4d",
+      "rank": 4,
+      "title": "脱炭素の20兆円、来年度の最大項目はAIだった 断熱窓の5倍、パワーGX戦略の中身",
+      "category": "その他",
+      "source": "coki",
+      "time": "12/22(火) 22:48",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92X3puSzlMZjRyQWp6NGViMFV0YWhjeVRzOUtyNU1KRnBXZDBDVjBKNjlDNGNfVEM0N3BzbTF4ZzRtekhVZkloWlRnYV9hUU0?oc=5"
+    },
+    {
+      "id": "auto-399f50bffe9f",
+      "rank": 5,
+      "title": "電極触媒の研究開発動向：燃料電池と構成材料の基礎知識（7）（1/4 ページ）",
+      "category": "技術",
+      "source": "MONOist",
+      "time": "12/22(火) 22:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OaENuWWZSc1h2eXBzUUNXWUFvNTdMNUZOV2lWWkZJZWNwTHRGR2o3RGJ6RlQ0Y2xibEJYbnhCbkxvQkV6QVlHdDQ3aC1uVlQ3SkJ0bWQ2N3kwOXU0cmtpb09wamRMRDhBSUlEbDU4RQ?oc=5"
     },
     {
       "id": "auto-5b6ff9c87947",
-      "rank": 3,
+      "rank": 6,
       "title": "蓄電池産業を支える人材をどう育てるのか――経済産業省が設立した「BATON」を読み解くウェビナーを開催",
       "category": "その他",
       "source": "ニコニコニュース",
       "time": "12/22(火) 20:45",
       "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TbnFLUEI1RTV1a3NQUmIyMllPaUJJcFlDdWJxLXVRTHFacEFLOGt0ckU3UmhWcUJseHFVRm1sUlJqNUk5WG5vUDV2VmJ1QW9TNmdMeW9XS1lxTG5kNndkck5LUzdyQThUNkRKaUYzQXNUMVVPRUxQRFNVdw?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PX3loV0dGX2VqQV9jQ0xJUHBCcHJsWW5fV3FrQzktRmRTaGtSZVgxXzZiekpJbGZZbHo0WlNOcVZSUWdfay1xZzF5R2N3RkpobXJfNElwdmZib2hqTGJOYmY0OS0xY2Zh?oc=5"
+    },
+    {
+      "id": "auto-95b3eecd18ce",
+      "rank": 7,
+      "title": "洋上風力関連企業150社以上が集積するスペイン・バスク州、GOWS2026に出展。バスク企業４社が日本企業との協業機会を探る",
+      "category": "その他",
+      "source": "朝日新聞",
+      "time": "12/22(火) 20:33",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xamttVlc1aDlMNnlvQ2VxT1REOFhJUnFDTXZ4OUxtMFV6Y0lqVno3UVZZUzZBUVNlQmpwMUlJZ2FhUnk3enphRUlsVUdJVzRnWGVLOXB0M2hSTTg?oc=5"
     },
     {
       "id": "auto-b5703aaa147d",
-      "rank": 4,
+      "rank": 8,
       "title": "JCLP脱炭素ソリューションピッチ／東京製鉄の「ほぼゼロ」、「脱炭素ソリューション賞」受賞／津田取締役がプレゼンテーション／エキストラ、引き下げ努力継続／販売量、右肩上がりで増加",
       "category": "その他",
       "source": "ニッキンONLINE",
       "time": "12/22(火) 20:10",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IWmlza0RLR25pYnh0SU1oOWNrdnFqaGUtLVFVbng3Y1lMWDQzNWdiUE44OTVvczhlbkpzeUotTE1tWjJ2YWdOZzBnaDY1U2I0M2xFZG9n?oc=5"
-    },
-    {
-      "id": "auto-2ebf97026fe8",
-      "rank": 5,
-      "title": "脱炭素経営の進め方学ぶ 大垣会議所、中小向けセミナー",
-      "category": "企業",
-      "source": "中部経済新聞",
-      "time": "12/22(火) 20:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iNVc4STc5TW1iZlp3enA3R2FYSG15ZEtfZVYxWE1jUjVZdmM5eHlKcS15bDN6Zk12MVI1VjRJeGNiMkV6MDVha1FXVGJaNW0tZ21kT2ZiQ2l0MWJlM3dldDJYcHgzOUFRMlJXMlJjY2JpRTQ?oc=5"
-    },
-    {
-      "id": "auto-ed9d67ac4bac",
-      "rank": 6,
-      "title": "挑戦する企業／神戸製鋼所（12）直接還元鉄で脱炭素支える",
-      "category": "その他",
-      "source": "日刊工業新聞",
-      "time": "12/22(火) 20:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jSWlmR3RNSm9rRDNDbDF5TVBoYWxtRDdTRFN3WFhKMmFMMktTRkg5T25FNVkzVkpLZE5mWUJ1TGJYQmZXSFJmNThCUFl4b05YOTV3M2VPdXI?oc=5"
-    },
-    {
-      "id": "auto-66d291a122f3",
-      "rank": 7,
-      "title": "みどりをつなぐヒト～輝く未来へ～ 未利用地の太陽光発電でエネルギーを地産地消",
-      "category": "その他",
-      "source": "テレビ東京",
-      "time": "12/22(火) 19:03",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0Zwd1VCSHRkUGRNdDFSS0FVTkJzTXdXY2Z2djBCWUlSUG5Xd1o4bTlwT1BOWWhFNmZscXhNeWFRek80Q1FWTkdmQnl3T2c2TE10VG1LdjB1RWk4OVZmdFM0VHBCa3kxQ2N6Q1JPMmUtdzFkbExsQXg4emx3NkpvNnlEZFM5OWtjVHNLV1l2NA?oc=5"
-    },
-    {
-      "id": "auto-6239d2b2e7e0",
-      "rank": 8,
-      "title": "中華経済研究院（CIER）とGreen AI、台湾で企業の脱炭素支援を推進",
-      "category": "国際",
-      "source": "ニコニコニュース",
-      "time": "12/22(火) 18:45",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YdU9SRjdpeDBFX2JLYU5kbkhXV21OU1lxTnZmS1hyX0daV1B2TEVxb2N2bEpkOEc3S0F1TEp6NlpnX19sX0w0ZmlmZExRMGlTM241ZXQ2NWN2VUlyZmpCMFJEMEdPeDA2djVKVTl2NVdsdTUwQUNPTUs5NA?oc=5"
     }
   ]
 }
