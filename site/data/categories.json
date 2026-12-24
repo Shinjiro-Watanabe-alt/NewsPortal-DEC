@@ -15,7 +15,7 @@
     "slug": "municipal",
     "icon": "location_city",
     "label": "自治体",
-    "count": 85
+    "count": 87
   },
   {
     "slug": "business",
@@ -27,13 +27,13 @@
     "slug": "tech",
     "icon": "science",
     "label": "技術",
-    "count": 196
+    "count": 198
   },
   {
     "slug": "life",
     "icon": "home",
     "label": "暮らし",
-    "count": 17
+    "count": 18
   },
   {
     "slug": "intl",
@@ -45,6 +45,6 @@
     "slug": "other",
     "icon": "category",
     "label": "その他",
-    "count": 466
+    "count": 461
   }
 ]
