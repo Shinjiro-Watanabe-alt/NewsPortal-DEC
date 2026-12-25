@@ -12,10 +12,6 @@
     "trend": ""
   },
   {
-    "keyword": "GX-ETS",
-    "trend": ""
-  },
-  {
     "keyword": "ゼロカーボンシティ宣言",
     "trend": ""
   },
@@ -24,11 +20,15 @@
     "trend": ""
   },
   {
-    "keyword": "SAF",
+    "keyword": "GX-ETS",
     "trend": ""
   },
   {
-    "keyword": "ペロブスカイト太陽電池",
+    "keyword": "RE100",
+    "trend": "NEW"
+  },
+  {
+    "keyword": "SAF",
     "trend": ""
   }
 ]
