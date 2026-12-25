@@ -16,10 +16,6 @@
     "trend": ""
   },
   {
-    "keyword": "SAF",
-    "trend": "急上昇"
-  },
-  {
     "keyword": "ゼロカーボンシティ宣言",
     "trend": ""
   },
@@ -29,6 +25,10 @@
   },
   {
     "keyword": "GX-ETS",
+    "trend": ""
+  },
+  {
+    "keyword": "SAF",
     "trend": ""
   }
 ]
