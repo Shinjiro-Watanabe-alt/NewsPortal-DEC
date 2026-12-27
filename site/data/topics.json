@@ -11,104 +11,104 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-e0dbbef09e65",
-    "title": "洋上風力・海底ケーブルの地質・地盤リスクを産総研の海底地質図で把握【1月19日、21日/無料セミナー再配信】",
-    "summary": "[AIST Solutions] [画像: https://prcdn.freetls.fastly.net/release_image/146304/154/146304-154-0e89fcfc9eee3393f36d82b0a4e8fe86-1720x968.jpg?wid…",
+    "id": "auto-3281f3106adc",
+    "title": "EVスマート充電器「marutope ONE」を展開するmarutope株式会社、シードラウンドで総額1億円の資金調達を実施",
+    "summary": "[marutope株式会社] [画像1: https://prcdn.freetls.fastly.net/release_image/192501/2/192501-2-a3164a9f4d9c18ab4a3d14c635b454ca-1920x1005.jpg?width=5…",
     "category": "企業",
     "source": "PR TIMES",
     "time": "12/27(日) 19:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000154.000146304.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/146304/154/146304-154-0e89fcfc9eee3393f36d82b0a4e8fe86-1720x968.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000002.000192501.html",
+    "image": null
   },
   "headlines": [
     {
-      "id": "auto-3281f3106adc",
+      "id": "auto-a6d9a98b4dc8",
       "rank": 1,
-      "title": "EVスマート充電器「marutope ONE」を展開するmarutope株式会社、シードラウンドで総額1億円の資金調達を実施",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/27(日) 19:10",
+      "title": "ネクストエナジー、経済区庁と再エネ導入促進",
+      "category": "国際",
+      "source": "NNAアジア",
+      "time": "12/27(日) 15:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1oMWFDUXVVWjh2TlEwRFZ0aENwenIzb045MDMyaWhRMHBzM1N5SlZsOGZXb01zcm1ocUY3NXZjODZEV3lIdFE?oc=5"
+    },
+    {
+      "id": "auto-1c1a41194e65",
+      "rank": 2,
+      "title": "ヤンゴン政府庁舎、屋上太陽光発電の設置検討",
+      "category": "国際",
+      "source": "NNAアジア",
+      "time": "12/27(日) 15:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kMHdjUkZWVXhfMTY1RTJUNHhCTHlrcExyTEQxaF9Tb1VDZWRtekQ1a09JTTk5QlJnbkJDMmN2MDhfTXJfN1E?oc=5"
+    },
+    {
+      "id": "auto-5bd82316b8c9",
+      "rank": 3,
+      "title": "AVANTIA、4府県で太陽光発電・蓄電池搭載住宅を50棟限定販売",
+      "category": "暮らし",
+      "source": "Dellows News",
+      "time": "12/27(日) 13:23",
       "tag": "",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000002.000192501.html"
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9OTm4xUnZJWFZrSDJieDVSRWZYdGpGTm0yckdKR0tPWjF6MDc4X0hXYXkzanNDTVI4bjVnVUktelllMFNaNXRN?oc=5"
+    },
+    {
+      "id": "auto-5647eeb6dd63",
+      "rank": 4,
+      "title": "画像 | 【原油高はいつまで】ホルムズ海峡封鎖から「経験を積んだ」…原油調達の最前線／今後推進すべき「石油備蓄」戦略／「脱中東」の一長一短／中国が“第2のホルムズ海峡”に？脱炭素の盲点／ガス・石炭の価格見通し",
+      "category": "国際",
+      "source": "東洋経済オンライン",
+      "time": "12/27(日) 12:47",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBibi1vLWFQZUZoaVBpZ2tRZ1MxcVdEdXJxU1NiMFVTUzJpTU1rYjlVQkpSdk90cm1zbmRlSTdIOGhqV0dGSHJKeFhVaEFrQk03SDJwUkxMRQ?oc=5"
+    },
+    {
+      "id": "auto-53c00d9fd13d",
+      "rank": 5,
+      "title": "脱炭素化VC FOFがインパクト・レポート2026を発行",
+      "category": "その他",
+      "source": "Dellows News",
+      "time": "12/27(日) 10:44",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GT3VmR2Rrd0tLRzNqVGRoNDB0UzZUajh2Rm00X0xhN2Y2ejNybmNEaGlBSktjaG5wZENNT0toc0RnRGltODRr?oc=5"
+    },
+    {
+      "id": "auto-e0dbbef09e65",
+      "rank": 6,
+      "title": "洋上風力・海底ケーブルの地質・地盤リスクを産総研の海底地質図で把握【1月19日、21日/無料セミナー再配信】",
+      "category": "その他",
+      "source": "Excite エキサイト",
+      "time": "12/27(日) 10:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lbXN3MUlBcHVIM2VBVGRRVTBWMElZdXlwNGMzUGFZWTlHTkl0X1l2cWJrcG5fRG1Na3dlZ0tGZDdySGlvLVhRd1MxUldFanVVb2xoX2xnb2hLOHhfM1plVlgwMW4zY25GQ1BhcUZVWDJRMC1nREE?oc=5"
     },
     {
       "id": "auto-0317ee550083",
-      "rank": 2,
+      "rank": 7,
       "title": "ソンラ国境警備隊が国境沿いの学校に太陽光発電システムを寄贈。",
       "category": "その他",
       "source": "Vietnam.vn",
       "time": "12/27(日) 9:24",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS2lYT0p3X25zTDNjUUFIYlR2LXdpVmp1R2RPaE9fZ1RuczBtWHhadW1NdFlDb2ltVGE5RWFLQVBLanFScmROMDczcUFxZnV6VUZPTnV3TWoyV2dUQ2dhZW91UFRTQXFmalVEa3Bkd0ZhSF96ZkkzV3NSUHdZYXAzSkxnUFRCNGJVT0J5eVNZQVc5OWhzN2hYN1dXVy1Zdnp1OVRMdVp5SQ?oc=5"
     },
     {
-      "id": "auto-c36e1a3a5ac4",
-      "rank": 3,
-      "title": "国の蓄電池戦略はなぜ名称ごと変わったのか――「蓄電池・電源産業戦略」への改称を読み解くウェビナーを開催",
-      "category": "その他",
-      "source": "PR TIMES",
-      "time": "12/27(日) 9:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XWkRkOVJQcV9wVTNiRGRjVUZ0VGxNTlMyc3IteUVrLWlTWWtYZEc2R0xHNVQ1Tk9GUlF0RmZkZm9rbXhQVjlfYmdLdnpqYnVzemlRaDhUdTZOWGFtVHFILUhaNnIteFgxb3RB?oc=5"
-    },
-    {
-      "id": "auto-437bf5d8943f",
-      "rank": 4,
-      "title": "太陽光発電「高効率電力変換器」の実用化に向け長崎総合科学大学が実証実験(2) | 【長崎】21市町いまコレ！",
-      "category": "その他",
-      "source": "NCC長崎文化放送",
-      "time": "12/27(日) 8:17",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45REhldVdocFhXS3VBM0ZWSjJSMEZ1d2FCVUw0Q1RybEpUTVVMMjhnX1ROZm9MSWlmSFhDT0NrdXF6NmNmQ3MyOHdhc3Z3d0pDaTNMODIzNS10aERjUEQ0dFJLWHlKYnlF?oc=5"
-    },
-    {
-      "id": "auto-ed81473d3db2",
-      "rank": 5,
-      "title": "洋上風力「Hornsea 3」が初めて発電 全部が動けば2.9GWで世界最大、英国沖",
-      "category": "国際",
-      "source": "innovaTopia",
-      "time": "12/27(日) 7:24",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GbGZZcEJWcGNncHMzV0t4V29fel9MQ3AyN2ZGd0EyamRHZFBudlhHSUNNWWVjTjlDMHh0cnRBaEFoSFpmbDE0dzRiRDBSM3AtR0NNX3dHbms2NmpsZVE?oc=5"
-    },
-    {
-      "id": "auto-58a606835fe3",
-      "rank": 6,
-      "title": "画像4 / 4＞電気事業連合会の新CMに女優・今田美桜が登場！電気の脱炭素化や安定供給確保の必要性をわかりやすく紹介",
-      "category": "その他",
-      "source": "ウォーカープラス",
-      "time": "12/27(日) 6:07",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YdkxsakNwMVZreGNXTlliZkVHZ2R2Y1dNSFByRnVkeUdTVFpNb3AzY0NoekdlQ2dXMFpLTnZHYTBrc0FDb2FKWHdlTUxFSWt0VmlROTFYM20tQk0weXBYSkVvMmlSODYxS2pNeVVR?oc=5"
-    },
-    {
-      "id": "auto-6a023ae36c21",
-      "rank": 7,
-      "title": "量子水素エネルギー（QHe）の開発拠点を新横浜に拡張移転",
-      "category": "技術",
-      "source": "朝日新聞",
-      "time": "12/27(日) 3:33",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nTHYwNm1NQ28waUdGMFdNNTlHM0xOcG5nN2VqNFpuWUkxeWlBSEl4dUpDRmRJeFAwVHBzSTR5QXVOMVBLZ2l5YlQzbEtyZFpqRXdyRnB2dzU0bUE?oc=5"
-    },
-    {
-      "id": "auto-7b7c715f466e",
+      "id": "auto-873e5047b2b4",
       "rank": 8,
-      "title": "ヒュンダイの水素燃料電池車がトヨタの記録を破る。",
-      "category": "技術",
-      "source": "Vietnam.vn",
-      "time": "12/27(日) 2:55",
+      "title": "GX-ETS本格稼働後の排出枠価格を予測するセミナー、2027年2月開催",
+      "category": "その他",
+      "source": "Dellows News",
+      "time": "12/27(日) 9:10",
       "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fMmo3ZS1HUDY5ZnVYQ1U3Ti1uSXpESnZfZW1hVUtBTUhBajAzYkVhTl84TzBaYlFTMjJLVE43clAwM0hVTXdKNTFzNG54U2pCeUVlUENpXzNQdjBwVEt1dWozeUF5NHBYMkxjcDZRblMxTlVDS3NDLTR3clVBSW8?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5lNE5FU3BsX1ZHaGhKMU1oM0k4bTlqdXBZWklFZW9qME0zQnFudndMc0wtRTZtbU53b2xQUGNkRkcyMFRweThV?oc=5"
     }
   ]
 }
