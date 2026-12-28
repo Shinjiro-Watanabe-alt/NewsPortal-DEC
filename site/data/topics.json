@@ -11,42 +11,20 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-95554befd93d",
-    "title": "川崎市と東芝環境ソリューション株式会社がリユース太陽光パネルの実証に関する協定を締結しました",
-    "summary": "[川崎市] 川崎市と東芝環境ソリューション株式会社（本社：横浜市鶴見区）は、将来増加が見込まれる使用済み太陽光パネルの有効活用と資源循環の推進に向け、使用済み太陽光パネルのうち、品質や安全性を確認したものを...",
+    "id": "auto-f5703f7f9364",
+    "title": "デジタルグリッドの柏井町蓄電所が受電開始",
+    "summary": "[デジタルグリッド] デジタルグリッド株式会社（本社：東京都港区、代表取締役社長CEO：豊田祐介、以下「当社」）は、子会社であるデジタルグリッドアセットマネジメント株式会社（所在：東京都港区、代表取締役：嶋田剛久）が保有...",
     "category": "企業",
     "source": "PR TIMES",
-    "time": "12/28(月) 18:00",
+    "time": "12/28(月) 19:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000425.000124454.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/124454/425/124454-425-e51aba3e80ac35af38c74f55abb00843-3652x2483.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000080.000045726.html",
+    "image": null
   },
   "headlines": [
     {
-      "id": "auto-a9da89413f32",
-      "rank": 1,
-      "title": "蓄電池は容量だけで選べるのか――NITEが示した安全性の新しいものさしを読み解くウェビナーを開催",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/28(月) 18:00",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000323.000181124.html"
-    },
-    {
-      "id": "auto-951a41ccb9fe",
-      "rank": 2,
-      "title": "蓄電所（系統用蓄電池）の場所選びに 北海道・東北・東京を海底でつなぐ送電線、動き出すのは早くても10年近く先 公表の工期を当社が足した見通し",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/28(月) 15:15",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000125.000195288.html"
-    },
-    {
       "id": "auto-fae5da8691db",
-      "rank": 3,
+      "rank": 1,
       "title": "【データセンター時代の新商機】系統用蓄電池ビジネスに注目、1月セミナー開催決定",
       "category": "企業",
       "source": "PR TIMES",
@@ -56,59 +34,81 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000384.000096742.html"
     },
     {
-      "id": "auto-68e998634273",
+      "id": "auto-b80fd4e3acd1",
+      "rank": 2,
+      "title": "【官公庁・大手企業・金融機関400超の組織が参加】国内最大規模のカーボンクレジット特化イベント「Carbon",
+      "category": "その他",
+      "source": "ニコニコニュース",
+      "time": "12/28(月) 10:45",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GbU9tTUJLNkhCM29JM0Z4MlNfRkl5NGpPM3IwSTdmSXVhcTZ1NzVBREpSYm02Ukh1ZVZzdXRIelU0Y0NGM2ZkSk56LUR6aHE4T3FTVDBiQ3EwVjluX19Vbk9ndHlKSWdKMDVOeXJMNG5iME5iX2xEYW9PVQ?oc=5"
+    },
+    {
+      "id": "auto-2e0118df1727",
+      "rank": 3,
+      "title": "IT企業、脱炭素の取り組みでも話題に ススキを燃料化で実証実験 HBA",
+      "category": "その他",
+      "source": "北海道新聞デジタル",
+      "time": "12/28(月) 10:30",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZVpndjRhTFNpU0ZxLVIzRUpQZXBpZDhBR3lVZkxrWHNIQjlCc0ktQjVRTTVFVVh5OTFMNXo1SDlENThnVnBmeDNGbmtuXzFqQkx2RVUtN3BOQQ?oc=5"
+    },
+    {
+      "id": "auto-a88a6cffa89e",
       "rank": 4,
-      "title": "導電性カーボン紙の世界市場（2026年～2032年）、市場規模（高導電性カーボン紙、低抵抗カーボン紙）・分析レポートを発表",
-      "category": "国際",
-      "source": "アットプレス",
-      "time": "12/28(月) 8:30",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OcU8zNEl5VDVGOFU4ZHRJUVVuaC1TemEyV2Z4V21EbThaTGNiNERNMllxekM4TzV0bTQ5Mk5oMVBEM05qMDRXTzRWbkdpcGM?oc=5"
-    },
-    {
-      "id": "auto-1bd79e98dd39",
-      "rank": 5,
-      "title": "【進能服 FY2026 Q3 決算説明会】太陽光発電売上高が前年比5割減、第3四半期累計の赤字は6,000万台湾ドル超 進能服は2027年に「深く、精緻に」へ転換し地熱に賭ける",
-      "category": "国際",
-      "source": "BigGo ファイナンス",
-      "time": "12/28(月) 8:24",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIV2tNbTFNei1YNnRBakZDUnpqTlBRVEF4ZU14dG5TRUdYR1VFTnJXTEtCNjhzeXdpTjNFa2h6NkJOWHk3cVV6V3FzLUZnbW1mTG9YSlZuUkRxdnhXZnZmVA?oc=5"
-    },
-    {
-      "id": "auto-e6c94b165701",
-      "rank": 6,
-      "title": "山梨県の燃料電池バス、2027年1月から東京都内を運行",
-      "category": "技術",
-      "source": "Dellows News",
-      "time": "12/28(月) 7:46",
+      "title": "エコ革、埼玉県嵐山町で系統用蓄電所を開発・施工。ファイナンスリースを活用した設備導入を実現",
+      "category": "その他",
+      "source": "ニコニコニュース",
+      "time": "12/28(月) 10:00",
       "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3NWxZWl8zVWo5Z1d4bi1xMEhxSF92UU9TWUtLWkhIYmZvT0FjeVNNUDJmMTJweUE1aW80dVJDQ3BFcTRneVk0?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S1pmSVUtcWNnTDZScUtNUjBXMVQxelIydWNFZjItc2pXMlV5WTdJS1hMejd0M2V2bjdhblBxNXNBbUpWMC1UZDEydFBrSmJndWo0VmwwMXY0Rmg5T18zTFhtcGtWcGh6NlJ3STlWdEJISFdlSExEeENpbw?oc=5"
     },
     {
-      "id": "auto-2b126ddfbd75",
+      "id": "auto-21858c5d9c2b",
+      "rank": 5,
+      "title": "FC大阪 2026年 活動レポート｜FC大阪「ACT NOW」｜脱炭素・地域貢献プロジェクト",
+      "category": "自治体",
+      "source": "Howl.Link",
+      "time": "12/28(月) 9:59",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qaldXTkZRaEhMRGdtTVFnMzh5aUsxZnpFVDc4aHJxQUxVQVBfd2k3X09nS0trekNseDVr?oc=5"
+    },
+    {
+      "id": "auto-1e7e6ca7f0d7",
+      "rank": 6,
+      "title": "海水浮体式太陽光発電システムの世界市場（2026年～2032年）、市場規模（HDPEフロートシステム、金属補強フロートシステム、ハイブリッド複合フロートシステム）・分析レポートを発表",
+      "category": "国際",
+      "source": "アットプレス",
+      "time": "12/28(月) 9:30",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEVFhfOWdkdzd4UFFCU2VtRXJJUWs0MHFRQWlvUlNnY0lpZkVlZ2tUdlpmNXhDUlhkUXRWYVhKdERzZ1pKTEJBX2RmME5aUQ?oc=5"
+    },
+    {
+      "id": "auto-fdb687f16c94",
       "rank": 7,
-      "title": "琉球銀、省エネ住宅で削減のCO2がJクレ認証 地銀初",
-      "category": "暮らし",
-      "source": "ニッキンONLINE",
-      "time": "12/28(月) 6:59",
+      "title": "ジャパンブランディング、重要インフラ向け蓄電池の安全指標を講座で解説",
+      "category": "その他",
+      "source": "とれまがニュース",
+      "time": "12/28(月) 9:24",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DTjRTM0N5Xy1mTEpNY00wb25JTU9mTUphcGNaVDJNS08zd1czNzhpX1FOYnRaRV93cDJjd0VtV25WNXNkLTU0dnNhZ3poNUNRWHJjaDh3?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vSXNhLTAyMldBa180RmRzemhuY1MxbmpUODZ5WE1xcDJWV1JTZ1JLaEkzWGZjclJBQ2xuSEJXNnczWTNNRUZMN3h2Q0x5aGZ5VFp1cnRad3Y2ZE5IaVllbmJ1N2hzQQ?oc=5"
     },
     {
-      "id": "auto-4e96773fc737",
+      "id": "auto-4072398462eb",
       "rank": 8,
-      "title": "イオンがペロブスカイト太陽電池を導入 量産確立後に全国に本格展開へ：太陽光 - スマートジャパン",
+      "title": "川崎市と東芝環境ソリューション、リユース太陽光パネルを約5年間検証",
       "category": "その他",
-      "source": "ITmedia",
-      "time": "12/28(月) 6:30",
+      "source": "Dellows News",
+      "time": "12/28(月) 9:00",
       "tag": "NEW",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XRDBsOHoydGRBSVd0R3RnTXB0bklhbFlaZnpsZXRPZ1lxMDFmbTNRU3FZVGZWM2w1aG51bW1XeUh5MVl3cWNDSWRrR1c0Sng4emswX3BmeHR2ZDRGVnF1NVZvSXBlZmQxUnU4bVo1c05DcFpt?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wWm1Rb3BNN3l5Zk5FQUdKRUlsY1hnRHB1SWpJVHhqcnBLQ2xFSHBiT2RtbXd5dHpBenA1dzJTR3dFcGE4Y293?oc=5"
     }
   ]
 }
