@@ -11,20 +11,31 @@
     "その他"
   ],
   "lead": {
-    "id": "auto-7ae34c204d27",
-    "title": "熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定",
-    "summary": "[株式会社アイネック] 株式会社アイネックは、熊本県と「『初期投資ゼロモデル』による県有施設への再生可能エネルギー導入事業」に関する基本合意書を締結いたしました。対象は熊本県産業技術センターと上益城総合庁舎の 2 施設で、締...",
+    "id": "auto-1c619c127820",
+    "title": "蓄電所（系統用蓄電池）が安く充電できる、電気の値段が0.01円の時間 2026年4月～12月23日は四国で528.5時間、東京で57時間と管区で大きな差",
+    "summary": "[サイエンスエックス株式会社] サイエンスエックス株式会社（東京都中央区、代表取締役 中島晋也）は、電気の値段が0.01円（キロワット時あたり）まで下がった時間を、北海道から九州まで9つの管区ごとに数えました。電気そのものを売り買いす...",
     "category": "企業",
     "source": "PR TIMES",
-    "time": "12/29(火) 3:10",
+    "time": "12/29(火) 5:10",
     "comments": 0,
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000031.000150642.html",
-    "image": null
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000060.000195288.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/195288/60/195288-60-885371911819423bac9b67047a782c10-2400x1520.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   "headlines": [
     {
-      "id": "auto-e0dbbef09e65",
+      "id": "auto-7ae34c204d27",
       "rank": 1,
+      "title": "熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定",
+      "category": "企業",
+      "source": "PR TIMES",
+      "time": "12/29(火) 3:10",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000031.000150642.html"
+    },
+    {
+      "id": "auto-e0dbbef09e65",
+      "rank": 2,
       "title": "洋上風力・海底ケーブルの地質・地盤リスクを産総研の海底地質図で把握【1月19日、21日/無料セミナー再配信】",
       "category": "企業",
       "source": "PR TIMES",
@@ -34,81 +45,70 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000154.000146304.html"
     },
     {
-      "id": "auto-1c619c127820",
-      "rank": 2,
-      "title": "蓄電所（系統用蓄電池）が安く充電できる、電気の値段が0.01円の時間 2026年4月～12月23日は四国で528.5時間、東京で57時間と管区で大きな差",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/28(月) 23:10",
+      "id": "auto-7c7e5db4b81e",
+      "rank": 3,
+      "title": "脱炭素、循環型、自然共生実現へ 静岡市が環境基本計画案",
+      "category": "その他",
+      "source": "静岡新聞DIGITAL",
+      "time": "12/28(月) 21:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WREEzTWxyWDFESmRyWFl3dE12V2s0RkdWZlRyQkxpUG1oOXVGTXFrVElyeG9kVXBmSC03VDEzNEs4WTBfLXNyZ0d2UWFVdw?oc=5"
+    },
+    {
+      "id": "auto-5755580c17b6",
+      "rank": 4,
+      "title": "【中学受験の良問・社会】「太陽光発電による電気を有効活用するには、どんな電気料金の設定が効果的？」広尾学園で出た「変動価格制」の問題 | 中学受験塾「進学館ルータス」からの挑戦状",
+      "category": "暮らし",
+      "source": "ダイヤモンド・オンライン",
+      "time": "12/28(月) 19:15",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VWm1rcUdxZlpOWjkyenhFdFVrMEwySTJZdU9MY2V4bmRCOTdZYnlsTVlXY1dqVWpyeTA2bjFBbXM2OTR4SjBLSjY0a18?oc=5"
+    },
+    {
+      "id": "auto-a8d3204f5999",
+      "rank": 5,
+      "title": "愛知の技術「高齢化、脱炭素で発展を」ジャック・アタリ氏の提言、県が無料公開：ニュース",
+      "category": "その他",
+      "source": "中日BIZナビ",
+      "time": "12/28(月) 17:48",
       "tag": "",
       "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000060.000195288.html"
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wX0dGRGQxdlg4empJQzAtTUk2dG1iYzlwYWlyOVRrOHpvUElsOF9SczJRSk5WY1BfUDdSRnBINHFuQUNlUzYwa0hnZkRNZHlGMkNwbmVqQVhCMlo0ODQw?oc=5"
+    },
+    {
+      "id": "auto-b3fd9eebb5f8",
+      "rank": 6,
+      "title": "株式会社サンヴィレッジ、エム・ケーの太陽光発電所でFIP転換の契約",
+      "category": "その他",
+      "source": "Dellows News",
+      "time": "12/28(月) 17:39",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45ZkNyQW5haTlSTHc3MEVHdmFESHVVSU5mTE9yWTVfRERaYThlS2RKcnc4NWtCcUU3TjRFMmJ5SEVPU3VWbjBv?oc=5"
+    },
+    {
+      "id": "auto-e016fde29edf",
+      "rank": 7,
+      "title": "旧松木鉱山跡地の太陽光発電所、株式会社エネテクが施工",
+      "category": "その他",
+      "source": "Dellows News",
+      "time": "12/28(月) 16:58",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uT2l6cmRuaDQ5aXNEQklwSkZiRGozREk2WllTV3lYVlFHTTBIdTYwaW5WcGR2WjhYcXF6ekxNQTJSMWtPVm1n?oc=5"
     },
     {
       "id": "auto-ee157c43a8d9",
-      "rank": 3,
+      "rank": 8,
       "title": "洋上風力発電に関するシンポジウム「海から生まれるクリーンエネルギー洋上風力発電」を開催します！！",
       "category": "その他",
       "source": "鹿児島県公式ホームページ",
       "time": "12/28(月) 15:08",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMllueDdRUHV1VGZFbHdkTGFnTFNHSE1HRUxOZ3RXTmhVY0thbkJLajZCQ3NXcEFBWm96WmFuTnZDczRaUmdFT25GcnVpa2EtZl82MnQxVXFZS2IwMi1CLVJ5eURtZE9WZFE?oc=5"
-    },
-    {
-      "id": "auto-fae5da8691db",
-      "rank": 4,
-      "title": "【データセンター時代の新商機】系統用蓄電池ビジネスに注目、1月セミナー開催決定",
-      "category": "企業",
-      "source": "PR TIMES",
-      "time": "12/28(月) 14:40",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000384.000096742.html"
-    },
-    {
-      "id": "auto-d01ed8446976",
-      "rank": 5,
-      "title": "カデラー株、2〜3億ユーロの洋上風力基礎工事契約獲得で上昇 - Investing.com",
-      "category": "その他",
-      "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
-      "time": "12/28(月) 13:33",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByMkxpbDQ5cEVESlpVVjd4NG9SQUZnTTFFMVN3ZUN4YnlHSW5tWnR0WThNbnpUa2lCU3NCYzVKemVTRm1adU5qY045clBwU0N4T1pwTXNRZ1dOdWd2Sk1USlhWWDFSRlFkVlhMM0JuaDQ?oc=5"
-    },
-    {
-      "id": "auto-5331741e344d",
-      "rank": 6,
-      "title": "横浜港の2026年ビッグニュースを発表 物流や脱炭素、クルーズ船の動向",
-      "category": "その他",
-      "source": "Dellows News",
-      "time": "12/28(月) 11:41",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2MjNOaU95ZFJyUXl2M29BaHhQMi02cGxJRUVkS3JKRXlja0R1LUwyR2Mtd3d2a0RBMWQ1OUhHcEZZZURIUkdB?oc=5"
-    },
-    {
-      "id": "auto-108865b34d36",
-      "rank": 7,
-      "title": "バートルの物流センターで太陽光オンサイトPPA導入事例を公開",
-      "category": "その他",
-      "source": "Dellows News",
-      "time": "12/28(月) 11:13",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tOGd4SjRpTEgtZmhJclRaSlFaWnUtWmlwS0U4OURPcGNLb0s0dVZfdjYxQVBSMUQ4Q2tTU3hnM01ZdjRVaksw?oc=5"
-    },
-    {
-      "id": "auto-b80fd4e3acd1",
-      "rank": 8,
-      "title": "【官公庁・大手企業・金融機関400超の組織が参加】国内最大規模のカーボンクレジット特化イベント「Carbon",
-      "category": "その他",
-      "source": "ニコニコニュース",
-      "time": "12/28(月) 10:45",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GbU9tTUJLNkhCM29JM0Z4MlNfRkl5NGpPM3IwSTdmSXVhcTZ1NzVBREpSYm02Ukh1ZVZzdXRIelU0Y0NGM2ZkSk56LUR6aHE4T3FTVDBiQ3EwVjluX19Vbk9ndHlKSWdKMDVOeXJMNG5iME5iX2xEYW9PVQ?oc=5"
     }
   ]
 }
