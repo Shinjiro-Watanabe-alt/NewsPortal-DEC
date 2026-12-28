@@ -1,13 +1,13 @@
 [
   {
-    "id": "auto-f5703f7f9364",
-    "title": "デジタルグリッドの柏井町蓄電所が受電開始",
+    "id": "auto-1c619c127820",
+    "title": "蓄電所（系統用蓄電池）が安く充電できる、電気の値段が0.01円の時間 2026年4月～12月23日は四国で528.5時間、東京で57時間と管区で大きな差",
     "category": "企業",
     "accent": false,
     "source": "PR TIMES",
-    "time": "19:10",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000080.000045726.html",
-    "image": null
+    "time": "23:10",
+    "source_url": "https://prtimes.jp/main/html/rd/p/000000060.000195288.html",
+    "image": "https://prcdn.freetls.fastly.net/release_image/195288/60/195288-60-885371911819423bac9b67047a782c10-2400x1520.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
     "id": "auto-fae5da8691db",
@@ -18,6 +18,46 @@
     "time": "14:40",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000384.000096742.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/96742/384/96742-384-0fa18ba1a374fd09d87d0b47d51fa66a-1672x941.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-d01ed8446976",
+    "title": "カデラー株、2〜3億ユーロの洋上風力基礎工事契約獲得で上昇 - Investing.com",
+    "category": "その他",
+    "accent": false,
+    "source": "FX | 株式市場 | ファイナンス | 金融ニュース",
+    "time": "13:33",
+    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByMkxpbDQ5cEVESlpVVjd4NG9SQUZnTTFFMVN3ZUN4YnlHSW5tWnR0WThNbnpUa2lCU3NCYzVKemVTRm1adU5qY045clBwU0N4T1pwTXNRZ1dOdWd2Sk1USlhWWDFSRlFkVlhMM0JuaDQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-95554befd93d",
+    "title": "川崎市と東芝環境ソリューション株式会社がリユース太陽光パネルの実証に関する協定を締結しました",
+    "category": "その他",
+    "accent": false,
+    "source": "ニコニコニュース",
+    "time": "13:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uNXdteXRTaWR6b2ptQzFGdW42WjRvQUdyamVtNXVYRGVtQUxOOTdDYTRiOGJiOWRJRTNEWHVhMnJwVzBOUGwybURYZVI5OTNGSUw4Y01ROE9vbGdSUW1wWUtpUlF2NEY3?oc=5",
+    "image": "https://prcdn.freetls.fastly.net/release_image/124454/425/124454-425-e51aba3e80ac35af38c74f55abb00843-3652x2483.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-5331741e344d",
+    "title": "横浜港の2026年ビッグニュースを発表 物流や脱炭素、クルーズ船の動向",
+    "category": "その他",
+    "accent": true,
+    "source": "Dellows News",
+    "time": "11:41",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA2MjNOaU95ZFJyUXl2M29BaHhQMi02cGxJRUVkS3JKRXlja0R1LUwyR2Mtd3d2a0RBMWQ1OUhHcEZZZURIUkdB?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-108865b34d36",
+    "title": "バートルの物流センターで太陽光オンサイトPPA導入事例を公開",
+    "category": "その他",
+    "accent": false,
+    "source": "Dellows News",
+    "time": "11:13",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tOGd4SjRpTEgtZmhJclRaSlFaWnUtWmlwS0U4OURPcGNLb0s0dVZfdjYxQVBSMUQ4Q2tTU3hnM01ZdjRVaksw?oc=5",
+    "image": null
   },
   {
     "id": "auto-b80fd4e3acd1",
@@ -33,17 +73,27 @@
     "id": "auto-2e0118df1727",
     "title": "IT企業、脱炭素の取り組みでも話題に ススキを燃料化で実証実験 HBA",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "北海道新聞デジタル",
     "time": "10:30",
     "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZVpndjRhTFNpU0ZxLVIzRUpQZXBpZDhBR3lVZkxrWHNIQjlCc0ktQjVRTTVFVVh5OTFMNXo1SDlENThnVnBmeDNGbmtuXzFqQkx2RVUtN3BOQQ?oc=5",
     "image": null
   },
   {
+    "id": "auto-f5703f7f9364",
+    "title": "デジタルグリッドの柏井町蓄電所が受電開始",
+    "category": "その他",
+    "accent": false,
+    "source": "Excite エキサイト",
+    "time": "10:10",
+    "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kX19YcXNlbmViN1l3ZThoSWdiRWluZEdJS3JPbzRHY2NwM3hXbVVoZ3paVDFGblB5dWJqcktFUVdzNXplWW56Z0toc3RzNkp0ZzZ0cmpXMGt2enVaa0daUE1lTzJXTk9FazRQNWNxVnNZRXc?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-a88a6cffa89e",
     "title": "エコ革、埼玉県嵐山町で系統用蓄電所を開発・施工。ファイナンスリースを活用した設備導入を実現",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "ニコニコニュース",
     "time": "10:00",
     "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S1pmSVUtcWNnTDZScUtNUjBXMVQxelIydWNFZjItc2pXMlV5WTdJS1hMejd0M2V2bjdhblBxNXNBbUpWMC1UZDEydFBrSmJndWo0VmwwMXY0Rmg5T18zTFhtcGtWcGh6NlJ3STlWdEJISFdlSExEeENpbw?oc=5",
@@ -53,7 +103,7 @@
     "id": "auto-21858c5d9c2b",
     "title": "FC大阪 2026年 活動レポート｜FC大阪「ACT NOW」｜脱炭素・地域貢献プロジェクト",
     "category": "自治体",
-    "accent": false,
+    "accent": true,
     "source": "Howl.Link",
     "time": "9:59",
     "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qaldXTkZRaEhMRGdtTVFnMzh5aUsxZnpFVDc4aHJxQUxVQVBfd2k3X09nS0trekNseDVr?oc=5",
@@ -73,7 +123,7 @@
     "id": "auto-fdb687f16c94",
     "title": "ジャパンブランディング、重要インフラ向け蓄電池の安全指標を講座で解説",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "とれまがニュース",
     "time": "9:24",
     "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vSXNhLTAyMldBa180RmRzemhuY1MxbmpUODZ5WE1xcDJWV1JTZ1JLaEkzWGZjclJBQ2xuSEJXNnczWTNNRUZMN3h2Q0x5aGZ5VFp1cnRad3Y2ZE5IaVllbmJ1N2hzQQ?oc=5",
@@ -83,7 +133,7 @@
     "id": "auto-4072398462eb",
     "title": "川崎市と東芝環境ソリューション、リユース太陽光パネルを約5年間検証",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "9:00",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wWm1Rb3BNN3l5Zk5FQUdKRUlsY1hnRHB1SWpJVHhqcnBLQ2xFSHBiT2RtbXd5dHpBenA1dzJTR3dFcGE4Y293?oc=5",
@@ -103,7 +153,7 @@
     "id": "auto-1bd79e98dd39",
     "title": "【進能服 FY2026 Q3 決算説明会】太陽光発電売上高が前年比5割減、第3四半期累計の赤字は6,000万台湾ドル超 進能服は2027年に「深く、精緻に」へ転換し地熱に賭ける",
     "category": "国際",
-    "accent": true,
+    "accent": false,
     "source": "BigGo ファイナンス",
     "time": "8:24",
     "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIV2tNbTFNei1YNnRBakZDUnpqTlBRVEF4ZU14dG5TRUdYR1VFTnJXTEtCNjhzeXdpTjNFa2h6NkJOWHk3cVV6V3FzLUZnbW1mTG9YSlZuUkRxdnhXZnZmVA?oc=5",
@@ -113,7 +163,7 @@
     "id": "auto-e6c94b165701",
     "title": "山梨県の燃料電池バス、2027年1月から東京都内を運行",
     "category": "技術",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "7:46",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3NWxZWl8zVWo5Z1d4bi1xMEhxSF92UU9TWUtLWkhIYmZvT0FjeVNNUDJmMTJweUE1aW80dVJDQ3BFcTRneVk0?oc=5",
@@ -133,10 +183,30 @@
     "id": "auto-2b126ddfbd75",
     "title": "琉球銀、省エネ住宅で削減のCO2がJクレ認証 地銀初",
     "category": "暮らし",
-    "accent": true,
+    "accent": false,
     "source": "ニッキンONLINE",
     "time": "6:59",
     "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DTjRTM0N5Xy1mTEpNY00wb25JTU9mTUphcGNaVDJNS08zd1czNzhpX1FOYnRaRV93cDJjd0VtV25WNXNkLTU0dnNhZ3poNUNRWHJjaDh3?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-5f8be795eaf6",
+    "title": "エコラベル探し、脱炭素学ぼう 日本総研や岡山市などがイベント",
+    "category": "その他",
+    "accent": true,
+    "source": "山陽新聞",
+    "time": "6:39",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOVlpraEh2XzlrcjY0bXRHbzB2X3phSi1WUF9iWVJjbU9fMVRTRWNXVVBkaXpjY1pJM19NUGV4QWFlT3I3ejNSZjFFUXgyMU5NZllhNW9HTUoyTTJMNlZhNWw2Zw?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-3678e5f4cb48",
+    "title": "ウォームビズ県民運動始まる 「ひと工夫」で省エネを",
+    "category": "その他",
+    "accent": false,
+    "source": "山陽新聞",
+    "time": "6:35",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9naWtpVjQzXzR4LUdBMVA2NVZNUW1Ub3ZBQUlZbHY5eUxXYTdoYnRuczIxNVowR1hGZlFEeXExaVl6YldRZmZzWEkxM29aelpIdUVxQlc1M1k3N053ZEJ1X0ZxTQ?oc=5",
     "image": null
   },
   {
@@ -153,17 +223,27 @@
     "id": "auto-ae56ae1a5abf",
     "title": "Green Carbon、脱炭素フォーラムのアフターレポートを公開",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "6:13",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94WDVNbDBtQ0tjR2lUMjJuT0dJT3JIdlJxOXFzbHRvOUF1YmQ0QjNQRXBDRHBnTDBsdkU4TDIwcHZaTlluVTg4?oc=5",
     "image": null
   },
   {
+    "id": "auto-d149179485d4",
+    "title": "【官公庁・大手企業・金融機関400超の組織が参加】国内最大規模のカーボンクレジット特化イベント「Carbon Credits Journal Forum 2026」アフターレポートを公開",
+    "category": "その他",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "6:13",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VN08wTjhpdUt3NzUyLXE0NnZCTElTSEZrWjdjeE5jcnRRbEpaWlJZUy1pY3ZNUndkSUZVVjNaVmhMQUxzcXBFOHNUdTRRUnBQNUtnS0IwRzNrcGFvWk05TUdJamlwQ3hkdThF?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-1debf2ccf6a1",
     "title": "電炉材活用の空調用ダクト／東京製鉄など3社が共同開発／〝協働〟で建物の脱炭素化推進",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "ニッキンONLINE",
     "time": "6:10",
     "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82dDR5T3ZEYl9HMjdnNW1tU21UdWk5Y2l4bmtjLTRlNHl6dEszbUgxa2tiaGVnMUhGWjJacjJBNWhTVnU5SzBRWDBQbERLM2x5Slh2NklR?oc=5",
@@ -173,10 +253,10 @@
     "id": "auto-62680b04f07e",
     "title": "日本のビルオートメーションシステム市場 ― AI・IoT・スマートビル技術が推進する省エネ型ビル管理と施設運用の高度化",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "ニコニコニュース",
     "time": "6:09",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02MmZkLW9YaWVYREhZdmhLV0VacHNhcWc3b1luNFRNT0FkNzNNNXJqWUpSQ1ItelkyZ3liUXZGV3ZKQWx5Q1otUFlyck96amhlaHlrenpESzdwUGt3VEk0UmVPN0RwaHlBN182OU9uNUNPc3VTc285a1F6bw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SdmFQaXFGcU93ZWtXby1WTjZJQzFTNHEwRzdKbTVjbVZpSk40MmRDcHpqUW1MME0zYU4ycVhYQl9iMm50VndHVDVDOWJpLWVQSERVMG93QnFCSUVzVUlMX3pzM1B6a2dKLTJsQXctOA?oc=5",
     "image": null
   },
   {
@@ -193,7 +273,7 @@
     "id": "auto-154d6eb4428a",
     "title": "Tensor Energy、低圧系統用蓄電池のアグリゲーション申込容量が2GWhを突破",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "ニコニコニュース",
     "time": "5:51",
     "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzRnZJamlabDN0MU5xbHRLOVVXZXR6bzhzeHEyOXFvd3ZpNmFjSXN6X0hVMS0zZFRkVmloN0xoZVpnd3NKb1R1b1lsbUlBTGw1bFNhVGhHd0RNazdfTm1MdlFUeHFGbXhCRW8tUFNrM0VaZHN5SFRfVlZWdw?oc=5",
@@ -203,7 +283,7 @@
     "id": "auto-011b90da978c",
     "title": "野村屋ホールディングスの系統蓄電所6拠点に蓄電システム18台を納入",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "5:49",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSWmNLTEVmcXZfYTNZdG8xa0w5cGw1UTVfUGlGRDdiRFFneF92b3YzbEZwWDduUXg1cWx6YkdTT0c2SGRMN1hv?oc=5",
@@ -217,86 +297,6 @@
     "source": "Plus Web3",
     "time": "5:00",
     "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1COTY0M3lPQjRBSmdfUzd2YUd4OEtYZzNsSWgxMFdOdG1BOVlQMUMydHBUTlFaeTZMb25ZVUpEQ0xWZ2tXeGktcnJTb1hxdzhoSVZhRFgwZ3oyMFdLS1dv?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-20262fd27e27",
-    "title": "イドテラワン、韓国3地域で分散型太陽光事業",
-    "category": "自治体",
-    "accent": true,
-    "source": "Chosunbiz",
-    "time": "4:54",
-    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNzBfbVBNUjFLRWpKcHJLSjh6dzJKdjhDXy1OVjJPWXdrd3hOT3l1cGdYRUV0b3pwc0I4X1U5WVZHbkEtSVZRY1B4N2daRWR1aE45OGVHTlV2YWZDVWtMT3pfTm5SejJJWTUyeEtHZWdselNwRkh5dFRjLXJUd2d4cml5aVTSAZgBQVVfeXFMTnAtdVU1Q2lsd1hZZm1iTWl1MEk3QXA1Ti0yWDI4cVpqTUVfRlh4eVVBTDhsTEc1V3I4alB5RlNoVV8zU2w0ODNzS0txV2M3djkzelBJbGVJQ0oyYV90VElIVjJKdmZXTXZKbExCUkVMcGg2d1dkZUtiRi1tRGR5aks3UHB1SVZHWHlTVjBzTFdsaW5SSG9YTnk?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-42b92ef739c7",
-    "title": "イドテラワン、群山市・蔚山・平沢市で5MW規模の分散型太陽光発電事業を推進",
-    "category": "その他",
-    "accent": false,
-    "source": "매일경제",
-    "time": "4:10",
-    "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96a1FORUszdl9veTVjN2FNNHpCSU5id1lQTTlwMGxudzdVM3lKcDhTQ09WYV9OeW1OMWUwU0oycU9CZ1pNYWxUb0d3RUNLS1pXMmswMlNn?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-e034c5c43a80",
-    "title": "雷保護製品市場、2033年に88億6,728万米ドルへ｜データセンターと再生可能エネルギー設備の安全対策が需要を拡大",
-    "category": "その他",
-    "accent": false,
-    "source": "Excite エキサイト",
-    "time": "4:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5amNBWld1ck42VUZIemV6bXFrRFNMc3BlWjRkWlBScUJZX19ZTVVzWkZPbHFoYlhLdzNtWFdyT1BSOVRnN0l2eHZneE9vV3NPTC0wd1MxZ2xJMXRNNnpfc0YwSlNWUWpCZ0E?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-ceb03ee7879b",
-    "title": "ハンファジャパンなどのJ-クレジット累計認証量、45,566t-CO₂に",
-    "category": "その他",
-    "accent": true,
-    "source": "Dellows News",
-    "time": "3:48",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBoUW54V2VIN1pnMERaS1dIQlI2Z3FUNkVsNzVNN0YxOXNqQ1B3TG81TVVHdFUwcFlUUk5SRThfTmlmVlZ1alcw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-c1b93eb7f1a7",
-    "title": "循環型の暮らし、もっと知って 脱炭素社会実現へ伊那市で住民3人が講演",
-    "category": "その他",
-    "accent": false,
-    "source": "中日新聞Web",
-    "time": "3:38",
-    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lQ2xyUzk5dGNLQ3ZVZnlkNEVIV1BrRGRGTzZtYjVBbHlHek5hQlhaQjA3MlZkeGpvZTZHTHNfRnZzbWQ2WUpyODZoaUt2aGpYeFVScA?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-7e3d918b0131",
-    "title": "PV GASをはじめとする多くの主要企業が、ベトナムのクリーン水素市場にどのように参入しているかを明らかにする。",
-    "category": "技術",
-    "accent": false,
-    "source": "Vietnam.vn",
-    "time": "3:13",
-    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVhVb0FwNGhRd2FkOWRNMEtZVzR4dFVwTTJPVzkybUhRMnhJTnJhcWFyS3pidUJrY29TdFlzSHMxN1RvUDNQX3BZLTZtb2NpcW5FX0otemhzS2xIUEFpeXpDSGtoSzd5aDlhOFVxWEVVdmFnVEdPcnNZZ3YtUUMwcV9TaThUTjhNclFNUXJoNlJ2QWsyMDl1X2NqTVE5ZzA?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-49ae6e6b84e7",
-    "title": "【2/5＠東京】地域の課題を脱炭素から考える。環境省関東環境局主催のマッチングイベントの参加企業募集",
-    "category": "自治体",
-    "accent": true,
-    "source": "IDEAS FOR GOOD",
-    "time": "3:05",
-    "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZC1MUjMzVlh4MThuNHowN0FIenFoeTVmQ3YtWTJlekp3b1ZtT0NKeWRKbzlmcmd1c3BvYmQxU3puLUhQaEc3TFNDTUFma0dPeWVUNURGNU5rU0k0U2tENFA1SmZyVGZvWWc?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-f4204c23d87f",
-    "title": "「やらなくてはいけない世界」早大教授が語る脱炭素と経済成長を両立する“GX”の重要性＝静岡市駿河区",
-    "category": "国際",
-    "accent": false,
-    "source": "TBS NEWS DIG",
-    "time": "2:48",
-    "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XYjJ5M0xjQU1HNWhscWJpNDZkTjFpX3Z6Qm11aFlUMGkyQnJvaV9leHlLN0Y2TmEtUE5hTVVBZTk0QThSY3U2MGJxbVdWczgxcjVYdzVCcUNpVjI0WUg0?oc=5",
     "image": null
   }
 ]
