@@ -1,52 +1,122 @@
 [
   {
-    "id": "auto-e0dbbef09e65",
-    "title": "洋上風力・海底ケーブルの地質・地盤リスクを産総研の海底地質図で把握【1月19日、21日/無料セミナー再配信】",
-    "category": "企業",
-    "accent": false,
-    "source": "PR TIMES",
-    "time": "7:10",
-    "source_url": "https://prtimes.jp/main/html/rd/p/000000154.000146304.html",
-    "image": "https://prcdn.freetls.fastly.net/release_image/146304/154/146304-154-0e89fcfc9eee3393f36d82b0a4e8fe86-1720x968.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
-  },
-  {
     "id": "auto-1c619c127820",
     "title": "蓄電所（系統用蓄電池）が安く充電できる、電気の値段が0.01円の時間 2026年4月～12月23日は四国で528.5時間、東京で57時間と管区で大きな差",
     "category": "企業",
-    "accent": true,
+    "accent": false,
     "source": "PR TIMES",
-    "time": "5:10",
+    "time": "11:10",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000060.000195288.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/195288/60/195288-60-885371911819423bac9b67047a782c10-2400x1520.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
+  },
+  {
+    "id": "auto-103d07963d6e",
+    "title": "世界初、アンモニア100％専焼でエチレン・プロピレン製造。石油化学のカーボンニュートラルへ前進",
+    "category": "技術",
+    "accent": true,
+    "source": "デジコン",
+    "time": "3:02",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82bHJpTGdWejVVZWtVSjNVZURiUlcxcjRBMk1LX05XOW1KT2tHQTZyNks1TGtXYlJLTHZ0VU5SOXR6R3BFMG5WRFFVczYyS2lCVFNF?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-f1a1e0fd0813",
+    "title": "韓国、再生可能エネルギー6.8GWを前倒し接続…2030年までに154kV変電所113カ所を新設",
+    "category": "国際",
+    "accent": false,
+    "source": "BigGo ファイナンス",
+    "time": "2:05",
+    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NalVuaEZEQ2h1aTZTbXNvaFhGd0xrYjV2ZUwwTnZMVHptd3lTZFN6WHhEX1lQa0JYT2l3SW01azRuaWZlX3h1T2VkcTRmTC1LZHJSSmRhQWwzS1pzN1EtME9aZzZUOUk2UDZmbnRHbUt4czJV?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-9aa1ba6f30f1",
+    "title": "EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。",
+    "category": "その他",
+    "accent": false,
+    "source": "PR TIMES",
+    "time": "2:00",
+    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sOFZNMFFabzNQa1JQNThWU3p0VTF5TUlESFk3SHVubzFfOEZDN0h6VzRzOXcwbXlNWjFzVTA5MTNka2JWRHhBTFIzZi0tbGRsOHpxOUFQU2xGbDNuWWhZdW1zNUVaQjZYcGFB?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-8ad334665604",
+    "title": "日本のスマートビル市場、2033年に314億5,000万米ドルへ｜脱炭素と建物管理のDXが不動産の価値を変える",
+    "category": "その他",
+    "accent": true,
+    "source": "ドリームニュース",
+    "time": "2:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PcmJoUkwyMEVVSzN0NU1jdDg3aFFQM3JaR18yQ1VlcmtEd2ozcXRiNDBRNGFidWI0RHdseVVoRGRLQUg2VjZxcXAyZGVZMzUwd3Ew?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-67b06f3f9151",
+    "title": "トヨタとセルセントリックの合流に青信号！ 欧州委が大型車向け水素燃料電池合弁への参画を「無条件で承認」 (ベストカーWeb)",
+    "category": "技術",
+    "accent": false,
+    "source": "Yahoo!ニュース",
+    "time": "1:20",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSmtKSFNEZzcza01GSlc5dWlGREMzcHRLRmFXOWdidWRWdDlwZlJUTjFTaFZ5eGQwNWtUZ2pralV2Y0Z2aWFrellncG1qSm5zelZoMldoMldwNjdpYWdaLUxCWWVuWW03YmNDdG9YNlNOd3JxaGdRUGtIU3JURkktbTRsMEQyaTZCVHhNQ193?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-4e5b07dabed2",
+    "title": "【インドネシア】政府、大規模火力発電に排出量取引制度。2027年から段階的に、ガス火力も | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+    "category": "国際",
+    "accent": false,
+    "source": "Sustainable Japan",
+    "time": "23:54",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAycXp5RTlVUTNkajR5dFVjVlpwbDIxTEpoYS1TREpBWmdSU0syN0oteE53R2dydUxrRzVjUWlPZjV6ZGxXM2RWMzFjV0RpcVlsV3lEM01sRk1ia3hyNWhSS1M3ZkRXMEoxT1RBUXBSbnVVNmxSZnV1ZnRBY9IBgAFBVV95cUxOUGVoaTBSSDhIVE5uLUF6Z0xScVBzdmN6LXItR1F4QWJINXBKQmQ5R1RZRlUzQzg3Y2VpaTdlNWEtX01xMlpuWFZjY2hOTkVzaVRMVmdBbTBMM2F2THg0ZGdteDFTWlk3M0pkOVN5XzZJU0Fzd0NjUHVyWG5hT000eQ?oc=5",
+    "image": null
   },
   {
     "id": "auto-699437837a30",
     "title": "【日本】東京都、臨海副都心で脱炭素技術を使う都市型農業にSaTi・トヨタ系連合。2027年度開業へ | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
     "category": "自治体",
-    "accent": false,
+    "accent": true,
     "source": "Sustainable Japan",
     "time": "23:25",
     "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oMDMtZjRIRUU3bXdmU1BqVUN4V015b0VhWXRFTV9JMVctSFozeU5vOUthUXFSYXAwMVRYZWMza0RlakpkSkVqZHFjTGVWcGtscmNBUFBCVGtKZzRJUkFNS3loZk9HdVnSAWxBVV95cUxOMm9YcEY2RDFUWWJCVlJRRG1SaGxoLW9SdldZWXUxeDdEMjh4bVc2UEZkTkxFMTBBbDk5cFBJWlhNTTBFT2xreG9EQW1maFdkRWlmMVZhdjBjU0Y2aGFBQ3UtRXhqVVhJcFR6ajI?oc=5",
     "image": null
   },
   {
-    "id": "auto-879a59fa69b9",
-    "title": "需要拡大へ 福島県が「水素1％調達宣言」背景に震災と原発事故【連載・水素の未来③】",
-    "category": "技術",
+    "id": "auto-3e5a8f2e4f3b",
+    "title": "VW「ID. 4」を新潟県に寄贈、新潟県立がんセンター新潟病院の公用車に…寒冷地でのEV実用性を実証へ",
+    "category": "その他",
     "accent": false,
-    "source": "au Webポータル",
-    "time": "22:10",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92S2RSM2ZncUE4SEtfcVdUQ3pGQU1CS3kzaUw4UzRTdFhGd3RUV1c1aDRXMnh3MmlnTXlIWkxPdlZYbng3TTZBRi1WaWszR254aUxPRTZ0OVdyTlBITzBTQXgtanFUMXZ1VDNDSGZ3?oc=5",
+    "source": "CAR CARE PLUS",
+    "time": "23:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBjLTc1V0JyOU1iS3F3RkpEeVJTdUpReGFYeVBwUHlHVmI1bVViLTREekV5VmRKdXlHemFXVVhpLUFNTGd1TDlqWTV1U1ZSYVl4eFNUZ0VJTWF1SHdvYXZXSURn?oc=5",
     "image": null
   },
   {
-    "id": "auto-ff1f086976f5",
-    "title": "画像15 / 20＞小池都知事「グリーン水素の経済圏を作り出し、脱炭素化を目指す」山梨県にて国際会議「富士ハイドロジェン・サミット2026」が開催",
+    "id": "auto-ba70379bcbc2",
+    "title": "画像4 / 18＞堀越麗禾＆チョコプラが“HTT兄妹”を結成！小池都知事と「東京都の脱炭素化キャンペーン」をアピール",
+    "category": "その他",
+    "accent": false,
+    "source": "ウォーカープラス",
+    "time": "22:43",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHNGo2SXZVQVNQd2RXRFpwcUJJQkJ1cm5EY2pTLUI2REFEa1FZM2JnVElFUml5UkxtUWRGMkR3RHRDT3Fmam9uNFkzWW9tNExyN3BxVllfcjdGZFp5eHRCTTc3ZDY2OVVFb1pyUU1R?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-879a59fa69b9",
+    "title": "需要拡大へ 福島県が「水素1％調達宣言」背景に震災と原発事故【連載・水素の未来③】",
     "category": "技術",
     "accent": true,
-    "source": "ウォーカープラス",
-    "time": "21:31",
-    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DNzFpeDczYmVZVmNWOFRTSWplekhydzBNOWlXWklFLVZRMGd0dDNudFZrM2VRZ0dSMnVjczJxWndlUHBMNlJaUTA5Q0RYZ1RXT1ZmdnpxM25iOFZFbnM5c05fVXhJT0JNaEF1S2RB?oc=5",
+    "source": "Excite エキサイト",
+    "time": "22:10",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ranl0d0VWTGhvc21CNFE0M1V5WmJMTm1ERURHRjJpWTlfNWVsRE1Gek9WM2JHSTdrTkV2U3ZzRWlpeHpodjI1ZDdfckJRTlZJX3ZoVjhJYy1UU3E5ZDVKT3l4NHBBaWdzenhsV05R?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-a5d4e8123811",
+    "title": "需要拡大へ 福島県が「水素1％調達宣言」背景に震災と原発事故【連載・水素の未来③】 | 福島のニュース│TUF (2ページ)",
+    "category": "技術",
+    "accent": false,
+    "source": "TBS NEWS DIG",
+    "time": "22:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yM1ZyWldfdGFMVExkVHFDTzVUWHVfRklVMXdDUHdsTWF6ZnlmaVpDVWFLbEE3Qml2MUM3UEtXRmozdUkxMmJHaDVULVQwc0lPMldBTkgtRmdYbWNzMTVjdnpCdw?oc=5",
     "image": null
   },
   {
@@ -55,15 +125,15 @@
     "category": "その他",
     "accent": false,
     "source": "Yahoo!ニュース",
-    "time": "21:02",
+    "time": "21:00",
     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3WmhqUnRYcGFwXzZZSURiNk1UVGp4Qmc4WUtwOHQ3b1I3WndfU2xWSnhYempQS0lTUmNZR0tjRVZuYzdCRWdPS2JVS1FRZEdUN053cFV4VXpydWZPdlRxNGZBN3p2RTNkYkdjRjZVV1AwZ1Ywb29nSi1IT19sRG8?oc=5",
     "image": null
   },
   {
-    "id": "auto-7c7e5db4b81e",
-    "title": "脱炭素、循環型、自然共生実現へ 静岡市が環境基本計画案",
+    "id": "auto-97adb35296d7",
+    "title": "脱炭素、循環型、自然共生実現へ 静岡市が第4次環境基本計画案を策定",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "静岡新聞DIGITAL",
     "time": "21:00",
     "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WREEzTWxyWDFESmRyWFl3dE12V2s0RkdWZlRyQkxpUG1oOXVGTXFrVElyeG9kVXBmSC03VDEzNEs4WTBfLXNyZ0d2UWFVdw?oc=5",
@@ -73,7 +143,7 @@
     "id": "auto-5755580c17b6",
     "title": "【中学受験の良問・社会】「太陽光発電による電気を有効活用するには、どんな電気料金の設定が効果的？」広尾学園で出た「変動価格制」の問題 | 中学受験塾「進学館ルータス」からの挑戦状",
     "category": "暮らし",
-    "accent": true,
+    "accent": false,
     "source": "ダイヤモンド・オンライン",
     "time": "19:15",
     "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VWm1rcUdxZlpOWjkyenhFdFVrMEwySTJZdU9MY2V4bmRCOTdZYnlsTVlXY1dqVWpyeTA2bjFBbXM2OTR4SjBLSjY0a18?oc=5",
@@ -93,10 +163,30 @@
     "id": "auto-b3fd9eebb5f8",
     "title": "株式会社サンヴィレッジ、エム・ケーの太陽光発電所でFIP転換の契約",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "Dellows News",
     "time": "17:39",
     "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45ZkNyQW5haTlSTHc3MEVHdmFESHVVSU5mTE9yWTVfRERaYThlS2RKcnc4NWtCcUU3TjRFMmJ5SEVPU3VWbjBv?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-1ca043b76ef5",
+    "title": "【再エネ時代の電力インフラ構築へ】グリーンエナジー＆カンパニーとクラダシ、系統用蓄電池の普及に向けた合弁事業の実施に基本合意",
+    "category": "その他",
+    "accent": false,
+    "source": "山陽新聞",
+    "time": "16:18",
+    "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3ZWdVMEZTb2hZM2tvYXp5RWlQcktiYWdkVXJ1ZkVXbUpMdm52RVhxc3ZIRmJBajNhYWhkOTdVamRDMmdXZmhJYXRmSFJVSjdHcndRQWE3dzZGRGM?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-1f292cbe2bc4",
+    "title": "北海道電力。9月発行のグリーンボンドを札幌証券取引所「ESGプロボンド市場」に上場へ。同取引所の上場銘柄5件目。依然、北電と札幌市の2発行体だけ。GX人気の低迷も影響か（RIEF） | 一般社団法人環境金融研究機構",
+    "category": "その他",
+    "accent": false,
+    "source": "環境金融研究機構",
+    "time": "15:53",
+    "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBIeWoyZ2VpdFZRYWtLTlAxdzdQelRhSk9pWXN2OE1USnFVdV9xNm8wWXF6S00zbXdXZWxIaXhLb2N1eVBk?oc=5",
     "image": null
   },
   {
@@ -120,23 +210,23 @@
     "image": null
   },
   {
-    "id": "auto-a90929be1995",
-    "title": "＜画像1 / 3＞ホンダが水素で走る新型燃料電池自動車のリースを開始",
-    "category": "技術",
-    "accent": false,
-    "source": "ウォーカープラス",
-    "time": "13:21",
-    "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yX3pGTHIzR0dBQmszQ2hfMWdwTWhYTk90Zm1WUjVtaVdMM3V0Tno2SlJnU2pkTjd4TkNmSVpyc2tSTDFPWlpfSUZZYklkZ0tNZUVGSVdoLUtoc2x6Z3VJaGNhTFFYTnRS?oc=5",
-    "image": null
-  },
-  {
     "id": "auto-7ae34c204d27",
     "title": "熊本県の県有2施設を対象とした太陽光発電・蓄電池導入に係るPPA事業者に選定",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "Excite エキサイト",
     "time": "12:10",
     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZYjh5QnN0cmIzSVdNTkFSNTJNR1RHcWE3Mmx0U29SdEhNb0FDY0VsMHZMSHhRXzVBWHR4cjJ6NUlVS3NvTk1jVmo3cUd5QmJwdlVtMjlHQmxMdDdQOV93Z2R6YzVDcUJrdG5XbWRnRHNmUzk3?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-0505e1a3c590",
+    "title": "GG Powerの蓄電池が、2026年ベトナム製製品トップ10リストにランクインしました。",
+    "category": "その他",
+    "accent": true,
+    "source": "Vietnam.vn",
+    "time": "11:53",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORWZmVU15OUFKZDVDbXp2MnZTOTUyODRKamRiUGstdzNVSzJGSklWV1d1RkM5WVNCVkp2N0szMFo5bFJ0cG1KelFNSGJZdUIyRS1vdjdWSGRRajRHZEhYdUc1eGttSFF4TloySDZNcGtieVNYclktVF9McVp2UEc0MVBEcW9kdw?oc=5",
     "image": null
   },
   {
@@ -176,7 +266,7 @@
     "accent": false,
     "source": "ニコニコニュース",
     "time": "10:45",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5GbU9tTUJLNkhCM29JM0Z4MlNfRkl5NGpPM3IwSTdmSXVhcTZ1NzVBREpSYm02Ukh1ZVZzdXRIelU0Y0NGM2ZkSk56LUR6aHE4T3FTVDBiQ3EwVjluX19Vbk9ndHlKSWdKMDVOeXJMNG5iME5iX2xEYW9PVQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ZjktOEFZNVZSM25NY2EtemZveFlrRThTVzB2QVBBWXRqS2otMWlwUDJfdWwwTmNpOHZuTXZld21EcWNQZlQ5RTRRaGJwX3NxbnNfUWNMNktCdThtNlpiNTh1ZFpCU0VDT19vb1lud1B2cGRpSEE?oc=5",
     "image": null
   },
   {
@@ -200,16 +290,6 @@
     "image": null
   },
   {
-    "id": "auto-a88a6cffa89e",
-    "title": "エコ革、埼玉県嵐山町で系統用蓄電所を開発・施工。ファイナンスリースを活用した設備導入を実現",
-    "category": "その他",
-    "accent": false,
-    "source": "ニコニコニュース",
-    "time": "10:00",
-    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91S1pmSVUtcWNnTDZScUtNUjBXMVQxelIydWNFZjItc2pXMlV5WTdJS1hMejd0M2V2bjdhblBxNXNBbUpWMC1UZDEydFBrSmJndWo0VmwwMXY0Rmg5T18zTFhtcGtWcGh6NlJ3STlWdEJISFdlSExEeENpbw?oc=5",
-    "image": null
-  },
-  {
     "id": "auto-21858c5d9c2b",
     "title": "FC大阪 2026年 活動レポート｜FC大阪「ACT NOW」｜脱炭素・地域貢献プロジェクト",
     "category": "自治体",
@@ -217,86 +297,6 @@
     "source": "Howl.Link",
     "time": "9:59",
     "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qaldXTkZRaEhMRGdtTVFnMzh5aUsxZnpFVDc4aHJxQUxVQVBfd2k3X09nS0trekNseDVr?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-1e7e6ca7f0d7",
-    "title": "海水浮体式太陽光発電システムの世界市場（2026年～2032年）、市場規模（HDPEフロートシステム、金属補強フロートシステム、ハイブリッド複合フロートシステム）・分析レポートを発表",
-    "category": "国際",
-    "accent": true,
-    "source": "アットプレス",
-    "time": "9:30",
-    "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBEVFhfOWdkdzd4UFFCU2VtRXJJUWs0MHFRQWlvUlNnY0lpZkVlZ2tUdlpmNXhDUlhkUXRWYVhKdERzZ1pKTEJBX2RmME5aUQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-95554befd93d",
-    "title": "川崎市と東芝環境ソリューション株式会社がリユース太陽光パネルの実証に関する協定を締結しました",
-    "category": "その他",
-    "accent": false,
-    "source": "PR TIMES",
-    "time": "9:00",
-    "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pd0l4eUlBNXFJMkRBS3hnWUNjTzhFZ2d3VmJXcFE5cXk0SmFuWFJlQldnMEp5VlZTUHp1eE53aDJBc3lvVjRNNTB0bzFoTnFCUEFMYmhDN3NjSEZQbE5oYlljbGlMcWx1Z0F3?oc=5",
-    "image": "https://prcdn.freetls.fastly.net/release_image/124454/425/124454-425-e51aba3e80ac35af38c74f55abb00843-3652x2483.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
-  },
-  {
-    "id": "auto-4072398462eb",
-    "title": "川崎市と東芝環境ソリューション、リユース太陽光パネルを約5年間検証",
-    "category": "その他",
-    "accent": false,
-    "source": "Dellows News",
-    "time": "9:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5wWm1Rb3BNN3l5Zk5FQUdKRUlsY1hnRHB1SWpJVHhqcnBLQ2xFSHBiT2RtbXd5dHpBenA1dzJTR3dFcGE4Y293?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-a9da89413f32",
-    "title": "蓄電池は容量だけで選べるのか――NITEが示した安全性の新しいものさしを読み解くウェビナーを開催",
-    "category": "その他",
-    "accent": true,
-    "source": "イザ！",
-    "time": "9:00",
-    "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41N0NkM1R4TzRHaWxIMlppSFJPV1ZfU0F6RllqclBQVmQ1WDF1OWpxTG9XNDlUMldoSmJfcFE0WV9GRTJLWmhpSjBiNWZ3TlFQVDFvRW8wWkw1Z29GUFB3TW9wRHZOcTZxY3dUU3EyczlvSzNUUEtOcTh3?oc=5",
-    "image": "https://prcdn.freetls.fastly.net/release_image/181124/323/181124-323-cf9e7edf0c5a9600a28a98f77a792748-1672x875.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
-  },
-  {
-    "id": "auto-1bd79e98dd39",
-    "title": "【進能服 FY2026 Q3 決算説明会】太陽光発電売上高が前年比5割減、第3四半期累計の赤字は6,000万台湾ドル超 進能服は2027年に「深く、精緻に」へ転換し地熱に賭ける",
-    "category": "国際",
-    "accent": false,
-    "source": "BigGo ファイナンス",
-    "time": "8:24",
-    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIV2tNbTFNei1YNnRBakZDUnpqTlBRVEF4ZU14dG5TRUdYR1VFTnJXTEtCNjhzeXdpTjNFa2h6NkJOWHk3cVV6V3FzLUZnbW1mTG9YSlZuUkRxdnhXZnZmVA?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-e6c94b165701",
-    "title": "山梨県の燃料電池バス、2027年1月から東京都内を運行",
-    "category": "技術",
-    "accent": false,
-    "source": "Dellows News",
-    "time": "7:46",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3NWxZWl8zVWo5Z1d4bi1xMEhxSF92UU9TWUtLWkhIYmZvT0FjeVNNUDJmMTJweUE1aW80dVJDQ3BFcTRneVk0?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-aec1da1bab49",
-    "title": "株式会社Lister、洋上風力関連企業データベースの提供開始",
-    "category": "その他",
-    "accent": true,
-    "source": "Dellows News",
-    "time": "7:22",
-    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9kUjhBYll1RzBOdW5FSFJRXzNMUWdfbngyNy02eWpSOWhoUUc1SGNVclYteF9iNmk1UFd5S1VxenZteV8wTjFr?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-a5c9836d6224",
-    "title": "中国工信部、2027年の生産能力調整を定調 国金証券「太陽光は既存能力の退出、リチウム電池は増産ペースの抑制が鍵」",
-    "category": "国際",
-    "accent": false,
-    "source": "BigGo ファイナンス",
-    "time": "7:05",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93eUdqQTVnN3B4Zl9pZVlOd1JmdVltaG53MWpwLTc4b3NkN21IVVREYnBpSkR3WE9UdzJrbzVqaTZYYlJaXzFxZlh4Rl80VXJsdlZhYkFNMGVTQ0F1c3pvWGtfYWJuaEMxOW9DMjhZaU1fN0x0?oc=5",
     "image": null
   }
 ]
