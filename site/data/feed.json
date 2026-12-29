@@ -5,7 +5,7 @@
     "category": "国際",
     "accent": false,
     "source": "PR TIMES",
-    "time": "23:10",
+    "time": "5:10",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000180.000122970.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/122970/180/122970-180-91169e01f06bd39e0afad83277c8987b-1299x731.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
@@ -15,7 +15,7 @@
     "category": "企業",
     "accent": true,
     "source": "PR TIMES",
-    "time": "23:10",
+    "time": "5:10",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000060.000195288.html",
     "image": "https://prcdn.freetls.fastly.net/release_image/195288/60/195288-60-885371911819423bac9b67047a782c10-2400x1520.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
@@ -30,23 +30,63 @@
     "image": "https://prcdn.freetls.fastly.net/release_image/92280/103/92280-103-1c8d6cffb9fa2d182c8c6b6bcfca19da-1672x941.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
+    "id": "auto-9a64ed163444",
+    "title": "｢地熱再興の条件｣、再エネ確保へ熱視線 連載まとめ読み",
+    "category": "その他",
+    "accent": false,
+    "source": "日本経済新聞",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JelhIemc2SnVKV1FVdFZDalllS0FhN2tLQnhySDgtVF9LM0o1V3phNElCaHVBMXlTOXpJeERreWV4TnBicmgyWjlRd05mNUpvbzVrNmJ6aUNOYlhKTlFjeDJFLU9nMk9ZUzRrMmxWeDV2bGVVTW53?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-8b87b21f70da",
+    "title": "洋上風力､丸紅の秋田「風車稼働は想定以上」 まとめ読み",
+    "category": "その他",
+    "accent": true,
+    "source": "日本経済新聞",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMWpVTXUzc1EyMGxjdmptWUU0VU02cTk2TTVOMkRTUnI1UWlnci1uZmxFbkZJUmpNZ0o0VHNfbTBLY29XLTlrSlk0VWNVcDhiUXZLaWNkWmszS2lZMjlVelJYa2FpMkJMY1VIZV9TQVhyLVluOWg0?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-0780020fa031",
+    "title": "ヨウ素用いた電池普及へ 規制の一方で新技術開発 注目浴びる太陽光発電 【２０２６年ちば回顧】（４）",
+    "category": "その他",
+    "accent": false,
+    "source": "千葉日報オンライン",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xMlowbzJlWWcwSkFrOEFNRWFnU2ZTMVRwNGthZnE4YXRPbFBMR0tiTjZZYjFXa0tGZ2l4dS14eFVGYXdxTkVTSlBvT2RlYnZQYjZhejZSVTk?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-486f01811d7a",
+    "title": "電力大手にデータセンター特需 原発・再エネで新たな供給手法",
+    "category": "企業",
+    "accent": false,
+    "source": "日本経済新聞",
+    "time": "20:00",
+    "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92cW92dHBDQjhpelRQbU1QLW1Zb0VkeldwbXFqYWQwYjl2YjViWVFVTV95Smwta2V5UnI4VEtEQlg4ZlJUWUlJQ3p4RElnMXFOLUNIc0NtVzNUckF0a2g0MFBRcDRibWZuOXMwS1AyRjEwaEJiR2IxS1NWUU9sZw?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-0e0cea9f59cc",
     "title": "オマーン、ドゥクムでグリーン水素プロジェクト2件の事業者を選定、国連気候変動枠組条約第31回締約国会議（COP31）で第4回「グリーン電力利用型データセンター向け水素オークション（Green-Powered Data Centre Hydrogen Auction）」を開始",
     "category": "技術",
-    "accent": false,
+    "accent": true,
     "source": "北海道新聞デジタル",
     "time": "17:01",
     "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUpudXZwSTlDRGFCemVveHhIbGFWNzhxMkpOWDdHa1Bockp0bHBCaGRZOU9EellWMHVSR1dESm1HSHl5ZjZmR2V6U2NlZ2dSU2FGUWVlZTY3X2VKaW1CQ0lZcjkwNHp3WmFKaTFFQUlYWDNCX0cwcjdUcW03R05KbTdYaUk3VnVZ?oc=5",
     "image": null
   },
   {
-    "id": "auto-3169e1adcdf0",
-    "title": "ベトナム北部における太陽光発電の自給自足体制の構築：",
+    "id": "auto-2b46a79b7027",
+    "title": "年末年始に家族で話題になる空き家・空き地、グリーンエナジーが買い取り。太陽光発電所や系統用蓄電所に再生、特設サイトを公開：山陽新聞デジタル｜さんデジ",
     "category": "その他",
-    "accent": true,
-    "source": "Vietnam.vn",
-    "time": "14:42",
-    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONzVfTUFJdFZNRVJEVHpiX3lkaTFfa2hoMDRpOEk3YXdvb3Z2QW4ybUFVR3pUUWxzTTVqZXJJVVB5LVE4dTVmdU1UR2w2WHY4Vml2UWxCQ296X0gtRHBsZ01zeENSaXhRaW5YODR6dnpfN0FGaVhfS1NzOVUtNktPZ1Fn?oc=5",
+    "accent": false,
+    "source": "山陽新聞",
+    "time": "15:45",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VcllZSnNkVVRHQVplczZNaHB4X09ESjFCTkpKcUlWNzE1UVVEQTM0ejA0a3p6aFpjVWtIdGtjNWhQNFRpZUNaNVRzYzZ6blh5bzIyUGptWFoxUlYzWHYxR1VVTUdMQUE?oc=5",
     "image": null
   },
   {
@@ -63,7 +103,7 @@
     "id": "auto-81060404b5f5",
     "title": "福莱特、31.25億元投じてオマーンに太陽光発電用ガラス生産拠点を建設へ A株は8.94%急落",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "BigGo ファイナンス",
     "time": "13:55",
     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nbGd3S2FDTXNYU1ZOUGFwcmRIR29tSVRkRUlLN0F6OUM1WjF6QU9UbEVGelU4SUlvR2xkVzNtSmNEbUpmVmxwTzh5dUVoOHU1TFVJSmhJOHlmaFAwYWpkR1p3aWFiZl9yUDdCVlZzLXdpYUVU?oc=5",
@@ -73,17 +113,27 @@
     "id": "auto-f4204c23d87f",
     "title": "「やらなくてはいけない世界」早大教授が語る脱炭素と経済成長を両立する“GX”の重要性＝静岡市駿河区",
     "category": "国際",
-    "accent": true,
+    "accent": false,
     "source": "TBS NEWS DIG",
     "time": "13:21",
     "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XYjJ5M0xjQU1HNWhscWJpNDZkTjFpX3Z6Qm11aFlUMGkyQnJvaV9leHlLN0Y2TmEtUE5hTVVBZTk0QThSY3U2MGJxbVdWczgxcjVYdzVCcUNpVjI0WUg0?oc=5",
     "image": null
   },
   {
+    "id": "auto-49bddadba9f3",
+    "title": "カマウは海洋経済から25,000MWを超える風力発電の可能性を解き放つ。",
+    "category": "その他",
+    "accent": false,
+    "source": "Vietnam.vn",
+    "time": "12:31",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTVRYcDVUZ19iNVNIM2VrRFBMNHZ0YURhSDMwR2dKRHhnNloycnFYaXVPOU5oaXJIaURHaXluOHVOSm54V3J1NUlhSjJQSW9BdkNqWVNySmNiQXVyVW5sNjVTRjlKQ2c5cks1T2FkdENKd3lSaFEwbkFnS0k0UEgtNHhTMDE1UlNXZHdOOXpHYzdIbUdtRVE?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-f51abd0d52f9",
     "title": "再生可能エネルギーとインフラ改修が追い風、排水用ジオテキスタイル市場は2035年に向け拡大 - ニュースと統計",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "IndexBox",
     "time": "12:21",
     "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORlpEZVJwc09ESU1QbUp0WGRCdmtDM3V0ZDU2ODR3MF9MOGxQMWFGY2MtQ3pON1JaM2M0bVNqR3FsZHpNNV9lY3pfZlBiTHpYQUl6b0xhbHJEcnJkamVRUWw0eHZDNzhDOVJxVmR2ZzRyUGVoZml1ZGpxRi04SkF4V19QNjI5b3I1ODI0ZHBGRWVpdF82V1NMbFcxdDg4SFBaRWk2T0lyRkNlZ1VvbEVkV0xSR19lWkZuY1JLTnBWcF9iaDhPZHlxLVQxNl94dVFWWW5XdFFuRVQ0NjFJODBaWGxB?oc=5",
@@ -103,10 +153,20 @@
     "id": "auto-00d15452bbf5",
     "title": "台湾の台塑新智慧、水素バス向け電池で参入 初の台湾製都市型モデル公開、自製率5割超",
     "category": "技術",
-    "accent": true,
+    "accent": false,
     "source": "BigGo ファイナンス",
     "time": "11:05",
     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fV21QajVWM3I4cUdyeko4UkNWMWJuN004TlBZY1ZDOHEtRnpBUFdWdGtBdjlqdUdvaVNHVXQtdGptZHYwSU1ZZjg5SEhRUzR1QnNNdVRwLUhpNkJaemhaRWpQa2Z0VERlVm5CMVJCZ0c3RW5z?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-d200e73a3ff0",
+    "title": "画像2 / 4＞電気事業連合会の新CMに女優・今田美桜が登場！電気の脱炭素化や安定供給確保の必要性をわかりやすく紹介",
+    "category": "その他",
+    "accent": true,
+    "source": "ウォーカープラス",
+    "time": "10:57",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KYlRUczl6Q0Z1RFAxVHk4ZU13NjItS3BpSmN1SnFvU2lqWHEtU195LUlHXzlIY0l2RTNsbUM3YlJIdEtibmJlT3dOS1pEQVJRRGs3ZUM2Wk1TOFRTNVR6ZmVXRjlqMnVISW9wWnV3?oc=5",
     "image": null
   },
   {
@@ -190,10 +250,20 @@
     "image": null
   },
   {
+    "id": "auto-2fb7c2856575",
+    "title": "【ズームアップ】三井Ｅ＆Ｓ玉野事業所長・匠宏之さん 効率生産で脱炭素に対応",
+    "category": "その他",
+    "accent": true,
+    "source": "山陽新聞",
+    "time": "7:16",
+    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RS2NILUpEeXdCUVNHQXc2T2tQdE9RNTZPR2stTTdyblhjZVdGazVGYXVIc2pyanV4cjJ1LVhMbGRmSVU3MkhKR2lOUl80ZnhZMVE?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-289b82fb8cc3",
     "title": "従来製品の半分程度に小型化 蓄電池「メガパワー２５００」 パワーエックス、出荷スタート",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "山陽新聞",
     "time": "7:14",
     "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tNFhKekpTZzl1RlNqTHlST05TTmhUcnJpZElINkp4SUNlWE9MbXVfbTFnUXl3Y1hDckNBWHN2R25MR0QwSEtOT0VvdFVtWEZtbS1kTDVKemJSYUtTQVhz?oc=5",
@@ -210,93 +280,23 @@
     "image": null
   },
   {
-    "id": "auto-8d555186447c",
-    "title": "脱炭素経営へ講演や事例発表 １６日、岡山でフォーラム",
+    "id": "auto-12ce8b3276c1",
+    "title": "香川県土庄町、百十四銀行、バイウィルが「カーボンニュートラルの実現に向けた連携協定」を締結",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "山陽新聞",
-    "time": "5:40",
-    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tbmVxdkVRbW9LcG45aUdld0gyZFliWWQwbDJzdnFnREtwdjBYcU9ta1FyLWJlQkgxa0ZqOUVwb1dzZXpYUkF1b1BHZEpfZ2tHSkRIZ2lWQXRFUkpLNkZWTkgyUDdMaU0xYjNqQlAtQQ?oc=5",
+    "time": "6:55",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HQnhabDY5bThNeTlkUk9kU1FpZVQxVlRiZXU0ZkJKZ1hkdFd0SG94VXE0WjlRMFRkUEtCYXZhc1luV3NoczY0REt4cnhSUE1WcTZVaUJJOVFkbmJfTUdkM0pQSUZwWGc?oc=5",
     "image": null
   },
   {
     "id": "auto-4dcef6c657a9",
     "title": "2027年1月までに、太陽光発電システムを設置する家庭を支援する政策を早急に策定する。",
     "category": "暮らし",
-    "accent": true,
+    "accent": false,
     "source": "Vietnam.vn",
     "time": "5:23",
     "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWxDRGx3eU13X2tNZTZBYTdrYVZ6eUdZYS0yLUJVTDdHYTNHTnZuNV9KYjBsWFk0Q1R5TTR6VENOWGtCTUp6eGR5Y3B2M2ZCbWRoeGxBYVRpYlVlaHlBckhfaWZTbFNibldVSTRCZVRiaklyMEstQ01fN3JkOGdqSHhSODlaX002RVU1SDA2VmV1TDdlb1Y4VWIxSFNxY3JxZm1IYnJuakxHN3J5NDZwZHFYV19jVlkwNG8zTENB?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-03be170ad2dc",
-    "title": "タイグエン省は、太陽光発電システムの設置に対し、1世帯あたり500万～1000万ベトナムドンの財政支援を行う政策を承認した。",
-    "category": "その他",
-    "accent": false,
-    "source": "Vietnam.vn",
-    "time": "5:17",
-    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOS1aT2ZVT3dPVF9RYndxM09Od2FoTHR3WlMtdWhsdXJlNXdfQlRDUi1aelpxWGl6V3l1eFpzcjVfNjhXNlZrU0xta18xLTdXSFFuVy0tajB4elpfejdha0V4YXJrZE5QUUdzSzZ1Z1lzZXI4Z01MMGxzSHNxUEl4UVl5ZDdvWWVmZGhYYkptMGNDaHhoZFI3alUwTnpvWUwzXzNfaHQ3RWM?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-a73ec438cc36",
-    "title": "タイグエン省は、家庭の太陽光発電設置を支援するために約260億ドンを割り当てる",
-    "category": "暮らし",
-    "accent": false,
-    "source": "Laodong.vn",
-    "time": "5:14",
-    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdjNUT2lFWV9JSDFfREZRVzNXUmtxa2FJZERsT1R1Q2tZakdUT0t0RVAyVlZMRWZON29FQVZkM1B3RWMxXzhCbGtNLXVVVldSaUVtQ0tMLWVndnlGdzhNdHFJTEtVOXh4X056QTNDSHBubEhqNk15alBaRkloY0IzRzdxWjhoWHA3RjJRNHVUZllzdHh4N0VjWkJGdWpvUC0zWEpja2RQMG5pdXRaRnE2dQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-1e8beb5d9b71",
-    "title": "PV GAS CNGは2026年の事業計画を上回り、2027年から水素の供給を開始する準備を進めている。",
-    "category": "技術",
-    "accent": true,
-    "source": "Vietnam.vn",
-    "time": "4:40",
-    "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLXo2cDZaVjVLMmp6cVlEYXVuaHFTUGpETmJWTnl4ZGpKRXNVZ2JPdnRsWVpsemE5Z1F4VHpoMzhFNVM5VzUxOFpmT0xKdEc4Ni00U3pFVWp3WFZFR0pNVEpGT25USnBlcExmVE45U2dvMV9od3FaWHdmZEVtS2FEZlFBZVBjWDlLMnpnakxfejExekxWcUpodXhXYVlCN01MNXlaZw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-3f4d28d6fa47",
-    "title": "【写真・画像】洋上風力「重点地域」検討 政府、需給施設を集中整備 | | 全国のニュース",
-    "category": "自治体",
-    "accent": false,
-    "source": "佐賀新聞",
-    "time": "3:44",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwOUhLajkxWUprQXdfakRISUtRbllMaU1YLTVrYk5zVEhZREZ0b0RFLUhtYTYxRDh4bXY3LWVjMVV1TjQ3MTkxdmEzdXZSSXBfMWpZeTVMQlFlT3pYY2RoR0FmNG0?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-03832a09fbfd",
-    "title": "【UAE】ドバイの再エネ比率25.8%、2030年目標を4年前倒し達成。新目標39.8% | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
-    "category": "国際",
-    "accent": false,
-    "source": "Sustainable Japan",
-    "time": "3:16",
-    "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vQ0UyQkczV0cyY0xzbC1rVEItcE9tdTFYeGlYRHBrYmJKMTBTTlpldEJvOXdna01mSkV3YXEydUVtRjNaSnY0RTdhNnhCSWZieEEzMUp1ZEFxRjRLY2k2aXRnN3Jacml3OEN1dEF3aGdQYmRaX3NB0gF8QVVfeXFMUFV4VnFwS2tPRTJvckVlWHVfNG9CdjBTdHJDaFJjTHhVQ2Y1bFdvcURoSUc2X19nVVdqNEdBSTRMMl82MmpBaU1ORVpqa2t1WEQ1cW9YYjYwRVNVRUp0STh5UFpFaXdCTnlneS1jZWNuVmZXZUZOSGNSdTdwTQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-103d07963d6e",
-    "title": "世界初、アンモニア100％専焼でエチレン・プロピレン製造。石油化学のカーボンニュートラルへ前進",
-    "category": "技術",
-    "accent": true,
-    "source": "デジコン",
-    "time": "3:02",
-    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82bHJpTGdWejVVZWtVSjNVZURiUlcxcjRBMk1LX05XOW1KT2tHQTZyNks1TGtXYlJLTHZ0VU5SOXR6R3BFMG5WRFFVczYyS2lCVFNF?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-6412e4a534be",
-    "title": "韓国、再生可能エネルギー6.8GWを前倒し接続へ 2030年までに変電所113カ所新設、3兆ウォン負担",
-    "category": "国際",
-    "accent": false,
-    "source": "BigGo ファイナンス",
-    "time": "2:05",
-    "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NalVuaEZEQ2h1aTZTbXNvaFhGd0xrYjV2ZUwwTnZMVHptd3lTZFN6WHhEX1lQa0JYT2l3SW01azRuaWZlX3h1T2VkcTRmTC1LZHJSSmRhQWwzS1pzN1EtME9aZzZUOUk2UDZmbnRHbUt4czJV?oc=5",
     "image": null
   }
 ]
