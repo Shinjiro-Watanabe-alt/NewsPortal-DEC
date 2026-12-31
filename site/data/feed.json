@@ -20,6 +20,36 @@
     "image": "https://prcdn.freetls.fastly.net/release_image/193143/15/193143-15-9e2a1e279de50995d36449afdb51d231-2400x1260.png?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
+    "id": "auto-db1a1e61865d",
+    "title": "【家庭用脱炭素ソリューション推進】",
+    "category": "暮らし",
+    "accent": false,
+    "source": "ガスエネルギー新聞",
+    "time": "15:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmSFRhRU1YbWQxUVQtaTE1MUZ5ZE0tTERGSFdIcjk3cWV5dFlKN3Y3T3dJSW1uclFmMFJyTVpZY3VMVkxkbWhhS0NxM3RRNXlXY3NrcQ?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-7e2b8d0246d4",
+    "title": "カインホア省は、太陽エネルギーを利用したグリーン水素の製造を試験的に実施している。",
+    "category": "技術",
+    "accent": false,
+    "source": "Vietnam.vn",
+    "time": "14:12",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkdSb1drOTJ1MEtvQVZrZlpHb0FYbllIV3ItZF9uaklldWU3Ny1DSDFKQnQ0VGFBRFg4NlJ6azFWWmRoNTJmVkZObEJJa2xWMUV5c0tzZGl3bUR1bFFtYnlIVXdqby11bFVVX0x6c1o4RE5OQy1IVEFGaTdsb3oyR2xndjRULS1FSEZ6MU9jbXJQREVa?oc=5",
+    "image": null
+  },
+  {
+    "id": "auto-fc6539c9843d",
+    "title": "日野『プロフィア Z FCV』第1号車、日本通運が導入…国内初の燃料電池大型トラック量産モデル",
+    "category": "技術",
+    "accent": true,
+    "source": "CAR CARE PLUS",
+    "time": "14:00",
+    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aOXRhcG9LTGNRV0YyZ2V5dmZKVlNaV2NJYUVlNl9FS0QzWVFybktMRTlKRWRZRHlpeHVZX1VuQ3FkZ19TcDZqWVJ3SjJRclhxVEtoc3dPSmpkTUZRTXVPbXR3?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-d2e912b73568",
     "title": "Earth hacks、kotohaと協業し、世界のことばと脱炭素を掛け合わせた体験型企画を展開",
     "category": "国際",
@@ -30,10 +60,20 @@
     "image": "https://prcdn.freetls.fastly.net/release_image/122970/180/122970-180-91169e01f06bd39e0afad83277c8987b-1299x731.jpg?format=jpeg&amp;auto=webp&amp;fit=bounds&amp;width=2400&amp;height=1260"
   },
   {
+    "id": "auto-4cdf324b31f9",
+    "title": "【写真・画像】排出枠市場、来年１２月開設 ２６２社が対象、脱炭素 | | 全国のニュース",
+    "category": "その他",
+    "accent": false,
+    "source": "佐賀新聞",
+    "time": "12:53",
+    "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oY1NGTWJzcnY0bl9xTGk3VVF2NmI1OEtGX0NGeERRYmU4YmhjUElHN0J1NEVibVgxQmJlYTMtZ1NqUEpBUnYyazZQZ1RMLUZ2WmdsM0RWVUUwMUhWOUE?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-5bfa069e4d5f",
     "title": "画像 | PBR1倍超え定着へ､戸田建設コーポレート本部長が語る政策保有株500億円超売却方針と洋上風力への期待",
     "category": "その他",
-    "accent": false,
+    "accent": true,
     "source": "東洋経済オンライン",
     "time": "11:03",
     "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nT2pEMWVRcE90bzh5Tk5kNDZ0YmJzYldRVFlGTUtJbWRDSFlTZkFyNTR3YTRnUXc4cGVOZVZsWmM1dkpMd2VPaEdUS0tvQkh3eHZ3UW1pdw?oc=5",
@@ -43,7 +83,7 @@
     "id": "auto-3b22e674cb63",
     "title": "仙台塩釜港が「脱炭素港湾」認証取得 荷主に選ばれる港へ、環境対策アピール",
     "category": "自治体",
-    "accent": true,
+    "accent": false,
     "source": "河北新報オンライン",
     "time": "11:00",
     "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYkstenppQ29ZOE54OEFVb19seFFYUFEwUDA2bHM3b21ZTUZJeWVtTUZPaGo1S0hOMnVJNnVzYWt1eXJVLWdhYkloa0NiYndGTFJtTmtDSGdFU0k?oc=5",
@@ -63,7 +103,7 @@
     "id": "auto-9aafffe56478",
     "title": "再生可能エネルギーとは 日本の主力電源へ、水力は安定発電に強み",
     "category": "企業",
-    "accent": false,
+    "accent": true,
     "source": "日本経済新聞",
     "time": "9:23",
     "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZUHZiVl9NRl80QkUtTVpPYnk3Y0xXR3RCVndILVVjVW5hcjNpemNVMUUxN2s2WmEwTzVTSjZsNTFuQ0UzRzQzQWJ4NHN1eGhxdUVBYUctZ2NnY2phMk5peHlsSFFRU3FMU1RBQg?oc=5",
@@ -73,7 +113,7 @@
     "id": "auto-2c9b14215e56",
     "title": "石破・菅の「再エネ＆観光利権」を粉砕するニュークリア・ビット連携――原発21基×海底ケーブルが握る対米ディールの切り札",
     "category": "その他",
-    "accent": true,
+    "accent": false,
     "source": "Howl.Link",
     "time": "8:24",
     "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xblZQTHBpMFlpQk9JZGthVnlwSV9OZnBITWtWYzk4a1VRZkFWVkttSzhNREtsWnZsc0VN?oc=5",
@@ -93,20 +133,10 @@
     "id": "auto-878d75bc0352",
     "title": "洋上風力「重点地域」検討",
     "category": "自治体",
-    "accent": false,
+    "accent": true,
     "source": "福井新聞社",
     "time": "6:33",
     "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01cXBDZTV4QktvLUsxVFRSVS1yT1ptWVlNNDdEM05TV0RWWnV5S1ZBVENzbE1pMXhiVzRweURQcEx1UTA5M3lhTmtSQnQtT1hGdU1rNThwRF9lT2NaNTJSLXloZEktQQ?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-1cbf3a8b93ef",
-    "title": "風景の価値は移り変わる 写真家・逸見さん、再エネ開発の在り方語る",
-    "category": "その他",
-    "accent": true,
-    "source": "秋田魁新報電子版",
-    "time": "6:30",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1taDcyN25nSThQenliWjVveFlBOGc3aF9nSFJwdlhGeF9mamlQWnp5NG1pZEI4NVBoRlRQZzNPQkFRVjEwTmJuN0o2MklOTzlpYUNXdE83VW1TbEQzUm9JWnVn?oc=5",
     "image": null
   },
   {
@@ -140,6 +170,16 @@
     "image": null
   },
   {
+    "id": "auto-1ac75768545a",
+    "title": "バディネットが中央区保健所でブラザー製水素燃料電池システムの設置工事を完工",
+    "category": "技術",
+    "accent": false,
+    "source": "Dellows News",
+    "time": "5:05",
+    "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBzMGFDM3Y3S0pZMFF5NTRnVTVhVTd5TXBaZ1RfdW5adUpGUFdKQ0dJSTdYTHhnSHlVX2NBTE12bDZlMWcwMHRr?oc=5",
+    "image": null
+  },
+  {
     "id": "auto-905ad61b8ccb",
     "title": "再生可能エネルギーに問われる「地域との共生」バイオマス発電施設の周辺に散乱するごみ 住民が不信感（福島テレビ）",
     "category": "自治体",
@@ -153,7 +193,7 @@
     "id": "auto-e94144955a25",
     "title": "老朽化で廃止の危機迎えた東電の水力発電所、脱炭素電力求めるグーグルが救う",
     "category": "企業",
-    "accent": false,
+    "accent": true,
     "source": "読売新聞",
     "time": "5:00",
     "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40V0lQN2JHV3pwNE00cUdLNktjSDBhSmVjaXNxZ1lHN050Y24xVmQxeTdPd0ZHaTJGY1lwQUxqaG5Cc3BjUUVTa0FJclJTYWVwS2lQTHE1VkdmUE9EMkFOUFlKb0Q?oc=5",
@@ -163,20 +203,10 @@
     "id": "auto-1eaaaf720f84",
     "title": "韓国Lotte Group、AIコマース・バイオ・銅箔・水素で目に見える成果…新成長軸を固めるか",
     "category": "技術",
-    "accent": true,
+    "accent": false,
     "source": "BigGo ファイナンス",
     "time": "3:55",
     "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhMnU5NjB1eFVnZC1GOU94N2s2SnJ3cVgxQ3k2cWhxYkFLTm9XZnJacFFxV1ZDdERENXNCbk9aQm82dVJDZGpELUgydnB6UjQ4WjIyTzZQRzN2Y1YxR09WeWd5YkdBT1JYcUFMbENKeW9fU0wx?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-4cdf324b31f9",
-    "title": "【写真・画像】排出枠市場、来年１２月開設 ２６２社が対象、脱炭素 | | 全国のニュース",
-    "category": "その他",
-    "accent": false,
-    "source": "佐賀新聞",
-    "time": "3:16",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96MEJCVk9ScHpMUjNnZkt2WG16TFhkYm5PbjBXenh3TFYyQkotdTRiRmVqYnZRODRMSi03eVloTUpVaTBGTUN1ZFR0OUtZU2RZdXFqbDhHXzNwcnhFc2JJLUQwZm0?oc=5",
     "image": null
   },
   {
@@ -226,7 +256,7 @@
     "accent": true,
     "source": "ニコニコニュース",
     "time": "1:21",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11QWFEclNhajctSU9aeXA2M25KZEFfMGowNFJLTlg1bEE1U01DM0FES05RaXN5TVZkejZUSGFzcHZYVnpUUWtXNTRRbWduSERrZkNTMHdOdFNqSUVjMm1SMWVEWVAwZmVTUm9jQmM1ZllWbF83dEE?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxb0FrLVE4YUxVeDByZndBTXlQRWtUNnZ6cFBiS0k2cGdzTU9NQ0RmQkw5bnZxR19CN2t3V3ZqdnNMbjFuMFVNOG1GcHFkcklraV96UA?oc=5",
     "image": null
   },
   {
@@ -236,7 +266,7 @@
     "accent": false,
     "source": "ニコニコニュース",
     "time": "1:15",
-    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tZTVPT3pRX0JsZU9tVVJMOGdVU0dPN1NUMlNoLUxwanRiQXYwYUpTZ1lITzJoN3hzcnFWSzhNdVNyUS1jZlFtS0pZcEVHYjJ0MU5KVjJQbElqOFhwNWptX0hxZXFrT1d3aFYweDhwbkxUMnpQQ0E?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0SnRELVExdThHQjY2Tk9pY2VMUlE5Y2VvTEROTEEyVVNHSlEtd254WDI2UUlWaDl6bFRIdEZQc0dmZ1IwNGdLcEo3RG9hbHM0QlJuRw?oc=5",
     "image": null
   },
   {
@@ -260,43 +290,13 @@
     "image": null
   },
   {
-    "id": "auto-8849b837b8e1",
-    "title": "中国、太陽光と風力を加えた巨大発電拠点が24.5GW超に 出力の変動を水力でどう補うのか",
-    "category": "国際",
-    "accent": false,
-    "source": "XenoSpectrum",
-    "time": "23:17",
-    "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xT1hKcjlFVWhWSE5kbXJJbnhJT05yWTc4alE1dkUzNzZ3dm8zWXNyaFRJbzdOT29zREZGMU9NSnlXTTlhejViMXlSV0hwWlRfV1pJcEQyVXExUlFTUndQR2FYdzl1Zw?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-12ce8b3276c1",
-    "title": "香川県土庄町、百十四銀行、バイウィルが「カーボンニュートラルの実現に向けた連携協定」を締結",
-    "category": "その他",
+    "id": "auto-1fcd730d5a53",
+    "title": "水素電車、２７年度末に営業開始 ＪＲ東日本、鶴見線と南武線で",
+    "category": "技術",
     "accent": false,
     "source": "山陽新聞",
-    "time": "23:08",
-    "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNHpQc0QxaWx0VUhyak9XUHZQYjBoWHpqcTBzX0piNVU1SmladFJRWmd4NnhKR2ZXVGM0M0NwTl8yTzVObzFLSWdacW1OZ21ldUE?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-b338f8d67aff",
-    "title": "いまのエンジン車にこれからも乗り続けられる夢の合成燃料「e-fuel」！ 生産時の電力消費といまのガソリンの5〜6倍もの価格が壁（WEB CARTOP）",
-    "category": "企業",
-    "accent": true,
-    "source": "Yahoo!ニュース",
-    "time": "21:30",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRHdEb1RHT21Gb1dmT0hJTi1wLVp3MXNkYnlzT1YwX3FXWW93bGVyOHJQV2FFNkVkMS1tU0tzVnVGcUZSR2JIc1R6c3BCRHhsVFNLN25NbUc0QTk4bVczdmhnYVFwWFZPV3dCcWlmOXd0Zk4tMTI4NTR3cjBHWjg?oc=5",
-    "image": null
-  },
-  {
-    "id": "auto-abceb59831f1",
-    "title": "国産ドローン本腰・EV補助金…2026年に注目を集めた「産業政策」記事３選",
-    "category": "その他",
-    "accent": false,
-    "source": "ニュースイッチ by 日刊工業新聞社",
-    "time": "21:01",
-    "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9qSm5DeXlKSkRwUDJzaUs3RUJXV0x5WC1qVkN5RlRvVEd4d09sMzZ5alVKYk9VeFd5M3NEM3NhWkU4Zw?oc=5",
+    "time": "23:17",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUHd4M3BzMnZLel83aFJMMkhIdDdPbklBWE12TGZTbkFVaXlrWTlvS3JZbW1DQXFZT1lQS1lmcGI3UW90dDlhbjB1ZUxXY1lMMTRFQXR0STdjUGNrNTdzaVhqQ2hhR3EtY1VHbE90S1RQNEQ0UDBlMEhObEstbjB1STNn?oc=5",
     "image": null
   }
 ]
