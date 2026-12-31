@@ -23,8 +23,30 @@
   },
   "headlines": [
     {
-      "id": "auto-822eb7326c39",
+      "id": "auto-bd5e336d8d5d",
       "rank": 1,
+      "title": "［地域とつくる新産業］脱炭素が生む好循環 –",
+      "category": "自治体",
+      "source": "電気新聞ウェブサイト",
+      "time": "12/31(木) 21:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUWnpQaTRySVVLcVhoTDMzcDdYTnVrQ0FfUUxYbjRmMm4tNUZPc0w2RGZZb012aHEtTGQzU285RnZRUzhSQnR1V2laakpNeU14cVFHSkw1UQ?oc=5"
+    },
+    {
+      "id": "auto-da3fd037630e",
+      "rank": 2,
+      "title": "洋上風力は勝負の年、再公募の入札焦点 2027年を読む",
+      "category": "その他",
+      "source": "日本経済新聞",
+      "time": "12/31(木) 20:00",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyV1dJZU9qZm5DTlN4endRenpFOUpDT3g0QTRmTGRVSThwa2ZCS2JGR0hPZHp1ckt3RUhZeUU5WnFIeXJ1Z0lPLTBSOWdNal93SldfSmFWdUlNZmlkaUNPakItQmw0TVE3TkkxWWpfV00yZkZDSmpR?oc=5"
+    },
+    {
+      "id": "auto-822eb7326c39",
+      "rank": 3,
       "title": "BALEEN、需給調整市場の「電源種別の内訳」を公開 複合商品の蓄電池、落札量は83%増・概算約定金額は32%減",
       "category": "企業",
       "source": "PR TIMES",
@@ -34,81 +56,59 @@
       "source_url": "https://prtimes.jp/main/html/rd/p/000000015.000193143.html"
     },
     {
+      "id": "auto-62fe80cf8103",
+      "rank": 4,
+      "title": "ホーチミン市は、屋上太陽光発電システムの設置に対し、1世帯あたり最大3500万ベトナムドンの補助金を提供している。",
+      "category": "その他",
+      "source": "Vietnam.vn",
+      "time": "12/31(木) 18:05",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXBlaTA5VG5uVG5jdVkwT0lHeWpiTjJHZHMtemZHVW82aGlEblo5V3k1WVRzVEJtdVdtVTJwaVR1c2VuVkljazBiempPeE1OQS1WbWR0cUY0UmlQY2V6UHg4OF9NdFpxYXM2Q19UaTNiZUhvRllOQldzNVdScGpUWDF1cklVbGQ5ei1NSzA3TFN1U2xmTzJSUE55WDNkQQ?oc=5"
+    },
+    {
+      "id": "auto-18c6ccef432c",
+      "rank": 5,
+      "title": "昨年の中国経済：ロボット産業が隆盛を極め、砂漠地帯での太陽光発電が注目を集めた。",
+      "category": "国際",
+      "source": "Vietnam.vn",
+      "time": "12/31(木) 17:56",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFR0cFRMRDFJRjFQU1BRRW5ZaEI2VVpxOTlhazFyMFdOUjJ1cTREd0loc2RLTTFvenFSM19LUzk5OWloYl8zWDhKRFN4aFpUWDMzLVQwWnUyRWpwek1IaWdEUzVMTlEyMHhwWXduS0ZwcGlhQTBCYzk3ZGpYVWpJdTFqS0xIX0VJbTJ1VlBLVnUzZWM1MmRydngwS2tXOUU?oc=5"
+    },
+    {
+      "id": "auto-f3424400feb6",
+      "rank": 6,
+      "title": "屋上太陽光発電システムを設置する世帯への財政支援。",
+      "category": "その他",
+      "source": "Vietnam.vn",
+      "time": "12/31(木) 17:46",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuQ1VVX05hV0RtLUVFS25Ta2phLUVnMlV4NHVMUFRKNmhWMVV0dXpiV1pUNkw0eG44ekotd0lFZkcwOTQwTjJiUDdWelJSdkpzamtRZ2lPNm9DOFlaWGJxNlZua09hTFh1aTZpTS1FbGljbzREenpJbDhlcTM0Wms?oc=5"
+    },
+    {
+      "id": "auto-41b9e06cf69b",
+      "rank": 7,
+      "title": "【ノック01】西知多道路は単なるバイパスではない！東海市の渋滞解消と臨海部GXを繋ぐ大動脈戦略",
+      "category": "技術",
+      "source": "選挙ドットコム",
+      "time": "12/31(木) 15:59",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHUUxfRi1JN0VqWnRDMk10R2xqZEFfVHdQRm5NdXppTllFOTJoaEtDcXNkWkE2UjlmVTdVRS1SLUFGb2RleXNMdlN1UDRyR2VLbEg0anRpTGxDaUR2LTJN?oc=5"
+    },
+    {
       "id": "auto-db1a1e61865d",
-      "rank": 2,
+      "rank": 8,
       "title": "【家庭用脱炭素ソリューション推進】",
       "category": "暮らし",
       "source": "ガスエネルギー新聞",
       "time": "12/31(木) 15:00",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmSFRhRU1YbWQxUVQtaTE1MUZ5ZE0tTERGSFdIcjk3cWV5dFlKN3Y3T3dJSW1uclFmMFJyTVpZY3VMVkxkbWhhS0NxM3RRNXlXY3NrcQ?oc=5"
-    },
-    {
-      "id": "auto-7e2b8d0246d4",
-      "rank": 3,
-      "title": "カインホア省は、太陽エネルギーを利用したグリーン水素の製造を試験的に実施している。",
-      "category": "技術",
-      "source": "Vietnam.vn",
-      "time": "12/31(木) 14:12",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUkdSb1drOTJ1MEtvQVZrZlpHb0FYbllIV3ItZF9uaklldWU3Ny1DSDFKQnQ0VGFBRFg4NlJ6azFWWmRoNTJmVkZObEJJa2xWMUV5c0tzZGl3bUR1bFFtYnlIVXdqby11bFVVX0x6c1o4RE5OQy1IVEFGaTdsb3oyR2xndjRULS1FSEZ6MU9jbXJQREVa?oc=5"
-    },
-    {
-      "id": "auto-fc6539c9843d",
-      "rank": 4,
-      "title": "日野『プロフィア Z FCV』第1号車、日本通運が導入…国内初の燃料電池大型トラック量産モデル",
-      "category": "技術",
-      "source": "CAR CARE PLUS",
-      "time": "12/31(木) 14:00",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aOXRhcG9LTGNRV0YyZ2V5dmZKVlNaV2NJYUVlNl9FS0QzWVFybktMRTlKRWRZRHlpeHVZX1VuQ3FkZ19TcDZqWVJ3SjJRclhxVEtoc3dPSmpkTUZRTXVPbXR3?oc=5"
-    },
-    {
-      "id": "auto-d2e912b73568",
-      "rank": 5,
-      "title": "Earth hacks、kotohaと協業し、世界のことばと脱炭素を掛け合わせた体験型企画を展開",
-      "category": "国際",
-      "source": "Excite エキサイト",
-      "time": "12/31(木) 13:40",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FSTh5d1RUVDVocDVPNnN5dnRwTi1mV216UnVVSjY5MnlPV1VHdlZOWkxZWDRNeTY0T0RvN0R6bU9rcXRWY2R5dDNyQkxYRHJnSXZyUWw5U1ZzYXhKS25UTGFTZ3JIZzdCSVRPMWp0cVlHbzY3SVE?oc=5"
-    },
-    {
-      "id": "auto-4cdf324b31f9",
-      "rank": 6,
-      "title": "【写真・画像】排出枠市場、来年１２月開設 ２６２社が対象、脱炭素 | | 全国のニュース",
-      "category": "その他",
-      "source": "佐賀新聞",
-      "time": "12/31(木) 12:53",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oY1NGTWJzcnY0bl9xTGk3VVF2NmI1OEtGX0NGeERRYmU4YmhjUElHN0J1NEVibVgxQmJlYTMtZ1NqUEpBUnYyazZQZ1RMLUZ2WmdsM0RWVUUwMUhWOUE?oc=5"
-    },
-    {
-      "id": "auto-5bfa069e4d5f",
-      "rank": 7,
-      "title": "画像 | PBR1倍超え定着へ､戸田建設コーポレート本部長が語る政策保有株500億円超売却方針と洋上風力への期待",
-      "category": "その他",
-      "source": "東洋経済オンライン",
-      "time": "12/31(木) 11:03",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nT2pEMWVRcE90bzh5Tk5kNDZ0YmJzYldRVFlGTUtJbWRDSFlTZkFyNTR3YTRnUXc4cGVOZVZsWmM1dkpMd2VPaEdUS0tvQkh3eHZ3UW1pdw?oc=5"
-    },
-    {
-      "id": "auto-3b22e674cb63",
-      "rank": 8,
-      "title": "仙台塩釜港が「脱炭素港湾」認証取得 荷主に選ばれる港へ、環境対策アピール",
-      "category": "自治体",
-      "source": "河北新報オンライン",
-      "time": "12/31(木) 11:00",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYkstenppQ29ZOE54OEFVb19seFFYUFEwUDA2bHM3b21ZTUZJeWVtTUZPaGo1S0hOMnVJNnVzYWt1eXJVLWdhYkloa0NiYndGTFJtTmtDSGdFU0k?oc=5"
     }
   ]
 }
