@@ -23,8 +23,19 @@
   },
   "headlines": [
     {
-      "id": "auto-5bfa069e4d5f",
+      "id": "auto-1a65dcfe0cb0",
       "rank": 1,
+      "title": "日本蓄電池、鹿児島県姶良市の蓄電施設が受電開始",
+      "category": "その他",
+      "source": "Dellows News",
+      "time": "1/1(金) 16:07",
+      "tag": "",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE00SEhhTGVwSUQ4a1JRR0toVUw2YU05UkRuLUtLdEZnalNUZFR5MDlMel9IN1ZBdFcwZjhKZ3pFcmVkc0dhLXJn?oc=5"
+    },
+    {
+      "id": "auto-5bfa069e4d5f",
+      "rank": 2,
       "title": "画像 | PBR1倍超え定着へ､戸田建設コーポレート本部長が語る政策保有株500億円超売却方針と洋上風力への期待",
       "category": "その他",
       "source": "東洋経済オンライン",
@@ -35,7 +46,7 @@
     },
     {
       "id": "auto-9441754ae735",
-      "rank": 2,
+      "rank": 3,
       "title": "北部地域における11,200MWの洋上風力発電と16,800MWのLNG発電への道を開く。",
       "category": "自治体",
       "source": "Vietnam.vn",
@@ -46,7 +57,7 @@
     },
     {
       "id": "auto-2c875f5f5a12",
-      "rank": 3,
+      "rank": 4,
       "title": "【日本蓄電池株式会社】静岡県富士市にて系統用蓄電施設「NC富士市大渕蓄電所」蓄電池設置開始",
       "category": "その他",
       "source": "朝日新聞",
@@ -57,7 +68,7 @@
     },
     {
       "id": "auto-841ed9af0209",
-      "rank": 4,
+      "rank": 5,
       "title": "トゥエンクアン省は、住民が屋上太陽光発電システムを設置するのを支援するための予算を割り当てた。",
       "category": "その他",
       "source": "Vietnam.vn",
@@ -68,7 +79,7 @@
     },
     {
       "id": "auto-3917bf44ba63",
-      "rank": 5,
+      "rank": 6,
       "title": "国土交通省が都市エネルギー利用で中間とりまとめ、街区単位の熱融通や脱炭素を推進へ",
       "category": "自治体",
       "source": "リヴプラス",
@@ -79,36 +90,25 @@
     },
     {
       "id": "auto-4d78f86b6a9a",
-      "rank": 6,
+      "rank": 7,
       "title": "ＪＦＥ 脱炭素への道 ⑦インタビュー 「グリーン鉄」を低コストで",
       "category": "その他",
       "source": "山陽新聞",
       "time": "1/1(金) 8:04",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZTEJxenl3Tm5GajNOZE5hWU5TWmpqLXhxRHZlRlU5aGhpUnM5Y3RUaE04SWtTM2tHS3g0SEoyZlBKS25xbkFjYk5zNnR4S2lWczFZM2R5ZnQ?oc=5"
     },
     {
       "id": "auto-3017ff4be2ee",
-      "rank": 7,
+      "rank": 8,
       "title": "「ながさきデコ活ゼロカーボンアクション12」について",
-      "category": "その他",
+      "category": "自治体",
       "source": "時津町",
       "time": "1/1(金) 6:38",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHhudFRjUUR0cndTVEdSR0VVakZjVHZFUllaYVFQeGpKS1RvaEZzNFRaMGNjUVgzSjE1RU9JcU5SV0M3Y2N1TjdJbmZmVDFuZnJ0dExxZVhVTVhxOHVWZHB1MWdqYndSeV9uMHZJLXRMaWU3Z3FNclNETVRBOEVMMU1hODFlaV9fbnp0c01mclZpWFZVVXREUlRYWUluSXlNb2w2bWN6MUdYUWhXQTVYdjJrejF2aHRIZ1ZR?oc=5"
-    },
-    {
-      "id": "auto-41f61ac7e506",
-      "rank": 8,
-      "title": "省エネと交流がテーマの中層校舎（2ページ目）",
-      "category": "その他",
-      "source": "日経クロステック",
-      "time": "1/1(金) 5:59",
-      "tag": "NEW",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGk5NnR2dEh2cEVkNnhscnhSZ0FSaWd2eHRFcWhYSGpNM2huckRVRENocnFLSG9iaGUxbjdLUGxGZElOc0dDWl92SFlCN21OU2pnTFpFWnZ0UTJMTVlLZ0NrMmRyX1RuTTBXR0Nwbm5LX1lrUEkxX0dPRVJ6em5MX0g5XzhwMXhjMDRCcFRBeDBaMzk1NGhmMDR6dk51a1FKS2JyVGNUbUZQNkszWmc?oc=5"
     }
   ]
 }
