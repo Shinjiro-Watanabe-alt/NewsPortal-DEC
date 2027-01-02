@@ -23,30 +23,41 @@
   },
   "headlines": [
     {
-      "id": "auto-2772e1a339c2",
+      "id": "auto-4bfe7f86ab02",
       "rank": 1,
+      "title": "コンプライアンスカーボンクレジット日本企業と海外勢の比較",
+      "category": "国際",
+      "source": "pando.life",
+      "time": "1/2(土) 10:01",
+      "tag": "NEW",
+      "pr": false,
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Zc0xUM0t3eWFhczVGNUxHRUVuV2Z6MjBmdjRxY2trZkY5cGNNRXdHYjRySkxVRjZnam5lMjRIWW1TQXlwdlpkWGVR?oc=5"
+    },
+    {
+      "id": "auto-2772e1a339c2",
+      "rank": 2,
       "title": "「AI急拡大」「脱中東」が洋上風力後押し 北海道念頭に特区創設、政府発表",
       "category": "国際",
       "source": "北海道新聞デジタル",
       "time": "1/2(土) 9:55",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaU0zNVJxN0V0djZwQU9UV2s1MllNYTBBeUlJUnFJUFc5LVhCWW5Qb1NFTmdQZXBaOTRyN3NoUWV0SjVPNldmUVVObVdUTmxmaUdHSjNMbUdtRy0ydk55UGpxcEtFaUtQR0dhaEZ2V3ZFMldudVpab1RIc3ZzbDhRVXAtbDA5QnVp?oc=5"
     },
     {
       "id": "auto-d5fe5a22b6df",
-      "rank": 2,
+      "rank": 3,
       "title": "飛騨高山の木製家具製造オークヴィレッジ、 CO2削減量が排出量超え「脱炭素経営」達成へ：ニュース",
       "category": "その他",
       "source": "中日BIZナビ",
       "time": "1/2(土) 7:31",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FblNTNElhcHRLdk9Nbnd5ZFhjdHo4RFAxcnhxdnllMDhpZzBFcHotRW5nMTRJZExISDlxMDZLX3ItVHdtYWlyVllBd1M4dVoyNkx0X0JuRFB6ZTByTEZBQTZVdzI?oc=5"
     },
     {
       "id": "auto-9ebf830aeb53",
-      "rank": 3,
+      "rank": 4,
       "title": "新エネルギー産業用車両の世界市場（2026年～2032年）、市場規模（リチウムイオン電池、鉛蓄電池、水素燃料電池）・分析レポートを発表",
       "category": "技術",
       "source": "アットプレス",
@@ -57,29 +68,29 @@
     },
     {
       "id": "auto-9e5feab2c6a3",
-      "rank": 4,
+      "rank": 5,
       "title": "経産省がAIやデータセンター需要増に対応、電力系統の早期連系と蓄電池導入を促進へ - liv-plus.jp",
       "category": "その他",
       "source": "検索: 再生可能エネルギー",
       "time": "1/2(土) 6:23",
-      "tag": "NEW",
+      "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PYks3WGpnUkhQb1kxZlNUMEN2TmtfVDlKbXQtbkZ1c2N2RWF1SmVTTDVCV2I3aGlQN21qbzU1Z1J1LTNockhwU3BFRzh5UQ?oc=5"
     },
     {
       "id": "auto-9a45710867aa",
-      "rank": 5,
+      "rank": 6,
       "title": "系統連系型プレハブキャビンの世界市場（2026年～2032年）、市場規模（太陽光発電用系統連系プレハブキャビン、風力発電用系統連系プレハブキャビン、その他）・分析レポートを発表",
       "category": "国際",
-      "source": "アットプレス",
+      "source": "Newscast.jp",
       "time": "1/2(土) 6:00",
       "tag": "",
       "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44SEVsb2hLdHlfZ3k4eGY5WXNkaGlPa01yY3lRS2hvRDhVYjAwSHd3NjhaS3A2WHM3alc0cG9sdE0zcVdoQjJBVjN6dnA4dWs?oc=5"
+      "source_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VQlQ0Ujlpa09tWFpSamtyeXV2a1lMM1o0TjY1MnVhMmR4Mk5XMzJ5My1ES0p6TmZPSHVYWnE0LTNCNmFtZEtJ?oc=5"
     },
     {
       "id": "auto-35edf539c75d",
-      "rank": 6,
+      "rank": 7,
       "title": "100年続く「電力王」主導の歴史 関電、脱炭素の水力事業強化",
       "category": "その他",
       "source": "毎日新聞",
@@ -90,7 +101,7 @@
     },
     {
       "id": "auto-99d51592ad7d",
-      "rank": 7,
+      "rank": 8,
       "title": "100年続く「電力王」主導の歴史 関電、脱炭素の水力事業強化 [写真特集1/14]",
       "category": "その他",
       "source": "毎日新聞",
@@ -98,17 +109,6 @@
       "tag": "",
       "pr": false,
       "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWWZxb3ZMZm9TYVVZZ0dGWGJaTlNhZk5oanEtdnZTejc0N1BXVGdUeXFiZmYxN3hWUUhYbGF6T1RlR1h0dU5lajJZVDZXRzBndko0Yk91WUlxS2tFNUpCM0RDZnBDbVFMM1BMRlZVeDN6a0pMa2thcXdoLVotT1V2WGl5TFhDU2M?oc=5"
-    },
-    {
-      "id": "auto-d7783343f514",
-      "rank": 8,
-      "title": "国内外の主要企業が、21件の洋上LNGおよび風力発電プロジェクトに参画していることが明らかになった。",
-      "category": "その他",
-      "source": "Vietnam.vn",
-      "time": "1/2(土) 3:16",
-      "tag": "",
-      "pr": false,
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX0J2SHVOcVVWa3VmTnFJc2NaY0lxaGVBT2RrZmtycnJDOUtfUmg4Tm9vQzFDWlhvMG1DbHlzMnFGcVRJSjVqMEp3bDNjRldGWjAyZEZlTkN2di1sRVJQTTVmS2RDUFhCTUdCa0xaSTYtV1BiZktoSW9wSS1JVWNqcUZWSkQxcnJuckxwNDZQU1ZLc2RHbXBPWg?oc=5"
     }
   ]
 }
